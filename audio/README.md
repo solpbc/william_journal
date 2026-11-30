@@ -4,16 +4,18 @@ Synthesized speech recordings, cast metadata, acoustic presets, ambient beds, an
 
 ## Coverage
 
-Across the journal's `1,075` transcript segments (`804` talks, `237` voice memos, `34` calls), **`303` segments (`1,953` turns, `182.44 min`, `185.52 MB`)** are backed by real `audio.flac` recordings under `build/journal/chronicle/<day>/<stream>/<segment>/audio.flac`, with matching `duration`, `timing.start/end`, and wall-clock `start` values in each segment's `audio.jsonl`:
+Across the journal's `1,075` transcript segments (`804` talks, `237` voice memos, `34` calls), **`299` segments (`1,945` turns, `181.85 min`, `184.91 MB`)** are backed by real `audio.flac` recordings under `build/journal/chronicle/<day>/<stream>/<segment>/audio.flac`, with matching `duration`, `timing.start/end`, and wall-clock `start` values in each segment's `audio.jsonl`:
 
 | Stream | Recorded | Total in journal | Coverage | Acoustic presets |
 |---|---:|---:|---:|---|
-| `memos` (William voice notes) | `237` | `237` | `100%` | `212` `memo_room`, `25` `memo_walk` |
+| `memos` (William voice notes) | `233` | `237` | `98.3%` | `208` `memo_room`, `25` `memo_walk` |
 | `calls` (London calls) | `34` | `34` | `100%` | `34` `call_room` |
 | `talk` (multi-speaker scenes) | `32` | `804` | `4.0%` | `16` `household_room`, `13` `theatre_hall`, `2` `country_walk`, `1` `bonfire_street` |
-| **Total** | **`303`** | **`1,075`** | **`28.2%`** | `182.44 min`, `185.52 MB` (`16 kHz` mono FLAC L8) |
+| **Total** | **`299`** | **`1,075`** | **`27.8%`** | `181.85 min`, `184.91 MB` (`16 kHz` mono FLAC L8) |
 
-All `303` recordings are encoded as `16 kHz`, mono, 16-bit PCM FLAC (compression level `8`, source metadata stripped). Largest single file: `4.01 MB` (`20250201/talk/164500_840`).
+Four voice memos have a transcript but no recording: `20250208/memos/021000_60`, `20250518/memos/010000_60`, `20250810/memos/021000_120` and `20251109/memos/000000_60`. [`install.json`](install.json) still lists them, so it holds `303` entries.
+
+All `299` recordings are encoded as `16 kHz`, mono, 16-bit PCM FLAC (compression level `8`, source metadata stripped). Largest single file: `4.01 MB` (`20250201/talk/164500_840`).
 
 ## Files in `audio/`
 
@@ -21,14 +23,14 @@ All `303` recordings are encoded as `16 kHz`, mono, 16-bit PCM FLAC (compression
 |---|---|
 | [`voices.json`](voices.json) | Cast registry for all `19` licensed stock voices (slug, display name, ElevenLabs Voice Library name and `voice_id`, character notes, corpus segment counts, wave). |
 | [`voiceprints.json`](voiceprints.json) | Extracted `256`-d L2-normalized WeSpeaker ResNet34-256 centroids for all `19` speakers, the `19x19` pairwise centroid cosine matrix, held-out turn accuracy, and in-scene pair statistics. |
-| [`install.json`](install.json) | Deterministic manifest of all `303` installed segments: preset, acoustic parameters, duration, byte size, SHA-256, and aligned turn timings. |
+| [`install.json`](install.json) | Deterministic manifest of the `303` segments synthesized (the four memos above included): preset, acoustic parameters, duration, byte size, SHA-256, and aligned turn timings. |
 | [`batch-48.json`](batch-48.json) | Wave 1 selection (`48` transcripts across `10` primary cast speakers: `11` company, `10` household, `5` Stratford, `10` calls, `12` memos). |
 | [`batch-wave2.json`](batch-wave2.json) | Wave 2 selection (`255` transcripts: remaining `225` memos, remaining `24` calls, and `6` multi-speaker talks introducing Wave 2 voices). |
 | `ambience/*.mp3` | Four loopable non-voice 1595 ambient beds (`timber_hearth.mp3`, `wood_hall.mp3`, `country_lane.mp3`, `bonfire_night.mp3`) mixed ~30 dB below active speech. |
 
 ## Cast (19 Licensed Stock Voices)
 
-Every voice is a licensed stock voice from the ElevenLabs Voice Library (`rate=1.0`, zero custom voice slots, cloning nobody). Metrics below are measured across all `303` final leveled FLACs by [`tools/voiceprint_eval.py`](../tools/voiceprint_eval.py):
+Every voice is a licensed stock voice from the ElevenLabs Voice Library (`rate=1.0`, zero custom voice slots, cloning nobody). Metrics below were measured across the `303` final leveled FLACs as synthesized, the four memos now missing included, by [`tools/voiceprint_eval.py`](../tools/voiceprint_eval.py):
 
 | # | Slug | Character | Library Name | Voice ID | Wave | Segs | Speech (s) | Held-out Top-1 | Median Margin | Max Centroid Impostor |
 |---:|---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -54,7 +56,7 @@ Every voice is a licensed stock voice from the ElevenLabs Voice Library (`rate=1
 
 ## Voiceprints and WeSpeaker Evaluation
 
-[`voiceprints.json`](voiceprints.json) stores the L2-normalized `256`-d WeSpeaker ResNet34-256 speaker centroids extracted directly from the installed `audio.flac` corpus using [`tools/voiceprint_eval.py`](../tools/voiceprint_eval.py).
+[`voiceprints.json`](voiceprints.json) stores the L2-normalized `256`-d WeSpeaker ResNet34-256 speaker centroids extracted from the `303` recordings as synthesized using [`tools/voiceprint_eval.py`](../tools/voiceprint_eval.py).
 
 The extractor replicates `solstone-journal`'s speaker-embedding pipeline:
 
@@ -63,14 +65,14 @@ The extractor replicates `solstone-journal`'s speaker-embedding pipeline:
 - **Reference thresholds** (from `core/crates/solstone-core-speaker-id/src/{calibration.rs,run_numbers.rs}` and `core/crates/solstone-core-speaker-resolve/src/candidate_tracker.rs`): `ACOUSTIC_HIGH = 0.36`, `OWNER_THRESHOLD = 0.43`, `CONSOLIDATE_MERGE_THRESHOLD = 0.65`, `RUN_MATCH = 0.72`.
 - **Evaluation protocol:** Strict held-out top-1 turn accuracy for every turn `>= 1.5 s`: leave-one-segment-out centroid for speakers present in `>= 2` segments, and leave-one-turn-out centroid for single-segment speakers (`henry_wriothesley_southampton`, `henry_carey_hunsdon`) so no turn is scored against a centroid containing itself.
 
-Corpus results across all `303` recordings and `19` speakers:
+Corpus results across the `303` recordings as synthesized and `19` speakers:
 
 - **Held-out top-1 turn accuracy:** `1,793 / 1,793` (`100.00%`, `0` mismatches).
 - **Per-speaker median margins:** `+0.487` to `+0.626`.
 - **In-scene co-occurring speaker pairs (`241` pairs):** median `0.2086`, p90 `0.3072`, `235 / 241 < 0.36`, `240 / 241 < 0.43`, max `0.4345` (`john_florio` vs `william_shakespeare` in `20250318/calls/110000_240`).
 - **Centroid pairwise cosine (`171` pairs):** `170 / 171 <= 0.4036`; single pair above `0.43` is `richard_burbage` vs `richard_field` at `0.4610` (they do not co-occur in a scene, and score `63/63` and `43/43` held-out top-1).
 
-To re-run the evaluation and regenerate `audio/voiceprints.json` against a local `solstone-journal` checkout:
+To re-run the evaluation and regenerate `audio/voiceprints.json` against a local `solstone-journal` checkout (a re-run scores the `299` recordings now on disk):
 
 ```bash
 WILLIAM_SOLSTONE_REPO=~/projects/solstone-journal \
@@ -84,7 +86,7 @@ WILLIAM_SOLSTONE_REPO=~/projects/solstone-journal \
 1. **Model and endpoints:** `eleven_v4` (`text-to-dialogue/convert_with_timestamps` for multi-turn chunks; `text-to-speech/convert_with_timestamps` for single-turn chunks). Turns are chunked at `<= 1,720` characters and stitched with `0.35 s` gaps. Restrained delivery cues (`SPEAKER_CUES` in `tools/audiogen.py`) are sent on the first turn of each chunk and every sixth turn thereafter to keep pacing conversational; cues are never written back into `audio.jsonl`.
 2. **Stock Voice Library vs. Voice Design:** Early testing with ElevenLabs Voice Design produced voices that clustered tightly in WeSpeaker space (`0.47` to `0.819` inter-speaker cosine in multi-speaker dialogue). Casting distinct real-actor voices from the Voice Library eliminated that clustering.
 3. **Room acoustics and non-voice ambient beds:** Each segment uses ElevenLabs built-in `--audio-effects` (`small_room`, `big_room`, or `street`) for room impulse response, layered with one of four loopable non-voice 1595 ambient beds in `audio/ambience/` calibrated ~30 dB below active speech RMS (`-52` to `-55 dB` mean for room, hall, and lane; `-67.5 dB` mean for `bonfire_night.mp3`). Built-in background noise presets containing human chatter (such as `cafe`) contaminate WeSpeaker embeddings across speakers (shifting cross-speaker cosine from `0.09` to `0.46`) and must not be used.
-4. **Per-turn active-RMS leveling:** Native Voice Library actors vary by up to `18.4 dB` in output loudness, making characters in the same room sound closer or farther from the microphone. `tools/audiogen.py` measures active speech RMS (top 60% of `20 ms` frames) per turn, applies per-turn gain toward `-22.0 dBFS` (William) and `-23.0 dBFS` (other speakers), clamps gain to `[-6.0, +16.0] dB`, crossfades turn boundaries linearly over `40 ms`, and passes speech through a soft peak limiter (`alimiter=limit=0.89`) before mixing the continuous ambient bed. Across all `303` recordings and `19` speakers, median active speech RMS spread is `1.94 dB` (`-23.94` to `-22.00 dBFS`), with no measurable WeSpeaker impact.
+4. **Per-turn active-RMS leveling:** Native Voice Library actors vary by up to `18.4 dB` in output loudness, making characters in the same room sound closer or farther from the microphone. `tools/audiogen.py` measures active speech RMS (top 60% of `20 ms` frames) per turn, applies per-turn gain toward `-22.0 dBFS` (William) and `-23.0 dBFS` (other speakers), clamps gain to `[-6.0, +16.0] dB`, crossfades turn boundaries linearly over `40 ms`, and passes speech through a soft peak limiter (`alimiter=limit=0.89`) before mixing the continuous ambient bed. Across the `303` recordings as synthesized and `19` speakers, median active speech RMS spread is `1.94 dB` (`-23.94` to `-22.00 dBFS`), with no measurable WeSpeaker impact.
 5. **Checking for `eleven_v4` semantic voice-carry:** In long multi-speaker dialogues where consecutive turns share a tight parallel structure (such as a day-by-day schedule list), `eleven_v4` `text-to-dialogue` can occasionally carry the previous speaker's voice into the next turn. Always run `tools/voiceprint_eval.py` after synthesizing a batch: any speaker-carry glitch surfaces immediately as a held-out turn mismatch and is fixed by splitting the chunk right before that turn.
 6. **Preservation on re-convert:** `tools/converter.py` preserves any valid `audio.flac` (`fLaC` magic, `>= 1024` bytes) and its aligned `audio.jsonl` duration and turn timings when weeks are re-converted, with `audio/install.json` as an optional fallback timing source.
 
