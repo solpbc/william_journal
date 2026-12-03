@@ -557,21 +557,22 @@ def test_desk_page_is_installed_and_preserved_on_reconvert(
 
     journal = tmp_path / "journal"
     segment = journal / "chronicle" / day.day_key / frame.stream_name / frame.segment_key
-    extract = segment / "screen.jsonl"
     jpeg_path = segment / converter.PAGE_JPEG
 
     def convert() -> list[str]:
         converter.convert_content_to_journal(FIXTURES_DIR, journal, SOLSTONE_REPO)
+        extract = jpeg_path.with_suffix(".jsonl") if jpeg_path.exists() else segment / "screen.jsonl"
+        assert len(list(segment.glob("*screen.jsonl"))) == 1
         rows = [json.loads(line) for line in extract.read_text().splitlines()]
         return [row["raw"] for row in rows if "raw" in row]
 
     assert convert() == ["screen.mp4"]
     assert not jpeg_path.exists()
     manifest.write_text(json.dumps({"by_segment": {f"{frame.day_iso}/{frame.segment_key}": image.name}}))
-    assert convert() == ["screen.mp4", jpeg_path.name]
+    assert convert() == [jpeg_path.name, jpeg_path.name]
     assert jpeg_path.read_bytes() == jpeg
     manifest.unlink()
-    assert convert() == ["screen.mp4", jpeg_path.name]
+    assert convert() == [jpeg_path.name, jpeg_path.name]
     assert jpeg_path.read_bytes() == jpeg
 
 
@@ -1012,7 +1013,7 @@ _CONTINUATION_TEMPLATE = """## {hhmm} · {minutes} min · meeting · {title}
 - summary: You stayed at the table while the coin went into purses.
 - topics: the Bull, the share
 - quotes: richard_burbage: The Bull, then, and the Queen's health.; william_shakespeare: One cup.
-- also mentioned: none
+- also mentioned: {also}
 
 """
 
@@ -1039,6 +1040,7 @@ _TWO_CONTINUATIONS = [
         "density": "low_change",
         "people": "william_shakespeare (attendee), richard_burbage (attendee), will_sly (attendee), edith_kettlewood (mentioned)",
         "continues": "11:40",
+        "also": "none",
     },
     {
         "hhmm": "11:52",
@@ -1047,6 +1049,7 @@ _TWO_CONTINUATIONS = [
         "density": "active",
         "people": "william_shakespeare (attendee), richard_burbage (attendee), john_heminges (attendee)",
         "continues": "11:40",
+        "also": "none",
     },
 ]
 
@@ -1099,6 +1102,36 @@ def test_continuation_span_runs_from_head_start_to_last_end(tmp_path: Path) -> N
     assert _activity_time_range(act["segments"]) == "11:40-12:15"
     end_ms = converter.to_epoch_ms("2025-03-15T12:15:00+00:00")
     assert act["created_at"] == end_ms and act["updated_at"] == end_ms
+
+
+def test_active_entities_union_sense_names_across_continuations(tmp_path: Path) -> None:
+    """The stored field is every linked sense name, including a work no participation row names."""
+    later = dict(_TWO_CONTINUATIONS[0], also="Romeo and Juliet (Project)")
+    journal, rows = _converted_company_activities(tmp_path, [later, _TWO_CONTINUATIONS[1]])
+    act = next(r for r in rows if r["id"] == "meeting_114000_420")
+    expected: list[str] = []
+    seen: set[str] = set()
+    for index, key in enumerate(act["segments"]):
+        sense = json.loads(
+            (journal / "chronicle" / "20250315" / "talk" / key / "talents" / "sense.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        names = [ent["name"] for ent in sense["entities"] if isinstance(ent.get("name"), str)]
+        if index == 0:
+            expected.extend(names)
+            seen = {name.strip().lower() for name in names}
+        else:
+            for name in names:
+                folded = name.strip().lower()
+                if folded not in seen:
+                    seen.add(folded)
+                    expected.append(name)
+    assert act["active_entities"] == expected
+    assert "Romeo and Juliet" in act["active_entities"]
+    participation_names = {item["name"] for item in act["participation"]}
+    assert "Romeo and Juliet" not in participation_names
+    assert act["active_entities"].count("John Heminges") == 1
 
 
 def test_continuation_people_join_the_head_activity(tmp_path: Path) -> None:
@@ -1379,3 +1412,899 @@ def test_committed_journal_sleep_does_not_overlap_chronicle() -> None:
     assert (journal / "chronicle" / "20251109" / "memos" / "000000_60").is_dir()
     assert not (journal / "chronicle" / "20250207" / "memos" / "021000_60").exists()
     assert (journal / "chronicle" / "20250208" / "memos" / "021000_60").is_dir()
+
+
+# Titles in The year's book that name a birthday or the owner's christening day.
+_BIRTHDAY_TITLE = re.compile(r"(birthday|christening|twins)|,\s*[xvij]+\.?$", re.IGNORECASE)
+
+# event id, start date, title, slugs, seed sentence
+_RECORDED_BIRTHDAYS = (
+    ("cal-0084", "2025-02-02", "Twins' day", ("hamnet_shakespeare", "judith_shakespeare"), "Turns ten on 2 February 1595"),
+    ("cal-0157", "2025-03-04", "My lord's birthday", ("henry_carey_hunsdon",), "Turns sixty-nine on 4 March 1595"),
+    ("cal-0170", "2025-03-11", "Richard, xxi.", ("richard_shakespeare",), "Turns twenty-one on 11 March 1595"),
+    ("cal-0218", "2025-04-15", "Joan, xxvj.", ("joan_shakespeare",), "Turns twenty-six on 15 April 1595"),
+    ("cal-0264", "2025-05-03", "Edmund, xv.", ("edmund_shakespeare",), "Turns fifteen on 3 May 1595"),
+    ("cal-0317", "2025-05-26", "Susanna, xij.", ("susanna_shakespeare",), "Turns twelve on 26 May 1595"),
+    ("cal-0415", "2025-07-07", "Burbage, xxvij.", ("richard_burbage",), "Turns twenty-seven on 7 July 1595"),
+    ("cal-0510", "2025-09-07", "The Queen's birthday. Church, St Helen's, morning prayer and sermon.", ("elizabeth_i",), "Turns sixty-two on 7 September 1595"),
+    ("cal-0596", "2025-10-13", "Gilbert, xxix.", ("gilbert_shakespeare",), "Turns twenty-nine on 13 October 1595"),
+    ("cal-0705", "2025-11-25", "Heminges, xxix.", ("john_heminges",), "Turns twenty-nine on 25 November 1595"),
+)
+_OWNER_CHRISTENING = ("cal-0244", "2025-04-26", "my christening day")
+
+
+def _year_book_events(journal: Path) -> dict[str, dict]:
+    found: dict[str, dict] = {}
+    root = journal / "chronicle" / "20250101" / "calendar"
+    for path in sorted(root.rglob("*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            obj = json.loads(line)
+            if obj.get("calendar") != "The year's book":
+                continue
+            found[str(obj["event"])] = obj
+    return found
+
+
+def _baseline_contents(path: Path) -> list[str]:
+    contents = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        obj = json.loads(line)
+        if obj.get("source_day") == "20250101" and "id" in obj:
+            contents.append(obj["content"])
+    return contents
+
+
+def test_recorded_birthdays_mirror_into_seed_observations() -> None:
+    """Every non-owner birthday in the year's book is a seed observation on each facet."""
+    journal = BACKDROP_BUILD_DIR
+    events = _year_book_events(journal)
+    birthday_ids = {
+        event_id
+        for event_id, obj in events.items()
+        if _BIRTHDAY_TITLE.search(str(obj.get("title") or ""))
+    }
+    expected_ids = {row[0] for row in _RECORDED_BIRTHDAYS} | {_OWNER_CHRISTENING[0]}
+    assert birthday_ids == expected_ids
+
+    mirrored: dict[str, str] = {}
+    for event_id, start, title, slugs, sentence in _RECORDED_BIRTHDAYS:
+        obj = events[event_id]
+        assert str(obj["start"]).startswith(start), event_id
+        assert obj["title"] == title, event_id
+        for slug in slugs:
+            mirrored[slug] = sentence
+
+    christening = events[_OWNER_CHRISTENING[0]]
+    assert christening["title"] == _OWNER_CHRISTENING[2]
+    assert str(christening["start"]).startswith(_OWNER_CHRISTENING[1])
+
+    by_slug = {ent.slug: ent for ent in world_data.CANON_CAST}
+    assert set(mirrored) == {
+        "susanna_shakespeare",
+        "richard_shakespeare",
+        "hamnet_shakespeare",
+        "judith_shakespeare",
+        "joan_shakespeare",
+        "edmund_shakespeare",
+        "gilbert_shakespeare",
+        "richard_burbage",
+        "john_heminges",
+        "henry_carey_hunsdon",
+        "elizabeth_i",
+    }
+    for slug, sentence in mirrored.items():
+        ent = by_slug[slug]
+        assert ent.is_principal is False
+        assert any(obs == sentence or obs.startswith(sentence) for obs in ent.observations), slug
+        for facet in ent.facets:
+            path = journal / "facets" / facet / "entities" / slug / "observations.jsonl"
+            assert _baseline_contents(path) == list(ent.observations), (slug, facet)
+
+    for ent in world_data.CANON_CAST:
+        if ent.slug in mirrored:
+            continue
+        assert not any(obs.startswith("Turns ") for obs in ent.observations), ent.slug
+        for facet in ent.facets:
+            path = journal / "facets" / facet / "entities" / ent.slug / "observations.jsonl"
+            if not path.is_file():
+                continue
+            for content in _baseline_contents(path):
+                assert not content.startswith("Turns "), (ent.slug, facet, content)
+
+    will = by_slug["william_shakespeare"]
+    assert will.is_principal is True
+    assert will.observations == ()
+    for facet in will.facets:
+        for content in _baseline_contents(
+            journal / "facets" / facet / "entities" / will.slug / "observations.jsonl"
+        ):
+            assert "christening" not in content.lower()
+            assert not content.startswith("Turns ")
+
+
+def test_refresh_seed_observations_keeps_weekly_rows_and_entity_json(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    slug = "hamnet_shakespeare"
+    facet = "stratford"
+    ent_dir = journal / "facets" / facet / "entities" / slug
+    ent_dir.mkdir(parents=True)
+    entity_path = ent_dir / "entity.json"
+    entity_path.write_text('{"entity_id": "hamnet_shakespeare", "last_seen": "20250309"}\n', encoding="utf-8")
+    weekly = '{"content": "He keeps the nail.", "observed_at": 1754164800000, "source_day": "20250802"}'
+    same_day = '{"content": "A note on the year\'s first day.", "observed_at": 1735776000000, "source_day": "20250101"}'
+    old = "\n".join(
+        [
+            '{"id": 1, "content": "Studies Latin grammar at the King\'s New School", "source_day": "20250101", "observed_at": 1735689600000}',
+            '{"id": 2, "content": "Fond of mechanisms, willow boats, and wooden foils", "source_day": "20250101", "observed_at": 1735689600000}',
+            weekly,
+            same_day,
+        ]
+    ) + "\n"
+    obs = ent_dir / "observations.jsonl"
+    obs.write_text(old, encoding="utf-8")
+
+    anne_dir = journal / "facets" / "stratford" / "entities" / "anne_shakespeare"
+    anne_dir.mkdir(parents=True)
+    anne_obs = anne_dir / "observations.jsonl"
+    anne_body = (
+        '{"id": 1, "content": "Manages the Henley Street household and quarterly remittances", '
+        '"source_day": "20250101", "observed_at": 1735689600000}\n'
+    )
+    anne_obs.write_text(anne_body, encoding="utf-8")
+    anne_entity = anne_dir / "entity.json"
+    anne_entity.write_text("{}\n", encoding="utf-8")
+    entity_before = entity_path.read_bytes()
+
+    summary = backdrop.refresh_seed_observations(journal, only_slugs={slug})
+    assert summary["updated"] == [f"facets/{facet}/entities/{slug}/observations.jsonl"]
+    assert "facets/writing/entities/hamnet_shakespeare/observations.jsonl" in summary["missing"]
+    assert "facets/household/entities/hamnet_shakespeare/observations.jsonl" in summary["missing"]
+    assert entity_path.read_bytes() == entity_before
+    assert anne_obs.read_text(encoding="utf-8") == anne_body
+    assert anne_entity.read_text(encoding="utf-8") == "{}\n"
+    assert not (journal / "facets" / "writing" / "entities" / slug).exists()
+
+    lines = obs.read_text(encoding="utf-8").splitlines()
+    assert lines[-2] == weekly
+    assert lines[-1] == same_day
+    first = json.loads(lines[0])
+    assert first == {
+        "id": 1,
+        "content": "Turns ten on 2 February 1595",
+        "source_day": "20250101",
+        "observed_at": 1735689600000,
+    }
+    assert json.loads(lines[1])["content"] == "Studies Latin grammar at the King's New School"
+    assert json.loads(lines[1])["id"] == 2
+    assert json.loads(lines[2])["id"] == 3
+
+    again = obs.read_bytes()
+    second = backdrop.refresh_seed_observations(journal, only_slugs={slug})
+    assert obs.read_bytes() == again
+    assert second["updated"] == []
+    assert second["unchanged"] == 1
+
+    with pytest.raises(ValueError, match="unknown entity slugs"):
+        backdrop.refresh_seed_observations(journal, only_slugs={"not_a_person"})
+
+
+# Phrases that assert a post-1-Jan-1595 fact. Birthdays ("Turns … 1595") are not in this list.
+_JAN1_SPOILER_PHRASES = (
+    "ordinary and well all year",
+    "plays Berowne",
+    "Richard II, and Romeo",
+    "Plays Costard",
+    "Dogberry",
+    "and Bottom",
+    "Launce",
+    "March court warrant",
+    "on 15 March",
+    "plays Armado",
+    "the Gardener, and the Nurse",
+    "the Nurse",
+    "Richmond payee",
+    "plays Tybalt",
+    "Marcade",
+    "the Apothecary",
+    "Princess of France",
+    "Queen in Richard II",
+    "plays Rosaline",
+    "Duchess of York",
+    "Lady Capulet",
+    "plays Moth",
+    "Juliet's page",
+    " and Puck",
+    "owed 8s from January",
+    "Accession Day",
+    "and Richmond",
+    "to Westminster and Richmond",
+    "Nephew to Lord Hunsdon",
+    "on 9 December",
+    "guest at Sir Edward Hoby",
+    "dies 17 October",
+    "until 28 October",
+    "North's Plutarch",
+    "lends his 1587 Holinshed",
+    "Plutarch (1595)",
+    "Civile Wars",
+    "encountered at the bookstalls",
+    "met at Paul's",
+    "executed at Tyburn",
+    "21 February 1595",
+    "1 January – 4 March",
+    "until Shrove Tuesday",
+    "Played at the Cross Keys in February",
+    "drafted in spring",
+    "noted from Brooke in March",
+    "on 6 March",
+    "on 19 March",
+    "on 28 October",
+    "Titania",
+    "Pyramus",
+    "printed by Richard Field in 1595",
+    "in Blackfriars in 1595",
+)
+
+_DORCAS_NEW_YEAR_WEEKLY = (
+    '{"content": "A dropped pan is already a demand, and money not yet had is not a dinner.", '
+    '"observed_at": 1735765200000, "source_day": "20250101"}'
+)
+
+
+def _spoiler_hits(label: str, text: str) -> list[str]:
+    return [f"{label}: {phrase}" for phrase in _JAN1_SPOILER_PHRASES if phrase in text]
+
+
+def test_world_data_jan1_baseline_has_no_post_jan1_spoilers() -> None:
+    hits: list[str] = []
+    for ent in backdrop.ALL_ENTITIES:
+        hits.extend(_spoiler_hits(f"{ent.slug} description", ent.description))
+        for obs in ent.observations:
+            hits.extend(_spoiler_hits(f"{ent.slug} observation", obs))
+    assert hits == []
+
+
+def test_backdrop_does_not_hardcode_the_march_ninth_last_seen() -> None:
+    source = Path(backdrop.__file__).read_text(encoding="utf-8")
+    assert '"last_seen": "20250309"' not in source
+    converter_source = Path(converter.__file__).read_text(encoding="utf-8")
+    assert "root_ent.read_bytes()" not in converter_source
+    assert "target_ent.write_bytes" not in converter_source
+
+
+def test_fresh_facet_link_omits_last_seen(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    backdrop.write_entities_and_facets(journal)
+    link = json.loads(
+        (journal / "facets" / "company" / "entities" / "will_sly" / "entity.json").read_text()
+    )
+    assert link["entity_id"] == "will_sly"
+    assert "last_seen" not in link
+    assert link["attached_at"] == backdrop.SETUP_COMPLETED_AT_MS
+    assert '"last_seen": "20250309"' not in (
+        journal / "facets" / "company" / "entities" / "will_sly" / "entity.json"
+    ).read_text()
+
+
+def test_last_seen_index_uses_activities_and_non_seed_observations(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    facet = journal / "facets" / "company"
+    definition = facet / "activities" / "activities.jsonl"
+    definition.parent.mkdir(parents=True)
+    definition.write_text(
+        json.dumps(
+            {
+                "id": "rehearsal",
+                "name": "Rehearsal",
+                "participation": [{"entity_id": "will_sly"}],
+                "day": "20251231",
+            }
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    (facet / "activities" / "notes.jsonl").write_text(
+        json.dumps({"day": "20251201", "participation": [{"entity_id": "will_sly"}]}) + "\n",
+        encoding="utf-8",
+    )
+    (facet / "activities" / "20250602.jsonl").write_text(
+        json.dumps(
+            {"day": "20250602", "participation": [{"entity_id": "will_sly"}, {"entity_id": "will_kemp"}]}
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    sincler = facet / "entities" / "john_sincler"
+    sincler.mkdir(parents=True)
+    (sincler / "observations.jsonl").write_text(
+        "\n".join(
+            [
+                '{"id": 1, "content": "seed", "source_day": "20250101", "observed_at": 1}',
+                '{"content": "weekly on new year", "source_day": "20250101", "observed_at": 2}',
+                '{"content": "later", "source_day": "20250401", "observed_at": 3}',
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    edith = facet / "entities" / "edith_kettlewood"
+    edith.mkdir(parents=True)
+    (edith / "observations.jsonl").write_text(
+        '{"content": "The eight shillings are still owing.", "source_day": "20250101", "observed_at": 4}\n',
+        encoding="utf-8",
+    )
+
+    index = backdrop.facet_entity_last_seen_index(journal)
+    assert index[("company", "will_sly")] == "20250602"
+    assert index[("company", "will_kemp")] == "20250602"
+    assert index[("company", "john_sincler")] == "20250401"
+    assert index[("company", "edith_kettlewood")] == "20250101"
+
+    ent = backdrop.CAST_BY_SLUG["davy_gannet"]
+    root = journal / "entities" / ent.slug
+    root.mkdir(parents=True)
+    (root / "entity.json").write_text(
+        '{"id": "davy_gannet", "name": "Davy Gannet", "type": "Person", "description": "root copy"}\n',
+        encoding="utf-8",
+    )
+    backdrop.write_facet_link_entity_json(journal, "company", ent, index)
+    link_path = journal / "facets" / "company" / "entities" / "davy_gannet" / "entity.json"
+    link = json.loads(link_path.read_text())
+    assert link["entity_id"] == "davy_gannet"
+    assert "id" not in link and "name" not in link
+    assert "last_seen" not in link
+    assert not (link_path.parent / "observations.jsonl").exists()
+
+
+def test_refresh_entity_metadata_keeps_weekly_rows_and_repairs_links(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    slug = "hamnet_shakespeare"
+    facet = "stratford"
+    ent_dir = journal / "facets" / facet / "entities" / slug
+    ent_dir.mkdir(parents=True)
+    (ent_dir / "entity.json").write_text(
+        json.dumps(
+            {
+                "entity_id": slug,
+                "description": "old spoiler",
+                "attached_at": 111,
+                "updated_at": 222,
+                "last_seen": "20250309",
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    weekly = '{"content": "He keeps the nail.", "observed_at": 1754164800000, "source_day": "20250802"}'
+    same_day = '{"content": "A note on the year\'s first day.", "observed_at": 1735776000000, "source_day": "20250101"}'
+    (ent_dir / "observations.jsonl").write_text(
+        "\n".join(
+            [
+                '{"id": 1, "content": "OLD", "source_day": "20250101", "observed_at": 1735689600000}',
+                weekly,
+                same_day,
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    activity = journal / "facets" / facet / "activities" / "20250901.jsonl"
+    activity.parent.mkdir(parents=True)
+    activity.write_text(
+        json.dumps({"day": "20250901", "participation": [{"entity_id": slug}]}) + "\n",
+        encoding="utf-8",
+    )
+    root = journal / "entities" / slug
+    root.mkdir(parents=True)
+    (root / "entity.json").write_text(
+        json.dumps(
+            {
+                "id": slug,
+                "name": "Hamnet Shakespeare",
+                "type": "Person",
+                "description": "old spoiler",
+                "created_at": 1735689600000,
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+    davy = journal / "facets" / "company" / "entities" / "davy_gannet"
+    davy.mkdir(parents=True)
+    (davy / "entity.json").write_text(
+        json.dumps(
+            {
+                "id": "davy_gannet",
+                "name": "Davy Gannet",
+                "type": "Person",
+                "description": "Waterman at Old Swan Stairs and veteran of '88.",
+                "created_at": 1735689600000,
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    davy_weekly = '{"content": "Rows the ordinary fare.", "observed_at": 1739145600000, "source_day": "20250211"}\n'
+    (davy / "observations.jsonl").write_text(davy_weekly, encoding="utf-8")
+
+    sly = journal / "facets" / "company" / "entities" / "will_sly"
+    sly.mkdir(parents=True)
+    sly_desc = backdrop.CAST_BY_SLUG["will_sly"].description
+    (sly / "entity.json").write_text(
+        json.dumps(
+            {
+                "entity_id": "will_sly",
+                "description": sly_desc,
+                "attached_at": backdrop.SETUP_COMPLETED_AT_MS,
+                "updated_at": backdrop.SETUP_COMPLETED_AT_MS,
+                "last_seen": "20250309",
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    sly_obs = backdrop._baseline_observation_line(1, backdrop.CAST_BY_SLUG["will_sly"].observations[0]) + "\n"
+    (sly / "observations.jsonl").write_text(sly_obs, encoding="utf-8")
+
+    summary = backdrop.refresh_entity_metadata(journal, only_slugs={slug, "davy_gannet", "will_sly"})
+    link = json.loads((ent_dir / "entity.json").read_text())
+    assert link["description"] == backdrop.CAST_BY_SLUG[slug].description
+    assert link["attached_at"] == 111
+    assert link["updated_at"] == 222
+    assert link["last_seen"] == "20250901"
+    lines = (ent_dir / "observations.jsonl").read_text().splitlines()
+    assert lines[-2] == weekly
+    assert lines[-1] == same_day
+    assert json.loads(lines[0])["content"] == "Turns ten on 2 February 1595"
+    root_obj = json.loads((root / "entity.json").read_text())
+    assert root_obj["description"] == backdrop.CAST_BY_SLUG[slug].description
+    assert root_obj["name"] == "Hamnet Shakespeare"
+    assert root_obj["created_at"] == 1735689600000
+
+    davy_link = json.loads((davy / "entity.json").read_text())
+    assert set(davy_link) <= {"entity_id", "description", "attached_at", "updated_at", "last_seen"}
+    assert davy_link["entity_id"] == "davy_gannet"
+    assert davy_link["attached_at"] == backdrop.SETUP_COMPLETED_AT_MS
+    assert davy_link["last_seen"] == "20250211"
+    assert (davy / "observations.jsonl").read_text() == davy_weekly
+    assert "facets/company/entities/davy_gannet/observations.jsonl" in summary["observations_left_without_seed"]
+    assert not (journal / "facets" / "household" / "entities" / "davy_gannet" / "observations.jsonl").exists()
+
+    sly_link = json.loads((sly / "entity.json").read_text())
+    assert "last_seen" not in sly_link
+    assert (sly / "observations.jsonl").read_text() == sly_obs
+
+    hamnet_link_bytes = (ent_dir / "entity.json").read_bytes()
+    again = backdrop.refresh_entity_metadata(journal, only_slugs={slug, "davy_gannet", "will_sly"})
+    assert (ent_dir / "entity.json").read_bytes() == hamnet_link_bytes
+    assert again["facet_updated"] == []
+    assert (davy / "observations.jsonl").read_text() == davy_weekly
+    with pytest.raises(ValueError, match="unknown entity slugs"):
+        backdrop.refresh_entity_metadata(journal, only_slugs={"not_a_person"})
+
+
+def test_built_journal_jan1_baseline_has_no_post_jan1_spoilers() -> None:
+    """The workshop tree matches the 1 Jan baseline after --refresh-entity-metadata."""
+    journal = BACKDROP_BUILD_DIR
+    hits: list[str] = []
+    for ent in backdrop.ALL_ENTITIES:
+        root = json.loads((journal / "entities" / ent.slug / "entity.json").read_text())
+        assert root["description"] == ent.description
+        hits.extend(_spoiler_hits(f"root {ent.slug}", root["description"]))
+        for facet in ent.facets:
+            link = json.loads(
+                (journal / "facets" / facet / "entities" / ent.slug / "entity.json").read_text()
+            )
+            assert link["entity_id"] == ent.slug
+            assert "id" not in link
+            expected = (
+                backdrop.PRINCIPAL_FACET_ROLES[facet] if ent.is_principal else ent.description
+            )
+            assert link["description"] == expected
+            hits.extend(_spoiler_hits(f"{facet}/{ent.slug}", link["description"]))
+            obs_path = journal / "facets" / facet / "entities" / ent.slug / "observations.jsonl"
+            if not obs_path.is_file():
+                continue
+            for content in _baseline_contents(obs_path):
+                hits.extend(_spoiler_hits(f"seed {facet}/{ent.slug}", content))
+    assert hits == []
+
+    index = backdrop.facet_entity_last_seen_index(journal)
+    mismatched: list[str] = []
+    malformed: list[str] = []
+    for path in sorted((journal / "facets").glob("*/entities/*/entity.json")):
+        facet = path.parents[2].name
+        obj = json.loads(path.read_text(encoding="utf-8"))
+        if "entity_id" not in obj:
+            malformed.append(path.relative_to(journal).as_posix())
+            continue
+        expected = index.get((facet, obj["entity_id"]))
+        got = obj.get("last_seen")
+        if got != expected:
+            mismatched.append(f"{facet}/{obj['entity_id']}: {got} != {expected}")
+    assert malformed == []
+    assert mismatched == []
+
+    for facet in backdrop.CAST_BY_SLUG["dorcas_ansell"].facets:
+        text = (
+            journal / "facets" / facet / "entities" / "dorcas_ansell" / "observations.jsonl"
+        ).read_text(encoding="utf-8")
+        assert _DORCAS_NEW_YEAR_WEEKLY in text.splitlines()
+
+    # Company observations were weekly-only. The refresh must not invent a seed there.
+    # Household already carried a seed, so that one seed is rewritten and the weekly rows stay.
+    company_obs = journal / "facets" / "company" / "entities" / "davy_gannet" / "observations.jsonl"
+    for line in company_obs.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        assert not (row.get("source_day") == "20250101" and "id" in row)
+    household_obs = journal / "facets" / "household" / "entities" / "davy_gannet" / "observations.jsonl"
+    assert _baseline_contents(household_obs) == list(
+        backdrop.CAST_BY_SLUG["davy_gannet"].observations
+    )
+
+
+def test_converter_gap_fill_writes_a_facet_link_and_leaves_an_existing_one(tmp_path: Path) -> None:
+    """A missing facet link is a real link, and its last_seen includes the week just written."""
+    journal = tmp_path / "journal"
+    slug = "davy_gannet"
+    root = journal / "entities" / slug
+    root.mkdir(parents=True)
+    (root / "entity.json").write_text(
+        '{"id": "davy_gannet", "name": "Davy Gannet", "type": "Person", "description": "root copy"}\n',
+        encoding="utf-8",
+    )
+    activity = journal / "facets" / "company" / "activities" / "20250106.jsonl"
+    activity.parent.mkdir(parents=True)
+    activity.write_text(
+        json.dumps({"day": "20250106", "participation": [{"entity_id": slug}]}) + "\n",
+        encoding="utf-8",
+    )
+    kept_path = journal / "facets" / "company" / "entities" / "thomas_pope" / "entity.json"
+    kept_path.parent.mkdir(parents=True)
+    kept_path.write_text(
+        json.dumps(
+            {
+                "entity_id": "thomas_pope",
+                "description": "KEEP",
+                "attached_at": 111,
+                "updated_at": 222,
+                "last_seen": "19990101",
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    kept_bytes = kept_path.read_bytes()
+    week = converter.WeekSpec(
+        sunday_iso="2025-01-05",
+        reflection_markdown="A short week.",
+        memories=[],
+        said=[],
+        observations=[
+            (slug, "2025-01-11", "He rowed."),
+            ("thomas_pope", "2025-01-11", "He kept the part."),
+        ],
+    )
+    converter._write_week_outputs(journal, week, {})
+
+    for facet in ("company", "household"):
+        link = json.loads(
+            (journal / "facets" / facet / "entities" / slug / "entity.json").read_text()
+        )
+        assert link["entity_id"] == slug
+        assert "name" not in link and "id" not in link
+        assert link["last_seen"] == "20250111"
+        rows = [
+            json.loads(line)
+            for line in (
+                journal / "facets" / facet / "entities" / slug / "observations.jsonl"
+            ).read_text().splitlines()
+            if line.strip()
+        ]
+        assert rows == [
+            {"content": "He rowed.", "observed_at": rows[0]["observed_at"], "source_day": "20250111"}
+        ]
+        assert "id" not in rows[0]
+
+    assert kept_path.read_bytes() == kept_bytes
+    writing = json.loads(
+        (journal / "facets" / "writing" / "entities" / "thomas_pope" / "entity.json").read_text()
+    )
+    assert writing["entity_id"] == "thomas_pope"
+    assert writing["last_seen"] == "20250111"
+    assert "name" not in writing
+
+
+LIVE_WILLIAM_JOURNAL = Path("/var/tmp/agent-reveals-william/build/journal")
+_DATED_NOTE_SLUGS = (
+    "a_midsummer_nights_dream",
+    "richard_ii",
+    "romeo_and_juliet",
+    "loves_labours_lost",
+    "lucrece",
+    "sonnets",
+    "venus_and_adonis",
+    "holinshed",
+    "goldings_ovid",
+    "arthur_brooke",
+    "norths_plutarch",
+    "the_theatre",
+    "cross_keys_inn",
+    "henley_street",
+    "new_place",
+    "lord_chamberlains_men",
+    "edward_hoby",
+    "margaret_hoby",
+    "john_sincler",
+    "abraham_sturley",
+    "robert_devereux",
+    "thomas_heneage",
+    "robert_southwell",
+    "giles_allen",
+    "francis_langley",
+)
+
+
+def _plant_note_activity(journal: Path, note: backdrop.DatedEntityNote, *, activity_id: str) -> None:
+    path = journal / "facets" / note.facet / "activities" / f"{note.source_day}.jsonl"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(
+            {
+                "id": activity_id,
+                "day": note.source_day,
+                "title": " ".join(note.needles),
+                "description": "",
+                "story": {"body": "", "topics": []},
+                "participation": [],
+            }
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+
+def _plant_seed_file(journal: Path, note: backdrop.DatedEntityNote, weekly: str) -> Path:
+    ent = backdrop.CAST_BY_SLUG[note.slug]
+    ent_dir = journal / "facets" / note.facet / "entities" / note.slug
+    ent_dir.mkdir(parents=True)
+    seed_text = ent.observations[0] if ent.observations else ent.description
+    obs = ent_dir / "observations.jsonl"
+    obs.write_text(
+        backdrop._baseline_observation_line(1, seed_text) + "\n" + weekly + "\n",
+        encoding="utf-8",
+    )
+    (ent_dir / "entity.json").write_text(
+        json.dumps(
+            {
+                "entity_id": note.slug,
+                "description": "old",
+                "attached_at": 5,
+                "updated_at": 6,
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    return obs
+
+
+def test_writing_role_does_not_name_new_place() -> None:
+    role = backdrop.PRINCIPAL_FACET_ROLES["writing"]
+    assert role == "Poet and playwright at the table in Bishopsgate."
+    assert "New Place" not in role
+    assert "and New Place" not in Path(backdrop.__file__).read_text(encoding="utf-8")
+
+
+def test_dated_note_catalog_stays_inside_known_facets() -> None:
+    backdrop._validate_dated_entity_notes()
+    slugs = {note.slug for note in backdrop.DATED_ENTITY_NOTES}
+    assert slugs == set(_DATED_NOTE_SLUGS)
+    for note in backdrop.DATED_ENTITY_NOTES:
+        assert "New Place" not in note.content
+        assert "Hamnet" not in note.content
+        assert "executed at Tyburn" not in note.content
+        assert "1596" not in note.content
+        assert "deed" not in note.content.lower()
+    assert any(note.chronicle_needles for note in backdrop.DATED_ENTITY_NOTES)
+
+
+def test_dated_observation_clock_matches_weekly_london_nine() -> None:
+    for source_day in ("20250102", "20250630", "20251229"):
+        iso = f"{source_day[0:4]}-{source_day[4:6]}-{source_day[6:8]}"
+        expected = converter.to_epoch_ms(
+            f"{iso}T21:00:00{converter.london_offset_str(date.fromisoformat(iso))}"
+        )
+        assert backdrop._observed_at_2100_london_ms(source_day) == expected
+
+
+def test_apply_dated_entity_notes_skips_import_activities_and_keeps_weekly_rows(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    note = next(
+        item
+        for item in backdrop.DATED_ENTITY_NOTES
+        if item.slug == "giles_allen" and item.source_day == "20250225"
+    )
+    weekly = '{"content": "Leave this weekly row.", "observed_at": 1, "source_day": "20250102"}'
+    obs = _plant_seed_file(journal, note, weekly)
+    _plant_note_activity(journal, note, activity_id="import_imp_04")
+    bystander = journal / "facets" / "company" / "entities" / "richard_burbage" / "observations.jsonl"
+    bystander.parent.mkdir(parents=True)
+    bystander_body = '{"content": "He keeps the glove.", "observed_at": 2, "source_day": "20250104"}\n'
+    bystander.write_text(bystander_body, encoding="utf-8")
+    before = obs.read_bytes()
+
+    summary = backdrop.apply_dated_entity_notes(journal)
+    assert obs.read_bytes() == before
+    assert bystander.read_text(encoding="utf-8") == bystander_body
+    assert f"company/giles_allen/{note.source_day}" in summary["skipped_no_evidence"]
+    assert summary["added_count"] == 0
+
+
+def test_apply_dated_entity_notes_appends_once_and_refreshes_last_seen(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    note = next(
+        item
+        for item in backdrop.DATED_ENTITY_NOTES
+        if item.slug == "giles_allen" and item.source_day == "20250225"
+    )
+    weekly = '{"content": "Leave this weekly row.", "observed_at": 1, "source_day": "20250102"}'
+    obs = _plant_seed_file(journal, note, weekly)
+    _plant_note_activity(journal, note, activity_id="meeting_100000_720")
+
+    summary = backdrop.apply_dated_entity_notes(journal)
+    assert summary["added"] == [f"facets/company/entities/giles_allen/observations.jsonl:{note.source_day}"]
+    lines = obs.read_text(encoding="utf-8").splitlines()
+    assert lines[1] == weekly
+    added = json.loads(lines[-1])
+    assert added["content"] == note.content
+    assert added["source_day"] == note.source_day
+    assert added["observed_at"] == backdrop._observed_at_2100_london_ms(note.source_day)
+    assert set(added) == {"content", "observed_at", "source_day"}
+    link = json.loads((obs.parent / "entity.json").read_text(encoding="utf-8"))
+    assert link["last_seen"] == note.source_day
+    assert link["attached_at"] == 5
+    assert link["description"] == backdrop.CAST_BY_SLUG[note.slug].description
+    assert '"last_seen": null' not in (obs.parent / "entity.json").read_text(encoding="utf-8")
+
+    again_bytes = obs.read_bytes()
+    second = backdrop.apply_dated_entity_notes(journal)
+    assert obs.read_bytes() == again_bytes
+    assert second["added_count"] == 0
+    assert second["already_present"] >= 1
+
+
+def test_heneage_note_needs_the_chronicle_sentence(tmp_path: Path) -> None:
+    journal = tmp_path / "journal"
+    note = next(item for item in backdrop.DATED_ENTITY_NOTES if item.slug == "thomas_heneage")
+    weekly = '{"content": "Leave this weekly row.", "observed_at": 1, "source_day": "20250102"}'
+    obs = _plant_seed_file(journal, note, weekly)
+    _plant_note_activity(journal, note, activity_id="call_190000_180")
+    assert backdrop.apply_dated_entity_notes(journal)["added_count"] == 0
+
+    chronicle = journal / "chronicle" / note.source_day / "talents"
+    chronicle.mkdir(parents=True)
+    (chronicle / "morning_briefing.json").write_text(
+        json.dumps({"text": " ".join(note.chronicle_needles)}) + "\n",
+        encoding="utf-8",
+    )
+    summary = backdrop.apply_dated_entity_notes(journal)
+    assert summary["added_count"] == 1
+    added = json.loads(obs.read_text(encoding="utf-8").splitlines()[-1])
+    assert added["content"] == note.content
+    assert "id" not in added
+
+
+def _new_place_leaks(journal: Path) -> list[str]:
+    hits: list[str] = []
+    candidates = list((journal / "entities").glob("*/entity.json"))
+    candidates.extend((journal / "facets").glob("*/entities/*/entity.json"))
+    candidates.extend((journal / "facets").glob("*/entities/*/observations.jsonl"))
+    for path in candidates:
+        if "new_place" in path.parts:
+            continue
+        if "New Place" in path.read_text(encoding="utf-8"):
+            hits.append(path.relative_to(journal).as_posix())
+    return hits
+
+
+def _assert_dated_notes_on_tree(journal: Path) -> None:
+    assert journal.is_dir(), journal
+    unsupported = [
+        f"{note.facet}/{note.slug}/{note.source_day}"
+        for note in backdrop.DATED_ENTITY_NOTES
+        if not backdrop.dated_note_supported(journal, note)
+    ]
+    assert unsupported == []
+    for note in backdrop.DATED_ENTITY_NOTES:
+        path = journal / "facets" / note.facet / "entities" / note.slug / "observations.jsonl"
+        found = False
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            obj = json.loads(line)
+            if obj.get("source_day") == note.source_day and obj.get("content") == note.content:
+                assert set(obj) == {"content", "observed_at", "source_day"}
+                assert obj["observed_at"] == backdrop._observed_at_2100_london_ms(note.source_day)
+                found = True
+        assert found, f"{note.slug} {note.facet} {note.source_day}"
+    assert _new_place_leaks(journal) == []
+    writing = json.loads(
+        (journal / "facets" / "writing" / "entities" / "william_shakespeare" / "entity.json").read_text()
+    )
+    assert writing["description"] == backdrop.PRINCIPAL_FACET_ROLES["writing"]
+    assert "New Place" not in writing["description"]
+    for content in _baseline_contents(
+        journal / "facets" / "writing" / "entities" / "william_shakespeare" / "observations.jsonl"
+    ):
+        assert "New Place" not in content
+    index = backdrop.facet_entity_last_seen_index(journal)
+    for path in sorted((journal / "facets").glob("*/entities/*/entity.json")):
+        text = path.read_text(encoding="utf-8")
+        assert '"last_seen": null' not in text
+        obj = json.loads(text)
+        if "entity_id" not in obj:
+            continue
+        got = obj.get("last_seen")
+        expected = index.get((path.parents[2].name, obj["entity_id"]))
+        assert got == expected, path
+        if got is not None:
+            assert isinstance(got, str) and len(got) == 8 and got.isdigit()
+    for event_id, start, title, slugs, sentence in _RECORDED_BIRTHDAYS:
+        del event_id, start, title
+        for slug in slugs:
+            ent = backdrop.CAST_BY_SLUG[slug]
+            for facet in ent.facets:
+                contents = _baseline_contents(
+                    journal / "facets" / facet / "entities" / slug / "observations.jsonl"
+                )
+                assert any(item == sentence or item.startswith(sentence) for item in contents)
+    # Workshop carries the row on every facet. Live already had it on household
+    # only; the other live facets are not a copy of the workshop file.
+    dorcas_facets = (
+        backdrop.CAST_BY_SLUG["dorcas_ansell"].facets
+        if journal == BACKDROP_BUILD_DIR
+        else ("household",)
+    )
+    for facet in dorcas_facets:
+        text = (
+            journal / "facets" / facet / "entities" / "dorcas_ansell" / "observations.jsonl"
+        ).read_text(encoding="utf-8")
+        assert _DORCAS_NEW_YEAR_WEEKLY in text.splitlines()
+
+
+def test_dated_entity_notes_are_on_workshop_and_live() -> None:
+    """Both built journals carry the grounded notes. A missing live tree fails loudly."""
+    assert LIVE_WILLIAM_JOURNAL.is_dir()
+    for journal in (BACKDROP_BUILD_DIR, LIVE_WILLIAM_JOURNAL):
+        summary = backdrop.apply_dated_entity_notes(journal)
+        assert summary["skipped_no_evidence"] == []
+        assert summary["missing_observations"] == []
+        _assert_dated_notes_on_tree(journal)
+        before = {
+            path: path.read_bytes()
+            for path in (journal / "facets").glob("*/entities/*/*")
+            if path.suffix in {".json", ".jsonl"}
+        }
+        second = backdrop.apply_dated_entity_notes(journal)
+        after = {
+            path: path.read_bytes()
+            for path in (journal / "facets").glob("*/entities/*/*")
+            if path.suffix in {".json", ".jsonl"}
+        }
+        assert second["added_count"] == 0
+        assert second["skipped_no_evidence"] == []
+        assert before == after

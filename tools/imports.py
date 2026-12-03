@@ -435,6 +435,10 @@ def _build_talents_and_activity(
         "story": story_obj,
         "participation": activity_participation,
         "relations": story_relations,
+        # The names this function just wrote into sense.json, works included.
+        "active_entities": [
+            ent["name"] for ent in sense_obj["entities"] if isinstance(ent.get("name"), str)
+        ],
     }
 
     return sense_obj, projections, docs_obj, activity_record, detected_entities

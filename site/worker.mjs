@@ -18,7 +18,7 @@ export class WilliamReader extends DurableObject {
     const deadline = Date.now() + 75_000;
     while (true) {
       try {
-        const probe = await port.fetch("http://" + readerHost + "/api/shell");
+        const probe = await port.fetch("http://" + readerHost + "/api/shell", {signal: AbortSignal.timeout(3000)});
         const shell = await probe.json();
         if (probe.ok && shell.clock?.today === "20251231") break;
       } catch {

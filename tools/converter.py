@@ -32,9 +32,11 @@ if __package__ in (None, ""):
         PROJECT_ROOT,
         SETUP_COMPLETED_AT_MS,
         _deterministic_cid,
+        facet_entity_last_seen_index,
         generate_backdrop,
         write_calendar_backdrop,
         write_device_descriptions,
+        write_facet_link_entity_json,
     )
     from contracts import (  # type: ignore[import-not-found]
         DEFAULT_SOLSTONE_REPO,
@@ -58,9 +60,11 @@ else:
         PROJECT_ROOT,
         SETUP_COMPLETED_AT_MS,
         _deterministic_cid,
+        facet_entity_last_seen_index,
         generate_backdrop,
         write_calendar_backdrop,
         write_device_descriptions,
+        write_facet_link_entity_json,
     )
     from .contracts import (
         DEFAULT_SOLSTONE_REPO,
@@ -1606,16 +1610,13 @@ def _level_value(level: str) -> float:
     return {"high": 1.0, "low": 0.25}.get(level, 0.5)
 
 
-def build_sense_and_projections(
-    seg: SegmentSpec,
-    predecessor_seg_key: str | None,
-    timestamp_rfc3339: str,
-    registry: ContractRegistry,
-) -> tuple[dict[str, Any], dict[str, str]]:
-    """Build `talents/sense.json` and its 7 projections (`write_sense_and_change` parity)."""
-    entities: list[dict[str, Any]] = []
-    speakers: list[str] = []
+def _sense_entities(seg: SegmentSpec) -> list[dict[str, Any]]:
+    """The `entities` array written to this segment's `talents/sense.json`.
 
+    People first, then non-person `also_mentioned` works, books and projects.
+    Capped at 40, which is what the file stores.
+    """
+    entities: list[dict[str, Any]] = []
     for slug, raw_role in seg.people:
         role = _normalize_schema_role(raw_role)
         src = _source_for_kind(seg.kind, role)
@@ -1630,14 +1631,6 @@ def build_sense_and_projections(
                 "level": "high" if role == "attendee" else "medium",
             }
         )
-
-    if seg.kind in ("meeting", "call", "memo"):
-        seen_spk: set[str] = set()
-        for tl in seg.transcript_lines:
-            if tl.speaker and not tl.speaker.startswith("(") and tl.speaker not in seen_spk:
-                seen_spk.add(tl.speaker)
-                speakers.append(_entity_display_name(tl.speaker))
-
     for m_item in seg.also_mentioned:
         entities.append(
             {
@@ -1649,8 +1642,51 @@ def build_sense_and_projections(
                 "level": "medium",
             }
         )
+    return entities[:40]
 
-    entities = entities[:40]
+
+def _sense_entity_names(seg: SegmentSpec) -> list[str]:
+    """Display names `ActivityStateMachine` copies from one segment's sense entities."""
+    return [ent["name"] for ent in _sense_entities(seg) if isinstance(ent.get("name"), str)]
+
+
+def union_active_entity_names(per_segment: list[list[str]]) -> list[str]:
+    """`merge_entities` in `activity_state.rs`.
+
+    The first segment's names are stored as listed, duplicates included.
+    A later segment adds a name only when its trimmed lowercase form is new.
+    The stored spelling is the first one seen.
+    """
+    if not per_segment:
+        return []
+    out = list(per_segment[0])
+    seen = {name.strip().lower() for name in out}
+    for extra in per_segment[1:]:
+        for name in extra:
+            key = name.strip().lower()
+            if key not in seen:
+                seen.add(key)
+                out.append(name)
+    return out
+
+
+def build_sense_and_projections(
+    seg: SegmentSpec,
+    predecessor_seg_key: str | None,
+    timestamp_rfc3339: str,
+    registry: ContractRegistry,
+) -> tuple[dict[str, Any], dict[str, str]]:
+    """Build `talents/sense.json` and its 7 projections (`write_sense_and_change` parity)."""
+    entities = _sense_entities(seg)
+    speakers: list[str] = []
+
+    if seg.kind in ("meeting", "call", "memo"):
+        seen_spk: set[str] = set()
+        for tl in seg.transcript_lines:
+            if tl.speaker and not tl.speaker.startswith("(") and tl.speaker not in seen_spk:
+                seen_spk.add(tl.speaker)
+                speakers.append(_entity_display_name(tl.speaker))
+
     speakers = speakers[:16]
     topics = seg.sense_topics[:12]
     quotes = [{"speaker": spk, "text": txt} for spk, txt in seg.sense_quotes]
@@ -1865,7 +1901,7 @@ def _write_segment_files(
             {
                 "observer": seg.stream_name,
                 "qualified_count": len(seg.frames),
-                "raw": "screen.mp4",
+                "raw": PAGE_JPEG if jpeg else "screen.mp4",
             }
         ]
         md_blocks: list[str] = []
@@ -1892,8 +1928,11 @@ def _write_segment_files(
                 block += f"\n{fr.text}\n"
             md_blocks.append(block)
 
-        registry.validate_headered_jsonl("screen-jsonl", screen_lines, f"{seg.day_key}/{seg.segment_key}/screen.jsonl")
-        screen_jsonl_path = seg_dir / "screen.jsonl"
+        screen_jsonl_path = jpg_path.with_suffix(".jsonl") if jpeg else seg_dir / "screen.jsonl"
+        registry.validate_headered_jsonl("screen-jsonl", screen_lines, str(screen_jsonl_path))
+        if jpeg:
+            # An earlier conversion without a still used the generic screen filename.
+            (seg_dir / "screen.jsonl").unlink(missing_ok=True)
         screen_jsonl_path.write_text(
             "".join(json.dumps(line, sort_keys=True) + "\n" for line in screen_lines),
             encoding="utf-8",
@@ -2206,6 +2245,9 @@ def _write_segment_files(
         "story": story_obj,
         "participation": activity_participation_items,
         "relations": story_relations,
+        # Display names from this segment's sense, not participation slugs.
+        # `_join_continuation` unions the same list across a run.
+        "active_entities": _sense_entity_names(seg),
     }
 
     # 6. Daily detected entities for this facet
@@ -2250,6 +2292,10 @@ def _join_continuation(record: dict[str, Any], run: list[SegmentSpec], registry:
             )
     ordered = sorted(run, key=lambda s: s.segment_key)
     record["segments"] = [s.segment_key for s in ordered]
+    # Same order as `segments`: every linked sense name, works included.
+    record["active_entities"] = union_active_entity_names(
+        [_sense_entity_names(seg) for seg in ordered]
+    )
     # `completed` in activity_state.rs keeps the last tracked segment's level.
     record["level_avg"] = _level_value(_segment_level(ordered[-1]))
     record["created_at"] = record["updated_at"] = _segment_end_ms(ordered[-1])
@@ -2728,6 +2774,7 @@ def _write_week_outputs(
             }
         )
 
+    last_seen_index: dict[tuple[str, str], str] | None = None
     for slug, obs_rows in sorted(obs_by_entity.items()):
         # Determine target facets for this entity
         if slug in CAST_BY_SLUG:
@@ -2740,10 +2787,8 @@ def _write_week_outputs(
         for facet_name in target_facets:
             ent_subdir = journal_dir / "facets" / facet_name / "entities" / slug
             ent_subdir.mkdir(parents=True, exist_ok=True)
-            root_ent = journal_dir / "entities" / slug / "entity.json"
             target_ent = ent_subdir / "entity.json"
-            if root_ent.is_file() and not target_ent.is_file():
-                target_ent.write_bytes(root_ent.read_bytes())
+            link_was_missing = not target_ent.is_file()
             obs_file = ent_subdir / "observations.jsonl"
             existing_lines: list[str] = []
             if obs_file.is_file():
@@ -2764,6 +2809,27 @@ def _write_week_outputs(
             )
             out_lines = baseline_lines + [json.dumps(r, sort_keys=True) for r in sorted_week_obs]
             obs_file.write_text("\n".join(out_lines) + "\n", encoding="utf-8")
+            # A missing link is written after the week's rows, so last_seen can
+            # see them. Never copy the root entity.json: that file is a different
+            # schema and was how davy_gannet landed as a person record in a facet.
+            # An existing link is left alone; --refresh-entity-metadata owns it.
+            if not link_was_missing:
+                continue
+            ent = CAST_BY_SLUG.get(slug)
+            if ent is None:
+                continue
+            if last_seen_index is None:
+                last_seen_index = facet_entity_last_seen_index(journal_dir)
+            for line in out_lines:
+                if _is_baseline_observation(line):
+                    continue
+                day = json.loads(line).get("source_day")
+                if not isinstance(day, str) or len(day) != 8 or not day.isdigit():
+                    continue
+                prev = last_seen_index.get((facet_name, slug))
+                if prev is None or day > prev:
+                    last_seen_index[(facet_name, slug)] = day
+            write_facet_link_entity_json(journal_dir, facet_name, ent, last_seen_index)
 
 
 def main(argv: list[str] | None = None) -> int:

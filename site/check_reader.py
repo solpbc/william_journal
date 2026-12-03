@@ -7,7 +7,9 @@ from urllib.request import Request, urlopen
 base = sys.argv[1].rstrip("/")
 
 def get(path, **kwargs):
-    return urlopen(Request(base + path, **kwargs), timeout=95)
+    request = Request(base + path, **kwargs)
+    request.add_header("User-Agent", "williams-journal-site-check")
+    return urlopen(request, timeout=95)
 
 def record(path):
     with get(path) as resp:
@@ -20,8 +22,17 @@ status = record("/app/search/api/status")
 assert status["state"] == "ready" and status["pending_changes"] == 0
 assert status["indexed"] == status["discovered"] > 0
 search = record("/app/search/api/search?q=Romeo")
-assert "romeo" in json.dumps(search).lower() and len(json.dumps(search)) > 1000
-assert "20251231" in json.dumps(record("/app/map/api/index"))
+assert search["total"] > 0 and search["days"] and "romeo" in json.dumps(search["days"]).lower()
+coverage = {"start": "20250101", "end": "20251231"}
+assert record("/app/map/api/index")["coverage"] == coverage
+assert record("/app/body/api/index")["coverage"] == coverage
+body = record("/app/body/api/day/20251230")
+assert body["has_data"] and body["day"] == "20251230"
+for day in ("20250810", "20251022", "20251230"):
+    activities = record(f"/app/activities/api/day/{day}/view")["items"]
+    assert any(item.get("title") for item in activities)
+screens = record("/app/transcripts/api/segments/20250101")["segments"]
+assert any(row["stream"] == "desk" and row.get("think") == "thought" for row in screens)
 entity = "/app/entities/api/journal/entity/anne_shakespeare"
 before = record(entity)
 assert "Anne Shakespeare" in json.dumps(before)
@@ -35,4 +46,4 @@ except HTTPError as exc:
 else:
     raise AssertionError("The reader accepted an edit")
 assert record(entity) == before
-print(f"Journal {shell['version']}: fixed clock, prepared search, places, person, media range and read-only edit verified")
+print(f"Journal {shell['version']}: fixed clock, prepared search, places, body data, person, media range and read-only edit verified")

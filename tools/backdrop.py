@@ -107,7 +107,7 @@ ALL_ENTITIES: tuple[CastEntity, ...] = (*CANON_CAST, *FACET_EXTRA_ENTITIES)
 CAST_BY_SLUG: dict[str, CastEntity] = {ent.slug: ent for ent in ALL_ENTITIES}
 PRINCIPAL_FACET_ROLES = {
     "company": "Sharer, player, and poet in the Lord Chamberlain's Men.",
-    "writing": "Poet and playwright at the table in Bishopsgate and New Place.",
+    "writing": "Poet and playwright at the table in Bishopsgate.",
     "household": "Lodger at Mistress Ansell's house in St Helen's parish, Bishopsgate.",
     "stratford": "Husband to Anne, father to Susanna, Hamnet, and Judith, son to John and Mary in Henley Street.",
 }
@@ -190,33 +190,149 @@ def write_journal_config(journal_root: Path) -> None:
     _write_json_pretty(journal_root / "config" / "journal.json", config)
 
 
-def _write_facet_entity_link(journal_root: Path, facet_slug: str, ent: CastEntity) -> None:
-    """Write one `facets/<facet>/entities/<slug>/` link. Overwrites that link."""
-    desc = PRINCIPAL_FACET_ROLES[facet_slug] if ent.is_principal else ent.description
-    rel_obj = {
+_ACTIVITY_DAY_FILE = re.compile(r"^\d{8}\.jsonl$")
+
+
+def _consider_last_seen(
+    latest: dict[tuple[str, str], str],
+    facet: str,
+    entity: object,
+    day: object,
+) -> None:
+    if not isinstance(entity, str) or not entity:
+        return
+    if not isinstance(day, str) or len(day) != 8 or not day.isdigit():
+        return
+    key = (facet, entity)
+    prev = latest.get(key)
+    if prev is None or day > prev:
+        latest[key] = day
+
+
+def facet_entity_last_seen_index(journal_root: Path) -> dict[tuple[str, str], str]:
+    """Latest `YYYYMMDD` for each `(facet, entity)`.
+
+    Dated `activities/<YYYYMMDD>.jsonl` participation counts, and so does any
+    observation row that is not a seed baseline. `activities/activities.jsonl`
+    is the activity-definition file and is skipped. A seed row is not a sighting.
+    """
+    latest: dict[tuple[str, str], str] = {}
+    facets_root = journal_root / "facets"
+    if not facets_root.is_dir():
+        return latest
+    for facet_dir in sorted(path for path in facets_root.iterdir() if path.is_dir()):
+        facet = facet_dir.name
+        activities = facet_dir / "activities"
+        if activities.is_dir():
+            for path in sorted(activities.iterdir()):
+                if not path.is_file() or _ACTIVITY_DAY_FILE.fullmatch(path.name) is None:
+                    continue
+                for line in path.read_text(encoding="utf-8").splitlines():
+                    if not line.strip():
+                        continue
+                    try:
+                        obj = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    if not isinstance(obj, dict):
+                        continue
+                    day = obj.get("day") if isinstance(obj.get("day"), str) else path.stem
+                    for person in obj.get("participation") or []:
+                        if isinstance(person, dict):
+                            _consider_last_seen(latest, facet, person.get("entity_id"), day)
+        entities = facet_dir / "entities"
+        if not entities.is_dir():
+            continue
+        for obs_path in sorted(entities.glob("*/observations.jsonl")):
+            slug = obs_path.parent.name
+            for line in obs_path.read_text(encoding="utf-8").splitlines():
+                if not line.strip() or _is_seed_baseline_line(line):
+                    continue
+                try:
+                    obj = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if isinstance(obj, dict):
+                    _consider_last_seen(latest, facet, slug, obj.get("source_day"))
+    return latest
+
+
+def _facet_link_description(facet_slug: str, ent: CastEntity) -> str:
+    if ent.is_principal:
+        return PRINCIPAL_FACET_ROLES[facet_slug]
+    return ent.description
+
+
+def _facet_link_payload(
+    facet_slug: str,
+    ent: CastEntity,
+    *,
+    attached_at: int,
+    updated_at: int,
+    last_seen: str | None,
+) -> dict[str, Any]:
+    payload: dict[str, Any] = {
         "entity_id": ent.slug,
-        "description": desc,
-        "attached_at": SETUP_COMPLETED_AT_MS,
-        "updated_at": SETUP_COMPLETED_AT_MS,
-        "last_seen": "20250309",
+        "description": _facet_link_description(facet_slug, ent),
+        "attached_at": attached_at,
+        "updated_at": updated_at,
     }
+    if last_seen:
+        payload["last_seen"] = last_seen
+    return payload
+
+
+def write_facet_link_entity_json(
+    journal_root: Path,
+    facet_slug: str,
+    ent: CastEntity,
+    last_seen_index: dict[tuple[str, str], str] | None = None,
+) -> None:
+    """Write only the facet-link `entity.json`.
+
+    Never copies a root `entities/<slug>/entity.json`, and never writes
+    `observations.jsonl`. `attached_at` stays the journal setup clock: that
+    field is when the link was attached, not the day the person was first met.
+    `last_seen` is omitted when the facet has no activity and no non-seed
+    observation for this entity.
+    """
+    if last_seen_index is None:
+        last_seen_index = facet_entity_last_seen_index(journal_root)
+    payload = _facet_link_payload(
+        facet_slug,
+        ent,
+        attached_at=SETUP_COMPLETED_AT_MS,
+        updated_at=SETUP_COMPLETED_AT_MS,
+        last_seen=last_seen_index.get((facet_slug, ent.slug)),
+    )
+    _write_json_pretty(
+        journal_root / "facets" / facet_slug / "entities" / ent.slug / "entity.json",
+        payload,
+    )
+
+
+def _write_facet_entity_link(
+    journal_root: Path,
+    facet_slug: str,
+    ent: CastEntity,
+    last_seen_index: dict[tuple[str, str], str] | None = None,
+) -> None:
+    """Write one `facets/<facet>/entities/<slug>/` link. Overwrites that link."""
+    if last_seen_index is None:
+        last_seen_index = facet_entity_last_seen_index(journal_root)
+    desc = _facet_link_description(facet_slug, ent)
+    payload = _facet_link_payload(
+        facet_slug,
+        ent,
+        attached_at=SETUP_COMPLETED_AT_MS,
+        updated_at=SETUP_COMPLETED_AT_MS,
+        last_seen=last_seen_index.get((facet_slug, ent.slug)),
+    )
     ent_dir = journal_root / "facets" / facet_slug / "entities" / ent.slug
-    _write_json_pretty(ent_dir / "entity.json", rel_obj)
+    _write_json_pretty(ent_dir / "entity.json", payload)
 
     obs_texts = list(ent.observations) if ent.observations else [desc]
-    obs_lines = []
-    for obs_idx, obs_text in enumerate(obs_texts, start=1):
-        obs_lines.append(
-            json.dumps(
-                {
-                    "id": obs_idx,
-                    "content": obs_text,
-                    "source_day": "20250101",
-                    "observed_at": SETUP_COMPLETED_AT_MS,
-                },
-                ensure_ascii=False,
-            )
-        )
+    obs_lines = [_baseline_observation_line(obs_idx, obs_text) for obs_idx, obs_text in enumerate(obs_texts, start=1)]
     (ent_dir / "observations.jsonl").write_text("\n".join(obs_lines) + "\n", encoding="utf-8")
 
 
@@ -227,14 +343,783 @@ def ensure_facet_entity_links(journal_root: Path) -> int:
     activity. Returns how many links were created.
     """
     created = 0
+    last_seen_index = facet_entity_last_seen_index(journal_root)
     for ent in sorted(ALL_ENTITIES, key=lambda e: e.slug):
         for facet_slug in ent.facets:
             link = journal_root / "facets" / facet_slug / "entities" / ent.slug / "entity.json"
             if link.is_file():
                 continue
-            _write_facet_entity_link(journal_root, facet_slug, ent)
+            _write_facet_entity_link(journal_root, facet_slug, ent, last_seen_index)
             created += 1
     return created
+
+
+def _seed_observation_texts(ent: CastEntity, facet_slug: str) -> list[str]:
+    """Seed sentences for one facet link. Same choice as `_write_facet_entity_link`."""
+    if ent.observations:
+        return list(ent.observations)
+    if ent.is_principal:
+        return [PRINCIPAL_FACET_ROLES[facet_slug]]
+    return [ent.description]
+
+
+def _baseline_observation_line(index: int, content: str) -> str:
+    return json.dumps(
+        {
+            "id": index,
+            "content": content,
+            "source_day": "20250101",
+            "observed_at": SETUP_COMPLETED_AT_MS,
+        },
+        ensure_ascii=False,
+    )
+
+
+def _is_seed_baseline_line(line: str) -> bool:
+    """A backdrop seed row (`source_day` 20250101 with an `id`), never a week's own."""
+    if not line.strip():
+        return False
+    try:
+        obj = json.loads(line)
+    except json.JSONDecodeError:
+        return False
+    return isinstance(obj, dict) and obj.get("source_day") == "20250101" and "id" in obj
+
+
+def refresh_seed_observations(
+    journal_root: Path,
+    only_slugs: set[str] | None = None,
+) -> dict[str, Any]:
+    """Rewrite `source_day` 20250101 seed rows from world data.
+
+    Weekly observation lines stay byte-for-byte, in their original order.
+    `entity.json` is not opened for writing. A file whose seed lines already
+    match is not rewritten. A missing `observations.jsonl` is reported and
+    not created.
+    """
+    known = {ent.slug for ent in ALL_ENTITIES}
+    if only_slugs is not None:
+        unknown = sorted(only_slugs - known)
+        if unknown:
+            raise ValueError("unknown entity slugs: " + ", ".join(unknown))
+
+    updated: list[str] = []
+    unchanged = 0
+    missing: list[str] = []
+    for ent in sorted(ALL_ENTITIES, key=lambda item: item.slug):
+        if only_slugs is not None and ent.slug not in only_slugs:
+            continue
+        for facet_slug in ent.facets:
+            obs_path = journal_root / "facets" / facet_slug / "entities" / ent.slug / "observations.jsonl"
+            rel = obs_path.relative_to(journal_root).as_posix()
+            if not obs_path.is_file():
+                missing.append(rel)
+                continue
+            original = obs_path.read_text(encoding="utf-8")
+            other = [line for line in original.splitlines() if not _is_seed_baseline_line(line)]
+            desired = [
+                _baseline_observation_line(index, text)
+                for index, text in enumerate(_seed_observation_texts(ent, facet_slug), start=1)
+            ]
+            new_text = "\n".join(desired + other) + "\n"
+            if new_text == original:
+                unchanged += 1
+                continue
+            obs_path.write_text(new_text, encoding="utf-8")
+            updated.append(rel)
+    return {
+        "updated": updated,
+        "updated_count": len(updated),
+        "unchanged": unchanged,
+        "missing": missing,
+    }
+
+
+def _json_pretty(payload: Any) -> str:
+    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+
+
+def refresh_entity_metadata(
+    journal_root: Path,
+    only_slugs: set[str] | None = None,
+) -> dict[str, Any]:
+    """Update descriptions, facet `last_seen`, and seed rows already on disk.
+
+    Root `entity.json` changes only its `description`, and only when the text
+    differs. A facet link keeps `attached_at` and `updated_at`. A link with no
+    `entity_id` is a root-schema copy and is rebuilt at the setup clock.
+    `last_seen` is the latest activity or non-seed observation in that facet,
+    and the key is omitted when there is none.
+
+    Seed rows are rewritten only in a file that already has one. A weekly-only
+    file, including one whose only `20250101` row has no `id`, is not given a
+    seed and is not rewritten. A missing `observations.jsonl` is not created.
+    """
+    known = {ent.slug for ent in ALL_ENTITIES}
+    if only_slugs is not None:
+        unknown = sorted(only_slugs - known)
+        if unknown:
+            raise ValueError("unknown entity slugs: " + ", ".join(unknown))
+
+    last_seen_index = facet_entity_last_seen_index(journal_root)
+    root_updated: list[str] = []
+    root_unchanged = 0
+    root_missing: list[str] = []
+    facet_updated: list[str] = []
+    facet_unchanged = 0
+    facet_missing: list[str] = []
+    observations_updated: list[str] = []
+    observations_unchanged = 0
+    observations_missing: list[str] = []
+    observations_left_without_seed: list[str] = []
+
+    for ent in sorted(ALL_ENTITIES, key=lambda item: item.slug):
+        if only_slugs is not None and ent.slug not in only_slugs:
+            continue
+        root_path = journal_root / "entities" / ent.slug / "entity.json"
+        root_rel = root_path.relative_to(journal_root).as_posix()
+        if not root_path.is_file():
+            root_missing.append(root_rel)
+        else:
+            original = root_path.read_text(encoding="utf-8")
+            obj = json.loads(original)
+            if isinstance(obj, dict) and obj.get("description") != ent.description:
+                obj["description"] = ent.description
+                new_text = _json_pretty(obj)
+                if new_text != original:
+                    root_path.write_text(new_text, encoding="utf-8")
+                    root_updated.append(root_rel)
+                else:
+                    root_unchanged += 1
+            else:
+                root_unchanged += 1
+
+        for facet_slug in ent.facets:
+            link_path = journal_root / "facets" / facet_slug / "entities" / ent.slug / "entity.json"
+            link_rel = link_path.relative_to(journal_root).as_posix()
+            last_seen = last_seen_index.get((facet_slug, ent.slug))
+            if not link_path.is_file():
+                facet_missing.append(link_rel)
+            else:
+                original = link_path.read_text(encoding="utf-8")
+                try:
+                    stored = json.loads(original)
+                except json.JSONDecodeError:
+                    stored = None
+                if not isinstance(stored, dict) or "entity_id" not in stored:
+                    attached_at = SETUP_COMPLETED_AT_MS
+                    updated_at = SETUP_COMPLETED_AT_MS
+                else:
+                    attached_at = stored["attached_at"] if "attached_at" in stored else SETUP_COMPLETED_AT_MS
+                    updated_at = stored["updated_at"] if "updated_at" in stored else SETUP_COMPLETED_AT_MS
+                payload = _facet_link_payload(
+                    facet_slug,
+                    ent,
+                    attached_at=attached_at,
+                    updated_at=updated_at,
+                    last_seen=last_seen,
+                )
+                new_text = _json_pretty(payload)
+                if new_text == original:
+                    facet_unchanged += 1
+                else:
+                    link_path.write_text(new_text, encoding="utf-8")
+                    facet_updated.append(link_rel)
+
+            obs_path = link_path.parent / "observations.jsonl"
+            obs_rel = obs_path.relative_to(journal_root).as_posix()
+            if not obs_path.is_file():
+                observations_missing.append(obs_rel)
+                continue
+            original = obs_path.read_text(encoding="utf-8")
+            lines = original.splitlines()
+            if not any(_is_seed_baseline_line(line) for line in lines):
+                observations_left_without_seed.append(obs_rel)
+                continue
+            other = [line for line in lines if not _is_seed_baseline_line(line)]
+            desired = [
+                _baseline_observation_line(index, text)
+                for index, text in enumerate(_seed_observation_texts(ent, facet_slug), start=1)
+            ]
+            new_text = "\n".join(desired + other) + "\n"
+            if new_text == original:
+                observations_unchanged += 1
+                continue
+            obs_path.write_text(new_text, encoding="utf-8")
+            observations_updated.append(obs_rel)
+
+    return {
+        "root_updated": root_updated,
+        "root_updated_count": len(root_updated),
+        "root_unchanged": root_unchanged,
+        "root_missing": root_missing,
+        "facet_updated": facet_updated,
+        "facet_updated_count": len(facet_updated),
+        "facet_unchanged": facet_unchanged,
+        "facet_missing": facet_missing,
+        "observations_updated": observations_updated,
+        "observations_updated_count": len(observations_updated),
+        "observations_unchanged": observations_unchanged,
+        "observations_missing": observations_missing,
+        "observations_left_without_seed": observations_left_without_seed,
+    }
+
+
+@dataclass(frozen=True)
+class DatedEntityNote:
+    """One 2025 observation that may be appended when its evidence is on the tree."""
+
+    slug: str
+    facet: str
+    source_day: str
+    content: str
+    needles: tuple[str, ...]
+    chronicle_needles: tuple[str, ...] = ()
+
+
+# Representative 1595 events for entities that had only a 1 Jan seed. A row is
+# written only when every needle occurs in one non-import activity that day
+# (title, description, story body, topics, participation context) and, when
+# set, every chronicle needle occurs in one chronicle text file. import_*
+# activities are not evidence. Each tree is updated on its own.
+DATED_ENTITY_NOTES: tuple[DatedEntityNote, ...] = (
+    DatedEntityNote(
+        "a_midsummer_nights_dream", "writing", "20251117",
+        "The tradesmen and the lion go on the tables. The day he walked stays out of the note.",
+        ("Wrote of hard-handed men afraid of the lion", "tradesmen and the lion"),
+    ),
+    DatedEntityNote(
+        "a_midsummer_nights_dream", "writing", "20251201",
+        "A page holds the tailor who cannot read, and the man who plays the wall. The scene is not finished.",
+        ("Wrote a page of the hard-handed men", "tailor who cannot read", "man who plays the wall"),
+    ),
+    DatedEntityNote(
+        "a_midsummer_nights_dream", "writing", "20251212",
+        "The weaver's failure goes on the leaf in prose. The queen is left unwritten, and the play is not closed.",
+        ("Wrote the weaver waking", "left the queen unwritten"),
+    ),
+    DatedEntityNote(
+        "a_midsummer_nights_dream", "writing", "20251230",
+        "One page runs from the rehearsal to the waking. No ending is written.",
+        ("Wrote the page from the workmen to the queen", "one page from the rehearsal to the waking", "did not write an ending"),
+    ),
+    DatedEntityNote(
+        "richard_ii", "writing", "20250319",
+        "The second volume falls at the second Richard. Four columns are read standing, and no speech is begun.",
+        ("fell at the second Richard", "did not begin a speech"),
+    ),
+    DatedEntityNote(
+        "richard_ii", "writing", "20250604",
+        "The deposing, the prison and the end are named, and not drafted.",
+        ("Named the deposing, the prison and the end", "did not draft them"),
+    ),
+    DatedEntityNote(
+        "richard_ii", "company", "20250630",
+        "The king goes whole. Dick takes the forty leaves.",
+        ("Agreed to send the king whole", "Dick took the forty leaves"),
+    ),
+    DatedEntityNote(
+        "richard_ii", "company", "20250827",
+        "The joins come back, and Gaunt is played from a stool.",
+        ("Got the joins back and played Gaunt from a stool", "You played Gaunt from it"),
+    ),
+    DatedEntityNote(
+        "richard_ii", "company", "20250930",
+        "Thursday's bill names Richard the Second. Two kings, no author, no takings.",
+        ("Thursday's Richard the Second", "Two kings. No author. No takings."),
+    ),
+    DatedEntityNote(
+        "richard_ii", "company", "20251204",
+        "The cut book is opened. The deposition is not in the roll.",
+        ("Opened the cut book of Richard the Second", "the deposition is not in the roll"),
+    ),
+    DatedEntityNote(
+        "romeo_and_juliet", "writing", "20251020",
+        "The Capulet house goes down as orders and meats. He stays home from the play.",
+        ("Wrote the Capulet house", "orders and the meats", "stayed home from the play"),
+    ),
+    DatedEntityNote(
+        "romeo_and_juliet", "company", "20251104",
+        "Juliet is set a third under the note. No word is struck.",
+        ("Heard Juliet set a third under the note", "struck no word"),
+    ),
+    DatedEntityNote(
+        "romeo_and_juliet", "company", "20251201",
+        "The window is kept to eight lines for Juliet.",
+        ("Kept the window to eight lines for Juliet",),
+    ),
+    DatedEntityNote(
+        "romeo_and_juliet", "company", "20251203",
+        "The tragedy is run in apparel, and stopped on two hearings of one word.",
+        ("Ran the tragedy in apparel", "two hearings of one word"),
+    ),
+    DatedEntityNote(
+        "loves_labours_lost", "writing", "20250102",
+        "Berowne is folded for the walk back. The speech is not finished.",
+        ("Folded Berowne for the walk back", "did not finish the speech"),
+    ),
+    DatedEntityNote(
+        "loves_labours_lost", "company", "20250121",
+        "Heminges's line says Navarre ended this day. Nothing is written under it.",
+        ("Navarre ended this day", "Nothing was added under it"),
+    ),
+    DatedEntityNote(
+        "loves_labours_lost", "company", "20250421",
+        "Navarre is played on a stage twice the Cross Keys.",
+        ("Walked the stage and played Navarre", "twice the Cross Keys"),
+    ),
+    DatedEntityNote(
+        "loves_labours_lost", "company", "20251103",
+        "Love's Labour's Lost is played. The Rose's title is read, and he does not go.",
+        ("played Love's Labour's Lost", "did not go to the other"),
+    ),
+    DatedEntityNote(
+        "loves_labours_lost", "company", "20251120",
+        "Navarre is rehearsed as the book already has it.",
+        ("Rehearsed Navarre", "Took Navarre as written"),
+    ),
+    DatedEntityNote(
+        "lucrece", "writing", "20250122",
+        "No copy of Lucrece is taken from the stall.",
+        ("did not take a copy of Lucrece",),
+    ),
+    DatedEntityNote(
+        "venus_and_adonis", "writing", "20250122",
+        "Harrison says how the two poems sell, and asks for a third. None is promised.",
+        ("Heard how the two poems go", "did not promise a third poem"),
+    ),
+    DatedEntityNote(
+        "venus_and_adonis", "writing", "20250226",
+        "Venus will be printed again, smaller.",
+        ("Heard Venus will be printed again, smaller",),
+    ),
+    DatedEntityNote(
+        "sonnets", "writing", "20250207",
+        "A sonnet is fair-copied by one candle, with no title, number, or name.",
+        ("Fair-copied a sonnet by one candle", "did not put a title"),
+    ),
+    DatedEntityNote(
+        "sonnets", "writing", "20250720",
+        "The keyboard sonnet is fair-copied onto one leaf. One word in the couplet changes, and no name is put on it.",
+        ("Fair-copied the keyboard sonnet", "changed one word in the couplet"),
+    ),
+    DatedEntityNote(
+        "sonnets", "writing", "20250919",
+        "A sonnet can lie by leaving a man out. A letter cannot.",
+        ("a sonnet can lie by leaving a man out", "a letter cannot"),
+    ),
+    DatedEntityNote(
+        "holinshed", "writing", "20250319",
+        "The second volume falls at the second Richard and goes home. No speech is begun.",
+        ("second volume", "fell at the second Richard", "did not begin a speech"),
+    ),
+    DatedEntityNote(
+        "holinshed", "writing", "20250513",
+        "Holinshed and Daniel lie open at Richard's return from Ireland. No sentence is taken onto the sheet.",
+        ("Holinshed and Daniel lay open", "took no sentence onto the sheet"),
+    ),
+    DatedEntityNote(
+        "holinshed", "writing", "20250621",
+        "The king is written dying in a fight, and Gib stays on the Holinshed.",
+        ("Wrote him dying in a fight", "Stayed on the Holinshed"),
+    ),
+    DatedEntityNote(
+        "goldings_ovid", "writing", "20250113",
+        "The Golding stays under Gib. Fourteen lines are on the sheet, and forsworn comes three times.",
+        ("The Golding stayed under Gib", "forsworn comes three times"),
+    ),
+    DatedEntityNote(
+        "goldings_ovid", "writing", "20250705",
+        "The cat stays on the Golding while Brooke is opened at the Lent blank. No word goes into the dash.",
+        ("Opened Brooke at the Lent blank", "The cat stayed on the Golding"),
+    ),
+    DatedEntityNote(
+        "goldings_ovid", "writing", "20251102",
+        "Ovid is named among the dead who are in books. The tomb is not opened.",
+        ("Named Ovid, Marlowe, Kyd, and Greene", "did not open the tomb"),
+    ),
+    DatedEntityNote(
+        "arthur_brooke", "writing", "20250316",
+        "The two houses in Brooke are read, and no speech is added.",
+        ("Read the two houses in Brooke", "added no speech"),
+    ),
+    DatedEntityNote(
+        "arthur_brooke", "writing", "20250823",
+        "Brooke is opened. No line is taken out of it.",
+        ("Opened Brooke", "did not take a line out of it"),
+    ),
+    DatedEntityNote(
+        "arthur_brooke", "writing", "20251005",
+        "Brooke is read under the weight. The pen is not dipped.",
+        ("Read Brooke under the weight", "did not dip the pen"),
+    ),
+    DatedEntityNote(
+        "norths_plutarch", "writing", "20250504",
+        "The Plutarch is coming off in sheets. No price and no day are set.",
+        ("the Plutarch is coming off in sheets", "no price and no day"),
+    ),
+    DatedEntityNote(
+        "norths_plutarch", "writing", "20250516",
+        "The Plutarch lies unbound under a board. No sentence is copied.",
+        ("unbound under a board", "copied no sentence"),
+    ),
+    DatedEntityNote(
+        "the_theatre", "company", "20250421",
+        "On the way up to the Theatre, the Rose's bill and the company's own are read at the Bishopsgate post.",
+        ("On your way up to the Theatre", "the Rose's and your own company's"),
+    ),
+    DatedEntityNote(
+        "cross_keys_inn", "company", "20250204",
+        "The songs are rehearsed at the Cross Keys. A third song is refused.",
+        ("Rehearsed the songs at the Cross Keys", "refused a third song"),
+    ),
+    DatedEntityNote(
+        "cross_keys_inn", "company", "20250310",
+        "The winter house at the Cross Keys is cleared. Thirteen and four go into the host's hand.",
+        ("Cleared the winter house at the Cross Keys", "Thirteen and four"),
+    ),
+    DatedEntityNote(
+        "henley_street", "stratford", "20250330",
+        "Mother takes an arm at the Henley Street door, and says the two years.",
+        ("Gave Mother an arm at the Henley Street door", "said the two years"),
+    ),
+    DatedEntityNote(
+        "henley_street", "stratford", "20250404",
+        "The three shops are paid to the penny, and silence is bought at the Henley Street door.",
+        ("bought silence at the Henley Street door", "to the penny"),
+    ),
+    DatedEntityNote(
+        "henley_street", "stratford", "20251124",
+        "One pound comes back and one pound is still owed. The Henley Street news is taken and not improved.",
+        ("Took one pound back and heard the Henley Street news", "left one pound still owed"),
+    ),
+    DatedEntityNote(
+        "new_place", "stratford", "20250816",
+        "She walks him to the great house without its name. He looks a long time, asks neither whose nor what it cost, and offers three years, which are not taken.",
+        ("without the name", "asked neither whose nor what it cost", "did not take the three years"),
+    ),
+    DatedEntityNote(
+        "lord_chamberlains_men", "company", "20250315",
+        "The company's twenty pound stays under expected and does not go into the purse. Thirty-seven shillings and sixpence is entered as received.",
+        ("company's twenty pound stays under expected", "Entered thirty-seven shillings and sixpence as received"),
+    ),
+    DatedEntityNote(
+        "lord_chamberlains_men", "company", "20251229",
+        "My lord is content. Ten shillings come out of his purse, and the Queen's three nights stay on the other leaf.",
+        ("Heard my lord is content and took ten shillings", "ten shillings of his purse", "Queen's three nights"),
+    ),
+    DatedEntityNote(
+        "edward_hoby", "company", "20251207",
+        "Sir Edward summons him to Canon Row. The house and the hour are given, and no guest's name is put in the gap.",
+        ("Heard Sir Edward's summons to Canon Row", "whose house"),
+    ),
+    DatedEntityNote(
+        "edward_hoby", "company", "20251209",
+        "He presents his father-in-law's men and asks for no preface.",
+        ("edward_hoby", "Presented his father-in-law's men, and asked for no preface."),
+    ),
+    DatedEntityNote(
+        "margaret_hoby", "company", "20251209",
+        "She moves the candles, places the chair, and keeps the players standing.",
+        ("margaret_hoby", "Moved the candles, placed the chair, and kept the players standing."),
+    ),
+    DatedEntityNote(
+        "john_sincler", "company", "20250129",
+        "He is told to think of the reckoning. The lawyers are not claimed as a thing seen.",
+        ("Told Sincler to think of the reckoning", "did not claim the lawyers"),
+    ),
+    DatedEntityNote(
+        "john_sincler", "company", "20250218",
+        "He comes in in black, slower, and then nothing.",
+        ("Told Sincler to come slower, then nothing", "come slower, then nothing"),
+    ),
+    DatedEntityNote(
+        "john_sincler", "company", "20251226",
+        "He sets the quiet of the last, the owl, and the chair stirring.",
+        ("john_sincler", "Set the quiet of the last, and the owl, and the chair stirring."),
+    ),
+    DatedEntityNote(
+        "abraham_sturley", "stratford", "20250805",
+        "He asks the price, the measure and the place, and keeps their names off the table.",
+        ("abraham_sturley", "Asked the price, the measure and the place, and kept their names off the table."),
+    ),
+    DatedEntityNote(
+        "robert_devereux", "household", "20251117",
+        "He runs against Cumberland and does not speak.",
+        ("robert_devereux", "Ran against Cumberland. He did not speak to you."),
+    ),
+    DatedEntityNote(
+        "thomas_heneage", "company", "20251017",
+        "Sir Thomas Heneage is dead this day at the Savoy. Duty is sent with no request, and the question is who signs.",
+        ("Sent duty on Sir Thomas's death and asked who signs", "with no request"),
+        ("Sir Thomas Heneage died this day at the Savoy.",),
+    ),
+    DatedEntityNote(
+        "robert_southwell", "writing", "20250220",
+        "He is heard condemned, and it is to be tomorrow. The trial was not seen.",
+        ("Heard Southwell was condemned", "The answer was tomorrow"),
+    ),
+    DatedEntityNote(
+        "robert_southwell", "writing", "20250221",
+        "He is hanged. The hanging is not attended, and a likeness with the play is refused.",
+        ("Said Southwell was hanged", "did not go to the hanging", "refused a likeness"),
+    ),
+    DatedEntityNote(
+        "giles_allen", "company", "20250225",
+        "Allen's law is left with the family. A price is refused, and two Lent mornings are promised.",
+        ("left Allen's law with the family", "refused a price", "two Lent mornings"),
+    ),
+    DatedEntityNote(
+        "giles_allen", "company", "20250510",
+        "Allen's four-and-twenty pound a year is heard against the fourteen. A king is offered, and no term is agreed.",
+        ("Heard Allen's four-and-twenty pound a year", "against the fourteen", "agreed no term"),
+    ),
+    DatedEntityNote(
+        "giles_allen", "company", "20250512",
+        "Four-and-twenty pound is heard again. A long king is offered, and no term.",
+        ("Heard four-and-twenty pound and offered a long king", "offered a long king and no term"),
+    ),
+    DatedEntityNote(
+        "francis_langley", "company", "20250719",
+        "The goldsmith's name is heard from the boat, and the new timber. The boat is not left.",
+        ("goldsmith's name", "stayed in the boat", "Langley"),
+    ),
+)
+
+_CHRONICLE_TEXT_SUFFIXES = {".md", ".json", ".jsonl", ".txt"}
+_CHRONICLE_TEXT_MAX_BYTES = 400_000
+
+
+def _validate_dated_entity_notes() -> None:
+    seen: set[tuple[str, str, str, str]] = set()
+    for note in DATED_ENTITY_NOTES:
+        ent = CAST_BY_SLUG.get(note.slug)
+        if ent is None or note.facet not in ent.facets:
+            raise ValueError(f"dated note facet is not on the entity: {note.slug} {note.facet}")
+        if len(note.source_day) != 8 or not note.source_day.isdigit():
+            raise ValueError(f"dated note source_day is not YYYYMMDD: {note.slug} {note.source_day}")
+        if not note.content or not note.needles:
+            raise ValueError(f"dated note needs content and activity needles: {note.slug} {note.source_day}")
+        if "New Place" in note.content or "Hamnet" in note.content:
+            raise ValueError(f"dated note carries a forbidden name: {note.slug} {note.source_day}")
+        key = (note.slug, note.facet, note.source_day, note.content)
+        if key in seen:
+            raise ValueError(f"duplicate dated note: {note.slug} {note.facet} {note.source_day}")
+        seen.add(key)
+
+
+def _observed_at_2100_london_ms(source_day: str) -> int:
+    """21:00 Europe/London on `source_day`, in epoch milliseconds. Same clock as weekly notes."""
+    moment = datetime(
+        int(source_day[0:4]),
+        int(source_day[4:6]),
+        int(source_day[6:8]),
+        21,
+        0,
+        tzinfo=LONDON_TZ,
+    )
+    return int(moment.timestamp() * 1000)
+
+
+def _dated_observation_line(content: str, source_day: str) -> str:
+    return json.dumps(
+        {
+            "content": content,
+            "observed_at": _observed_at_2100_london_ms(source_day),
+            "source_day": source_day,
+        },
+        sort_keys=True,
+        ensure_ascii=False,
+    )
+
+
+def _activity_record_text(obj: dict[str, Any]) -> str:
+    story = obj.get("story") if isinstance(obj.get("story"), dict) else {}
+    parts = [
+        str(obj.get("title") or ""),
+        str(obj.get("description") or ""),
+        str(story.get("body") or ""),
+    ]
+    topics = story.get("topics") or []
+    if isinstance(topics, list):
+        parts.extend(str(topic) for topic in topics)
+    for person in obj.get("participation") or []:
+        if isinstance(person, dict):
+            parts.append(str(person.get("entity_id") or ""))
+            parts.append(str(person.get("context") or ""))
+    return "\n".join(parts)
+
+
+def _day_activity_texts(journal_root: Path, source_day: str) -> list[str]:
+    """Non-import activity text for one day, across every facet."""
+    texts: list[str] = []
+    facets = journal_root / "facets"
+    if not facets.is_dir():
+        return texts
+    for path in sorted(facets.glob(f"*/activities/{source_day}.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                obj = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if not isinstance(obj, dict):
+                continue
+            if str(obj.get("id") or "").startswith("import_"):
+                continue
+            texts.append(_activity_record_text(obj))
+    return texts
+
+
+def _day_chronicle_texts(journal_root: Path, source_day: str) -> list[str]:
+    day_dir = journal_root / "chronicle" / source_day
+    if not day_dir.is_dir():
+        return []
+    texts: list[str] = []
+    for path in sorted(day_dir.rglob("*")):
+        if not path.is_file() or path.suffix.lower() not in _CHRONICLE_TEXT_SUFFIXES:
+            continue
+        try:
+            if path.stat().st_size > _CHRONICLE_TEXT_MAX_BYTES:
+                continue
+            texts.append(path.read_text(encoding="utf-8", errors="replace"))
+        except OSError:
+            continue
+    return texts
+
+
+def _needles_in_one(texts: list[str], needles: tuple[str, ...]) -> bool:
+    if not needles:
+        return True
+    return any(all(needle in text for needle in needles) for text in texts)
+
+
+def dated_note_supported(journal_root: Path, note: DatedEntityNote) -> bool:
+    """True when this tree, on this day, holds every needle outside import_* activities."""
+    if not _needles_in_one(_day_activity_texts(journal_root, note.source_day), note.needles):
+        return False
+    if not note.chronicle_needles:
+        return True
+    return _needles_in_one(_day_chronicle_texts(journal_root, note.source_day), note.chronicle_needles)
+
+
+def _line_source_day(line: str) -> str:
+    try:
+        obj = json.loads(line)
+    except json.JSONDecodeError:
+        return ""
+    day = obj.get("source_day") if isinstance(obj, dict) else ""
+    return day if isinstance(day, str) else ""
+
+
+def _observation_present(lines: list[str], source_day: str, content: str) -> bool:
+    for line in lines:
+        if not line.strip() or _is_seed_baseline_line(line):
+            continue
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(obj, dict) and obj.get("source_day") == source_day and obj.get("content") == content:
+            return True
+    return False
+
+
+def _insert_dated_observation(lines: list[str], new_line: str, source_day: str) -> list[str]:
+    """Keep seed lines and existing other lines. Place the new row by source_day."""
+    seeds: list[str] = []
+    others: list[str] = []
+    for line in lines:
+        if not line.strip():
+            continue
+        if _is_seed_baseline_line(line):
+            seeds.append(line)
+        else:
+            others.append(line)
+    placed = False
+    merged: list[str] = []
+    for line in others:
+        if not placed and _line_source_day(line) > source_day:
+            merged.append(new_line)
+            placed = True
+        merged.append(line)
+    if not placed:
+        merged.append(new_line)
+    return seeds + merged
+
+
+def apply_dated_entity_notes(journal_root: Path) -> dict[str, Any]:
+    """Append grounded dated notes, then refresh seeds, descriptions, and last_seen.
+
+    A note is skipped when its needles are not on this tree. An existing
+    weekly row is not rewritten. A missing observations file is not created.
+    `william_shakespeare` is refreshed with the noted entities so the writing
+    role and every last_seen stay on the on-disk index. `last_seen` is omitted
+    when the index has none, and is never written as null.
+    """
+    _validate_dated_entity_notes()
+    activity_cache: dict[str, list[str]] = {}
+    chronicle_cache: dict[str, list[str]] = {}
+
+    def supported(note: DatedEntityNote) -> bool:
+        if note.source_day not in activity_cache:
+            activity_cache[note.source_day] = _day_activity_texts(journal_root, note.source_day)
+        if not _needles_in_one(activity_cache[note.source_day], note.needles):
+            return False
+        if not note.chronicle_needles:
+            return True
+        if note.source_day not in chronicle_cache:
+            chronicle_cache[note.source_day] = _day_chronicle_texts(journal_root, note.source_day)
+        return _needles_in_one(chronicle_cache[note.source_day], note.chronicle_needles)
+
+    grouped: dict[tuple[str, str], list[DatedEntityNote]] = {}
+    for note in DATED_ENTITY_NOTES:
+        grouped.setdefault((note.slug, note.facet), []).append(note)
+
+    added: list[str] = []
+    already_present = 0
+    skipped_no_evidence: list[str] = []
+    missing_observations: list[str] = []
+
+    for (slug, facet), notes in grouped.items():
+        obs_path = journal_root / "facets" / facet / "entities" / slug / "observations.jsonl"
+        rel = obs_path.relative_to(journal_root).as_posix()
+        if not obs_path.is_file():
+            for note in notes:
+                if supported(note):
+                    missing_observations.append(f"{rel}:{note.source_day}")
+                else:
+                    skipped_no_evidence.append(f"{facet}/{slug}/{note.source_day}")
+            continue
+        lines = obs_path.read_text(encoding="utf-8").splitlines()
+        changed = False
+        for note in notes:
+            label = f"{facet}/{slug}/{note.source_day}"
+            if not supported(note):
+                skipped_no_evidence.append(label)
+                continue
+            if _observation_present(lines, note.source_day, note.content):
+                already_present += 1
+                continue
+            new_line = _dated_observation_line(note.content, note.source_day)
+            lines = _insert_dated_observation(lines, new_line, note.source_day)
+            changed = True
+            added.append(f"{rel}:{note.source_day}")
+        if changed:
+            obs_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    slugs = {note.slug for note in DATED_ENTITY_NOTES}
+    slugs.add("william_shakespeare")
+    metadata = refresh_entity_metadata(journal_root, only_slugs=slugs)
+    return {
+        "added": added,
+        "added_count": len(added),
+        "already_present": already_present,
+        "skipped_no_evidence": skipped_no_evidence,
+        "missing_observations": missing_observations,
+        "metadata": metadata,
+    }
 
 
 def write_entities_and_facets(journal_root: Path) -> dict[str, int]:
@@ -285,10 +1170,12 @@ def write_entities_and_facets(journal_root: Path) -> dict[str, int]:
         act_path.parent.mkdir(parents=True, exist_ok=True)
         act_path.write_text("\n".join(act_lines) + "\n", encoding="utf-8")
 
+    last_seen_index = facet_entity_last_seen_index(journal_root)
+    for facet_slug in sorted(FACET_DEFINITIONS):
         for ent in sorted(ALL_ENTITIES, key=lambda e: e.slug):
             if facet_slug not in ent.facets:
                 continue
-            _write_facet_entity_link(journal_root, facet_slug, ent)
+            _write_facet_entity_link(journal_root, facet_slug, ent, last_seen_index)
             facet_link_count += 1
 
     return {
@@ -2032,13 +2919,73 @@ def main(argv: list[str] | None = None) -> int:
         help="Refresh all 365 days' body.jsonl and solstone/apps/map/places.json in --output without touching converted weeks.",
     )
     parser.add_argument(
+        "--refresh-seed-observations",
+        action="store_true",
+        help=(
+            "Rewrite source_day 20250101 seed rows in existing observations.jsonl files "
+            "from world data. Weekly rows and entity.json are left as they are."
+        ),
+    )
+    parser.add_argument(
+        "--refresh-entity-metadata",
+        action="store_true",
+        help=(
+            "Update root and facet descriptions, facet last_seen, and seed rows that "
+            "already exist. Does not insert a seed into a weekly-only file, and does "
+            "not create a missing observations.jsonl."
+        ),
+    )
+    parser.add_argument(
+        "--apply-dated-entity-notes",
+        action="store_true",
+        help=(
+            "Append disk-grounded 2025 observations for the seed-only entities on "
+            "this tree, then refresh descriptions, seed rows, and last_seen for "
+            "those entities and william_shakespeare. A note whose evidence is absent "
+            "is skipped. Does not copy one journal onto another."
+        ),
+    )
+    parser.add_argument(
+        "--slugs",
+        type=str,
+        default=None,
+        help=(
+            "Comma-separated entity slugs for --refresh-seed-observations or "
+            "--refresh-entity-metadata. Default: every entity."
+        ),
+    )
+    parser.add_argument(
         "--days",
         type=str,
         default=None,
         help="Comma-separated YYYY-MM-DD dates to refresh with --refresh-body-and-places.",
     )
     args = parser.parse_args(argv)
-    if args.refresh_body_and_places:
+    refresh_modes = (
+        args.refresh_seed_observations,
+        args.refresh_entity_metadata,
+        args.refresh_body_and_places,
+        args.apply_dated_entity_notes,
+    )
+    if args.slugs and not (args.refresh_seed_observations or args.refresh_entity_metadata):
+        parser.error("--slugs requires --refresh-seed-observations or --refresh-entity-metadata")
+    if sum(bool(mode) for mode in refresh_modes) > 1:
+        parser.error("pass only one refresh mode")
+    only_slugs = None
+    if args.slugs:
+        only_slugs = {part.strip() for part in args.slugs.split(",") if part.strip()}
+    if args.refresh_seed_observations or args.refresh_entity_metadata or args.apply_dated_entity_notes:
+        try:
+            if args.refresh_seed_observations:
+                summary = refresh_seed_observations(args.output, only_slugs=only_slugs)
+            elif args.refresh_entity_metadata:
+                summary = refresh_entity_metadata(args.output, only_slugs=only_slugs)
+            else:
+                summary = apply_dated_entity_notes(args.output)
+        except ValueError as exc:
+            print(str(exc), file=sys.stderr)
+            return 1
+    elif args.refresh_body_and_places:
         only_days = {d.strip() for d in args.days.split(",") if d.strip()} if args.days else None
         summary = refresh_body_and_places(
             journal_root=args.output,

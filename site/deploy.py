@@ -21,4 +21,5 @@ config["containers"][0]["images"]["reader"]["build_vars"] = {"REVISION": revisio
 with tempfile.NamedTemporaryFile(mode="w", prefix=".deploy-", suffix=".json", dir=site) as handle:
     json.dump(config, handle)
     handle.flush()
-    subprocess.run([os.environ.get("WRANGLER", "wrangler"), "deploy", "--config", handle.name], cwd=root, check=True)
+    wrangler = [os.environ["WRANGLER"]] if os.environ.get("WRANGLER") else ["npx", "--yes", "wrangler@4.170.0"]
+    subprocess.run([*wrangler, "deploy", "--config", handle.name], cwd=root, check=True)
