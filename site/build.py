@@ -32,12 +32,12 @@ def main():
 
     # the landing
     html = (SRC / "index.html").read_text()
-    html = html.replace("{{SUN_SVG}}", (SRC / "sun.svg").read_text().strip()).replace("{{READER}}", reader)
+    html = html.replace("{{SUN_SVG}}", (SRC / "sun.svg").read_text().strip().replace("<svg ", '<svg aria-hidden="true" ', 1))
+    html = html.replace("{{THEATRE_SVG}}", (SRC / "theatre.svg").read_text().strip()).replace("{{READER}}", reader)
     left = re.findall(r"\{\{[A-Z_]+\}\}", html)
     assert not left, f"unfilled: {left}"
     (OUT / "index.html").write_text(html)
-    for f in sorted((SRC / "static").iterdir()):
-        shutil.copy2(f, OUT / "static" / f.name)
+    shutil.copytree(SRC / "static", OUT / "static", dirs_exist_ok=True)
     # files that sit at the site's root as they are (robots.txt, a sitemap, headers):
     # put them in src/root/, never in public/, which this script rebuilds from scratch
     if (SRC / "root").is_dir():
