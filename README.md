@@ -72,6 +72,8 @@ Home follows today's real date, so open a week or a day from the year directly, 
 
 A journal has an identity, and its mark is derived from it. This one's certificate is in `build/journal/link/ca/`, but its signing key is not distributed, so that nobody else can speak as this journal. A copy without the key serves, searches and reads normally, and under the full supervisor an agent on the same computer can connect through the agents app. Its mark shows as unavailable, though, and no phone or other device can pair with it.
 
+[Website deployment](site/README.md)
+
 ## license
 
 [CC BY-NC 4.0](LICENSE), covering the whole repository: the writing, the images, the audio, the journal and the code. You may share and adapt it for non-commercial purposes with attribution to sol pbc.

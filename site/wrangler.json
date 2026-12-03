@@ -1,0 +1,20 @@
+{
+  "name": "williams-journal",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-25",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {"enabled": false},
+  "routes": [
+    {"pattern": "williams-journal.org", "custom_domain": true},
+    {"pattern": "www.williams-journal.org", "custom_domain": true},
+    {"pattern": "read.williams-journal.org", "custom_domain": true}
+  ],
+  "assets": {"directory": "./public", "binding": "ASSETS", "run_worker_first": true},
+  "durable_objects": {"bindings": [{"name": "READER", "class_name": "WilliamReader"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["WilliamReader"]}],
+  "containers": [{
+    "class_name": "WilliamReader", "scheduling_policy": "durable_object",
+    "images": {"reader": {"dockerfile": "./reader/Dockerfile", "build_context": ".."}}
+  }]
+}

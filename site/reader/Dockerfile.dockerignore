@@ -1,0 +1,13 @@
+**
+!build/
+!build/journal/
+!build/journal/**
+build/journal/link/ca/private.pem
+!tools/
+!tools/stamp.py
+!site/
+!site/reader/
+!site/reader/Dockerfile
+!site/reader/prepare.py
+!site/reader/start.sh
+!site/reader/release.json
