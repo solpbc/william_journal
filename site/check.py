@@ -7,7 +7,7 @@
 It opens the landing at 1280, 768 and 390 wide in light and dark, and the
 desktop at 1440 and 390 and on three moments. It fails on a page error, a
 failed request, a request to any other host, sideways overflow on the landing,
-or a landing link to the journal that does not answer 200. With --live it
+an image that stays empty, or a landing link to the journal that does not answer 200. With --live it
 also follows those journal links. Screenshots go to --shots.
 """
 import argparse, functools, http.server, json, pathlib, re, socketserver, sys, threading, urllib.request
@@ -85,9 +85,12 @@ def main():
                     if href.endswith("/desktop/") and urlsplit(href).hostname != host:
                         row.setdefault("bad", []).append(f"desktop link leaves the site: {href}")
                 pg.set_viewport_size({"width": w, "height": pg.evaluate("document.documentElement.scrollHeight")})
+            # lazy images load once the page is tall enough to show them: wait, then fail on any that stayed empty
+            pg.wait_for_function("[...document.images].every(i => i.complete)", timeout=30000)
+            row["empty_images"] = pg.eval_on_selector_all("img", "xs => xs.filter(i => !i.naturalWidth).map(i => i.currentSrc || i.src)")
             pg.screenshot(path=str(shots / f"{tag}.png"))
             ctx.close()
-            if errs or bad or other or row.get("overflow", 0) > 0:
+            if errs or bad or other or row.get("overflow", 0) > 0 or row["empty_images"]:
                 fails.append(row)
             print(json.dumps(row))
 

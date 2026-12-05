@@ -2027,7 +2027,7 @@ def test_converter_gap_fill_writes_a_facet_link_and_leaves_an_existing_one(tmp_p
     assert "name" not in writing
 
 
-LIVE_WILLIAM_JOURNAL = Path("/var/tmp/agent-reveals-william/build/journal")
+LIVE_WILLIAM_JOURNAL = Path.home() / "retained/agent-reveals-william/build/journal"
 _DATED_NOTE_SLUGS = (
     "a_midsummer_nights_dream",
     "richard_ii",

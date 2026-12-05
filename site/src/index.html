@@ -6,6 +6,22 @@
 <title>William's journal · a year in the life of William Shakespeare, 1595</title>
 <meta name="description" content="a year in the life of William Shakespeare, 1595, kept as his journal. historical fiction from sol pbc, made with solstone. you can read all of it.">
 <meta name="theme-color" content="#0b1530">
+<link rel="canonical" href="https://williams-journal.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="William's journal">
+<meta property="og:url" content="https://williams-journal.org/">
+<meta property="og:title" content="William's journal · 1595">
+<meta property="og:description" content="a year in the life of William Shakespeare, 1595, kept as his journal. historical fiction from sol pbc, made with solstone. you can read all of it.">
+<meta property="og:image" content="https://williams-journal.org/static/og-share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="William's journal: a model-made portrait of William Shakespeare beside the title over a starry night sky">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="William's journal · 1595">
+<meta name="twitter:description" content="a year in the life of William Shakespeare, 1595, kept as his journal. historical fiction from sol pbc, made with solstone. you can read all of it.">
+<meta name="twitter:image" content="https://williams-journal.org/static/og-share.jpg">
+<meta name="twitter:image:alt" content="William's journal: a model-made portrait of William Shakespeare beside the title over a starry night sky">
 <link rel="icon" href="data:,">
 <link rel="preload" href="/static/fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/static/fonts/Cinzel.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,57 +34,119 @@
 
 /* William's desktop, the Theatre of Memory, is where these colours come from (desktop/index.html) */
 :root {
-  --night: #0b1530; --night-2: #101d3f; --gold: #c9a24a; --gold-2: #e8cd85; --wood: #3b2414; --wood-2: #5a3920;
+  --night: #0b1530; --night-2: #101d3f; --night-card: #122044;
+  --gold: #c9a24a; --gold-2: #e8cd85; --wood: #3b2414; --wood-2: #5a3920;
   --paper: #efe6cf; --paper-2: #f7f0de; --ink: #1d1914; --muted: #5f5443; --accent: #1f3a6e; --rule: rgba(60,45,25,.28);
   --on-night: #efe6cf; --on-night-soft: #c8c0ad;
-  --serif: "Garamond", "EB Garamond", Georgia, serif; --caps: "Cinzel", "Trajan Pro", serif;
+  --serif: "Garamond", "EB Garamond", Georgia, serif;
+  --caps: "Cinzel", "Trajan Pro", serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
   --wrap: 1120px;
 }
 * { box-sizing: border-box; }
-html { scroll-padding-top: 24px; }
-body { margin: 0; background: var(--night); color: var(--on-night); font: 400 20px/1.55 var(--serif); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+html { scroll-padding-top: 24px; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--night); color: var(--on-night); font: 400 20px/1.55 var(--serif); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; border-radius: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; border-radius: 2px; }
+[hidden] { display: none !important; }
 .wrap { width: min(var(--wrap), calc(100% - 40px)); margin: 0 auto; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--paper); color: var(--ink); padding: 8px 14px; z-index: 9; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--paper); color: var(--ink); padding: 10px 16px; z-index: 9; font-family: var(--sans); font-size: 14px; }
 .skip:focus { left: 12px; }
-.caps { font-family: var(--caps); letter-spacing: .14em; }
 .fleuron { display: block; text-align: center; color: var(--gold); font-size: 22px; line-height: 1; margin: 0 0 14px; }
 .fleuron::before, .fleuron::after { content: ""; display: inline-block; vertical-align: middle; width: 64px; height: 1px; background: currentColor; opacity: .55; margin: 0 14px; }
+.leaf .fleuron { color: var(--wood-2); }
 
 /* ---- the night ---- */
 .night { position: relative; background: var(--night) url(/static/stars.svg) center top / 1600px auto repeat; }
 .night::before { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 115%, rgba(31,58,110,.55), transparent 60%); pointer-events: none; }
 .night > * { position: relative; }
 
-header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
-.wordmark { font-family: var(--caps); font-weight: 700; letter-spacing: .16em; font-size: 17px; color: var(--gold-2); text-decoration: none; }
-.top nav { display: flex; gap: 22px; }
-.top nav a { font-family: var(--caps); font-size: 13px; letter-spacing: .16em; color: var(--on-night-soft); text-decoration: none; padding: 10px 0; }
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; }
+.wordmark { font-family: var(--caps); font-weight: 700; letter-spacing: .16em; font-size: 17px; color: var(--gold-2); text-decoration: none; padding: 8px 0; white-space: nowrap; }
+.top nav { display: flex; gap: 22px; align-items: center; }
+.top nav a { font-family: var(--caps); font-size: 13px; letter-spacing: .16em; color: var(--on-night-soft); text-decoration: none; padding: 10px 0; min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; }
 .top nav a:hover { color: var(--gold-2); }
 
-.hero { padding: 36px 0 0; overflow: hidden; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.hero { padding: 14px 0 0; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); gap: clamp(28px, 5vw, 60px); align-items: center; }
 .when { font-style: italic; color: var(--gold); font-size: 19px; margin: 0 0 10px; }
-h1 { font-family: var(--caps); font-weight: 700; color: var(--gold-2); font-size: clamp(42px, 6.4vw, 76px); line-height: 1.02; letter-spacing: .04em; margin: 0 0 22px; text-shadow: 0 2px 24px rgba(201,162,74,.18); }
-.lede { font-size: clamp(21px, 2.1vw, 24px); line-height: 1.5; color: var(--on-night); margin: 0 0 28px; max-width: 30em; }
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 26px; background: var(--gold); color: #1a1208; border: 1px solid var(--gold-2); border-radius: 3px; font-family: var(--caps); font-weight: 700; font-size: 15px; letter-spacing: .14em; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,240,200,.45), 0 6px 22px rgba(0,0,0,.35); }
+h1 { font-family: var(--caps); font-weight: 700; color: var(--gold-2); font-size: clamp(42px, 6.2vw, 74px); line-height: 1.02; letter-spacing: .04em; margin: 0 0 20px; text-shadow: 0 2px 24px rgba(201,162,74,.18); }
+.lede { font-size: clamp(20.5px, 2.05vw, 23.5px); line-height: 1.5; color: var(--on-night); margin: 0 0 26px; max-width: 30em; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 26px; background: var(--gold); color: #1a1208; border: 1px solid var(--gold-2); border-radius: 3px; font-family: var(--caps); font-weight: 700; font-size: 15px; letter-spacing: .14em; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,240,200,.45), 0 6px 22px rgba(0,0,0,.35); }
 .btn:hover { background: var(--gold-2); }
-.fine-night { font-style: italic; color: var(--on-night-soft); font-size: 17px; margin: 16px 0 0; }
+.today-link { display: inline-flex; align-items: center; min-height: 46px; font-style: italic; font-size: 18.5px; color: var(--gold-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.today-link:hover { text-decoration-thickness: 2px; color: #fff4d4; }
+.fine-night { font-style: italic; color: var(--on-night-soft); font-size: 17px; margin: 14px 0 0; max-width: 34em; }
 
 /* a cabinet from his desktop: a wooden window with brass studs */
 .cabinet { position: relative; background: linear-gradient(var(--wood-2), var(--wood)); padding: 10px; border-radius: 4px; box-shadow: 0 1px 0 rgba(232,205,133,.25) inset, 0 18px 50px rgba(0,0,0,.55); }
-.cabinet::before, .cabinet::after, .cabinet > .studs::before, .cabinet > .studs::after { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f4dd9a, #a8843c 60%, #5c4519); box-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.cabinet::before, .cabinet::after, .cabinet > .studs::before, .cabinet > .studs::after { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #f4dd9a, #a8843c 60%, #5c4519); box-shadow: 0 1px 2px rgba(0,0,0,.6); pointer-events: none; }
 .cabinet::before { left: 4px; top: 4px; } .cabinet::after { right: 4px; top: 4px; }
 .cabinet > .studs::before { left: 4px; bottom: 4px; } .cabinet > .studs::after { right: 4px; bottom: 4px; }
 .cabinet .bar { display: flex; align-items: baseline; gap: 10px; padding: 2px 12px 9px; color: var(--gold-2); font-family: var(--caps); font-size: 13.5px; letter-spacing: .16em; }
-.cabinet .bar i { font-family: var(--serif); letter-spacing: 0; font-size: 15px; color: #d8c08a; text-transform: none; }
-.cabinet img { border-radius: 2px; }
-.cabinet figcaption { padding: 10px 6px 2px; font-style: italic; font-size: 16px; line-height: 1.4; color: #e3d6b6; }
+.cabinet .bar i { font-family: var(--serif); letter-spacing: 0; font-size: 15.5px; color: #d8c08a; text-transform: none; }
+.cabinet img { border-radius: 2px; width: 100%; }
+.cabinet figcaption { padding: 10px 8px 3px; font-style: italic; font-size: 16px; line-height: 1.42; color: #e3d6b6; }
 
-.theatre { display: block; width: min(940px, 100%); margin: 8px auto 0; height: auto; }
+/* hero portrait medallion + audio welcome strip */
+.welcome-wrap { margin: clamp(20px, 2.8vw, 30px) auto 0; max-width: 960px; }
+.welcome-card {
+  position: relative;
+  background: var(--night-card);
+  border: 1px solid rgba(201,162,74,.48);
+  border-radius: 4px;
+  padding: clamp(18px, 2.6vw, 26px) clamp(18px, 3vw, 30px);
+  box-shadow: 0 14px 40px rgba(0,0,0,.42), inset 0 1px 0 rgba(232,205,133,.16);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 20px 26px;
+  align-items: center;
+}
+.welcome-card::before, .welcome-card::after {
+  content: ""; position: absolute; width: 8px; height: 8px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f4dd9a, #a8843c 65%, #5c4519);
+  top: 7px; pointer-events: none;
+}
+.welcome-card::before { left: 7px; }
+.welcome-card::after { right: 7px; }
+
+.will-medallion {
+  padding: 0; border: 0; background: none; cursor: zoom-in;
+  display: flex; flex-direction: column; align-items: center; gap: 7px;
+  color: var(--on-night-soft); text-align: center;
+}
+.will-medallion img {
+  width: 104px; height: 104px; border-radius: 50%; object-fit: cover; object-position: center 20%;
+  border: 2px solid var(--gold);
+  box-shadow: 0 0 0 4px var(--night-card), 0 0 0 5px rgba(201,162,74,.48), 0 8px 22px rgba(0,0,0,.45);
+}
+.will-medallion:hover img { border-color: var(--gold-2); }
+.will-medallion span { font-family: var(--caps); font-size: 11px; letter-spacing: .14em; color: var(--gold-2); }
+
+.welcome-eyebrow { font-family: var(--caps); font-size: 12.5px; letter-spacing: .18em; color: var(--gold-2); margin: 0 0 10px; font-weight: 700; }
+.audio-row { display: flex; align-items: center; gap: 14px; }
+.play-btn {
+  flex: none; width: 48px; height: 48px; border-radius: 50%;
+  background: var(--gold); color: #1a1208;
+  border: 1px solid var(--gold-2);
+  display: inline-flex; align-items: center; justify-content: center;
+  cursor: pointer; padding: 0;
+  box-shadow: inset 0 1px 0 rgba(255,240,200,.45), 0 4px 14px rgba(0,0,0,.35);
+}
+.play-btn:hover { background: var(--gold-2); }
+.play-btn svg { width: 18px; height: 18px; fill: currentColor; }
+.play-btn .icon-play { transform: translateX(1px); }
+.scrub-box { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.scrub { width: 100%; height: 34px; margin: 0; background: transparent; cursor: pointer; accent-color: var(--gold-2); }
+.audio-time { font-family: var(--sans); font-size: 12.5px; color: var(--on-night-soft); font-variant-numeric: tabular-nums; white-space: nowrap; flex: none; }
+.audio-quote { margin: 12px 0 0; font-style: italic; font-size: 18px; line-height: 1.5; color: var(--on-night); }
+.audio-note { margin: 8px 0 0; font-size: 15px; font-style: italic; color: var(--on-night-soft); }
+
+.theatre { display: block; width: min(940px, 100%); margin: 14px auto 0; height: auto; }
 .theatre .ring, .theatre .spoke { fill: none; stroke: var(--gold); stroke-width: 1; opacity: .38; }
 .theatre .stage { fill: #08102a; stroke: var(--gold); stroke-width: 1.2; opacity: .9; }
 .theatre .glyph { fill: var(--gold); font: 30px var(--serif); text-anchor: middle; opacity: .85; }
@@ -83,22 +161,29 @@ h1 { font-family: var(--caps); font-weight: 700; color: var(--gold-2); font-size
 .leaves p { margin: 0 0 14px; }
 .leaves .drop::first-letter { float: left; font-family: var(--caps); font-weight: 700; font-size: 62px; line-height: .9; padding: 4px 10px 0 0; color: var(--wood-2); }
 .leaf a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.leaf a:hover { text-decoration-thickness: 2px; }
 .more { font-family: var(--caps); font-size: 14px; letter-spacing: .14em; margin-top: 18px !important; }
-.more a { font-weight: 700; }
+.more a { font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
 
 .people { margin: 34px 0 0; padding-top: 28px; border-top: 1px solid var(--rule); }
 .people h3 { font-family: var(--caps); font-size: 14px; letter-spacing: .2em; color: var(--muted); margin: 0 0 20px; font-weight: 700; }
 .people ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 12px; }
 .people li { text-align: center; }
+.people a.person-link { display: block; text-decoration: none; color: var(--ink); padding: 4px 2px; border-radius: 4px; }
+.people a.person-link:focus-visible { outline-color: var(--accent); }
 .people img { width: 88px; height: 88px; border-radius: 50%; margin: 0 auto 10px; object-fit: cover; border: 2px solid var(--gold); box-shadow: 0 0 0 4px var(--paper), 0 0 0 5px rgba(168,132,60,.45); filter: sepia(.12); }
+.people a.person-link:hover img { border-color: var(--wood-2); box-shadow: 0 0 0 4px var(--paper), 0 0 0 6px var(--gold); filter: sepia(0); }
 .people b { display: block; font-family: var(--caps); font-size: 13px; letter-spacing: .08em; line-height: 1.3; font-weight: 700; }
+.people a.person-link b { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.people a.person-link:hover b { text-decoration-thickness: 2px; }
 .people span { display: block; font-style: italic; font-size: 15.5px; line-height: 1.3; color: var(--muted); }
 .people p { font-style: italic; color: var(--muted); font-size: 16px; margin: 22px 0 0; }
 
 /* ---- the three days ---- */
-.days { padding: clamp(64px, 9vw, 110px) 0; }
-.head { text-align: center; max-width: 36em; margin: 0 auto clamp(34px, 5vw, 52px); }
+.days { padding: clamp(60px, 8.5vw, 102px) 0; }
+.head { text-align: center; max-width: 38em; margin: 0 auto clamp(34px, 5vw, 52px); }
 .head p { color: var(--on-night-soft); margin: 0; }
+.leaf .head p { color: var(--muted); }
 .day-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 30px); }
 .day { display: flex; flex-direction: column; }
 .day .page { flex: 1; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); padding: 18px 20px 20px; margin-top: 10px; border-radius: 2px; }
@@ -106,10 +191,39 @@ h1 { font-family: var(--caps); font-weight: 700; color: var(--gold-2); font-size
 .day .page p { margin: 0 0 14px; font-size: 18.5px; line-height: 1.5; }
 .day .page .more { margin-top: auto !important; padding-top: 4px; }
 .day .page a { color: var(--accent); }
-.day .bar { justify-content: space-between; }
+.day .bar { justify-content: space-between; margin: 0; font-weight: 700; }
+
+/* real voice memo strip beneath the three days */
+.memo-band {
+  margin: clamp(32px, 4.5vw, 48px) auto 0;
+  max-width: 820px;
+  background: var(--night-card);
+  border: 1px solid rgba(201,162,74,.44);
+  border-radius: 4px;
+  padding: clamp(18px, 2.6vw, 26px) clamp(18px, 3vw, 28px);
+  box-shadow: 0 12px 34px rgba(0,0,0,.38);
+}
+.memo-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; margin-bottom: 12px; }
+.memo-head .welcome-eyebrow { margin: 0; }
+.memo-day-link { font-style: italic; font-size: 16.5px; color: var(--gold-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; padding: 6px 0; min-height: 44px; display: inline-flex; align-items: center; }
+.memo-day-link:hover { text-decoration-thickness: 2px; }
+
+/* ---- other ways to see his year (gallery band on parchment) ---- */
+.gal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 2.8vw, 32px); }
+.gal-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.gal-card .cabinet { flex: 1; display: flex; flex-direction: column; box-shadow: 0 1px 0 rgba(232,205,133,.25) inset, 0 12px 30px rgba(29,25,20,.22); }
+.gal-card:hover .cabinet { background: linear-gradient(#674226, #432a18); }
+.gal-card:focus-visible { outline-color: var(--accent); outline-offset: 4px; }
+.gal-card img { aspect-ratio: 16 / 10; object-fit: cover; object-position: center top; background: #0d1528; }
+.gal-card .gal-cap { flex: 1; background: var(--paper-2); color: var(--ink); padding: 14px 16px 16px; margin-top: 8px; border-radius: 2px; font-size: 17.5px; line-height: 1.45; }
+.gal-card .gal-cap b { color: var(--accent); font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.gal-card:hover .gal-cap b { text-decoration-thickness: 2px; }
+.gal-foot { text-align: center; margin-top: clamp(26px, 4vw, 40px); }
+.gal-foot .more { margin: 0 0 8px !important; font-size: 15px; }
+.gal-credit { margin: 0 auto; max-width: 44em; font-style: italic; font-size: 16px; color: var(--muted); }
 
 /* ---- the desktop ---- */
-.desk { padding: 0 0 clamp(64px, 9vw, 110px); }
+.desk { padding: clamp(60px, 8.5vw, 102px) 0; }
 .desk-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
 .desk p { margin: 0 0 16px; }
 .cabinets { list-style: none; margin: 4px 0 26px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
@@ -117,31 +231,52 @@ h1 { font-family: var(--caps); font-weight: 700; color: var(--gold-2); font-size
 .cabinets li span { color: var(--gold); width: 1.1em; text-align: center; flex: none; }
 
 /* ---- made with solstone: from today, in solstone's own type ---- */
-.made { background: #FCF3E4; border-top: 1px solid var(--gold); color: #1A1A1A; font-family: "Inter", system-ui, sans-serif; font-size: 17px; line-height: 1.6; padding: clamp(48px, 7vw, 80px) 0; }
-.made-inner { display: grid; grid-template-columns: 56px minmax(0, 40em); gap: 22px; align-items: start; justify-content: center; }
+.made { background: #FCF3E4; border-top: 1px solid var(--gold); color: #1A1A1A; font-family: var(--sans); font-size: 17px; line-height: 1.6; padding: clamp(48px, 7vw, 80px) 0; }
+.made-inner { display: grid; grid-template-columns: 56px minmax(0, 41em); gap: 22px; align-items: start; justify-content: center; }
 .made svg { width: 56px; height: 56px; }
-.made h2 { font: 700 22px/1.3 "Inter", system-ui, sans-serif; margin: 0 0 8px; letter-spacing: 0; }
+.made h2 { font: 700 22px/1.3 var(--sans); margin: 0 0 8px; letter-spacing: 0; color: #1A1A1A; }
 .made p { margin: 0 0 12px; }
-.made a { color: #A15F17; font-weight: 700; text-underline-offset: 3px; }
+.made .made-sub { color: #5B5246; font-size: 15.5px; }
+.made a { color: #A15F17; font-weight: 700; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; }
+.made a:hover { text-decoration-thickness: 2px; }
+.made a:focus-visible { outline-color: #B06A1A; }
 
 footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
 .end .row { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: baseline; justify-content: space-between; }
-.end nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
-.end nav a { font-family: var(--caps); font-size: 13px; letter-spacing: .14em; color: var(--on-night-soft); text-decoration: none; padding: 8px 0; }
+.end nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.end nav a { font-family: var(--caps); font-size: 13px; letter-spacing: .14em; color: var(--on-night-soft); text-decoration: none; padding: 10px 0; min-height: 44px; display: inline-flex; align-items: center; }
 .end nav a:hover { color: var(--gold-2); }
-.end p { margin: 0; font-style: italic; font-size: 16px; color: var(--on-night-soft); max-width: 40em; }
+.end p { margin: 0; font-style: italic; font-size: 16px; color: var(--on-night-soft); max-width: 42em; }
+
+/* portrait lightbox dialog */
+dialog.lightbox { padding: 0; border: 0; background: transparent; max-width: min(560px, calc(100vw - 32px)); color: var(--on-night); overflow: visible; }
+dialog.lightbox::backdrop { background: rgba(6, 11, 24, .82); }
+.lb-box { position: relative; margin: 0; }
+.lb-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 2px 12px 10px; }
+.lb-close { min-width: 44px; min-height: 44px; padding: 6px 12px; border-radius: 3px; background: var(--night-card); color: var(--gold-2); border: 1px solid var(--gold); font: 700 13px var(--caps); letter-spacing: .1em; cursor: pointer; }
+.lb-close:hover { background: var(--gold); color: #1a1208; }
 
 @media (max-width: 980px) {
   .desk-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
-  .hero-grid, .leaves, .day-grid { grid-template-columns: 1fr; }
+  .hero-grid, .leaves, .day-grid, .gal-grid { grid-template-columns: 1fr; }
   .day-grid, .hero-grid > figure { width: 100%; max-width: 560px; margin: 0 auto !important; }
-  .theatre { margin-top: 28px; }
+  .theatre { margin-top: 24px; }
+}
+@media (max-width: 620px) {
+  .welcome-card { grid-template-columns: 1fr; gap: 14px; }
+  .will-medallion { flex-direction: row; text-align: left; gap: 14px; }
+  .will-medallion img { width: 76px; height: 76px; }
 }
 @media (max-width: 520px) {
+  .wrap { width: calc(100% - 28px); }
   body { font-size: 19px; }
+  header.top { padding: 10px 0; gap: 8px; }
+  .wordmark { font-size: 12.5px; letter-spacing: .06em; }
   .top nav a.hide-sm { display: none; }
+  .top nav { gap: 11px; }
+  .top nav a { font-size: 10.5px; letter-spacing: .06em; }
   .people ul { gap: 16px 6px; }
   .people img { width: 64px; height: 64px; box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px rgba(168,132,60,.45); }
   .people b { font-size: 11.5px; letter-spacing: .04em; }
@@ -161,6 +296,7 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
     <header class="top">
       <a class="wordmark" href="/">William's journal</a>
       <nav aria-label="main">
+        <a href="#gallery">other views</a>
         <a href="/desktop/">his desktop</a>
         <a class="hide-sm" href="https://github.com/solpbc/william_journal">the source</a>
       </nav>
@@ -174,7 +310,10 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
           <p class="when"><span aria-hidden="true">Wednesday the xxxj of December, 1595</span><span class="vh">Wednesday 31 December 1595</span></p>
           <h1 id="hero-title">William's journal</h1>
           <p class="lede">a year in the life of William Shakespeare, 1595, kept as his journal. the people, places and events follow the historical record as far as it goes. the days themselves are invented.</p>
-          <a class="btn" href="{{READER}}/app/home/">open his journal</a>
+          <div class="hero-actions">
+            <a class="btn" href="{{READER}}/app/home/">open his journal</a>
+            <a class="today-link" id="todayLink" data-reader="{{READER}}" href="{{READER}}/app/activities/20251231">or read 31 December</a>
+          </div>
           <p class="fine-night">it opens on 31 December, the last night of his year. you can read all of it and change none of it.</p>
         </div>
         <figure class="cabinet" style="margin:0">
@@ -184,10 +323,38 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
           <figcaption>31 December, 21:30: the coffer, shut. a photo from his journal, made by an image model like every photo in it.</figcaption>
         </figure>
       </div>
+
+      <div class="wrap welcome-wrap">
+        <div class="welcome-card">
+          <button type="button" class="will-medallion" id="stripPortraitBtn" aria-label="view larger portrait of William Shakespeare">
+            <img src="/static/william-p4-720.webp" width="208" height="208" alt="a portrait of William Shakespeare at age 31 in his timber-framed room, wearing a dark murrey wool doublet and plain linen collar, looking toward the camera; made by an image model">
+            <span>William, 31</span>
+          </button>
+          <div>
+            <p class="welcome-eyebrow">a word from William</p>
+            <div class="audio-row">
+              <button type="button" class="play-btn" data-player="welcome" aria-label="play William's welcome" aria-pressed="false">
+                <svg class="icon-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.5l12 6.5-12 6.5V3.5z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 20 20" aria-hidden="true" hidden><path d="M4.5 3.5h4v13h-4zM11.5 3.5h4v13h-4z"/></svg>
+              </button>
+              <div class="scrub-box">
+                <input type="range" class="scrub" data-scrub="welcome" min="0" max="1000" value="0" aria-label="seek William's welcome audio">
+              </div>
+              <span class="audio-time" data-time="welcome">0:00 / 0:22</span>
+            </div>
+            <p class="audio-quote">"Good evening. If you've found your way up Mistress Ansell's stair, pull up the stool. This is my year, 1595, just as it fell: the plays at the Theatre, the road home to Stratford, the loaf getting smaller, and ink never quite off my fingers. Take your time with it. Leave the coffer shut if you like, though I suppose you won't."</p>
+            <p class="audio-note">portrait made by an image model; voice made by a speech model with no custom voice cloning. it is the same licensed stock voice he speaks with in his journal.</p>
+          </div>
+        </div>
+      </div>
+
       {{THEATRE_SVG}}
     </section>
   </main>
 </div>
+
+<audio id="audioWelcome" preload="none" src="/static/welcome.mp3"></audio>
+<audio id="audioMemo" preload="none" src="/static/memo-20251022-0844.mp3"></audio>
 
 <section class="leaf" aria-label="who William is, and whether it's real">
   <div class="wrap">
@@ -196,20 +363,20 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
         <h2>who William is</h2>
         <p class="drop">in 1595 William Shakespeare is a player, a writer and a sharer in the Lord Chamberlain's Men, the company formed the year before. they play at the Theatre in Shoreditch, and at court at Christmas. his poems <i>Venus and Adonis</i> and <i>Lucrece</i> are selling in Paul's Churchyard, and he is probably writing <i>Romeo and Juliet</i>.</p>
         <p>his wife Anne and their three children live in Stratford-upon-Avon, about a hundred miles from London.</p>
-      <div class="people">
-        <h3>some of his people</h3>
-        <ul>
-          <li><img src="/static/faces/anne_shakespeare.webp" width="192" height="192" alt=""><b>Anne</b><span>his wife</span></li>
-          <li><img src="/static/faces/susanna_shakespeare.webp" width="192" height="192" alt=""><b>Susanna</b><span>his daughter</span></li>
-          <li><img src="/static/faces/hamnet_shakespeare.webp" width="192" height="192" alt=""><b>Hamnet</b><span>his son</span></li>
-          <li><img src="/static/faces/judith_shakespeare.webp" width="192" height="192" alt=""><b>Judith</b><span>Hamnet's twin</span></li>
-          <li><img src="/static/faces/richard_burbage.webp" width="192" height="192" alt=""><b>Richard Burbage</b><span>player</span></li>
-          <li><img src="/static/faces/will_kemp.webp" width="192" height="192" alt=""><b>Will Kemp</b><span>the company's clown</span></li>
-          <li><img src="/static/faces/john_heminges.webp" width="192" height="192" alt=""><b>John Heminges</b><span>player</span></li>
-          <li><img src="/static/faces/richard_field.webp" width="192" height="192" alt=""><b>Richard Field</b><span>printer, from Stratford</span></li>
-        </ul>
-        <p>faces from his journal, made by an image model. he has no face of his own in it.</p>
-      </div>
+        <div class="people">
+          <h3>some of his people</h3>
+          <ul>
+            <li><a class="person-link" href="{{READER}}/app/entities/#anne_shakespeare"><img src="/static/faces/anne_shakespeare.webp" width="192" height="192" alt=""><b>Anne</b><span>his wife</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#susanna_shakespeare"><img src="/static/faces/susanna_shakespeare.webp" width="192" height="192" alt=""><b>Susanna</b><span>his daughter</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#hamnet_shakespeare"><img src="/static/faces/hamnet_shakespeare.webp" width="192" height="192" alt=""><b>Hamnet</b><span>his son</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#judith_shakespeare"><img src="/static/faces/judith_shakespeare.webp" width="192" height="192" alt=""><b>Judith</b><span>Hamnet's twin</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#richard_burbage"><img src="/static/faces/richard_burbage.webp" width="192" height="192" alt=""><b>Richard Burbage</b><span>player</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#will_kemp"><img src="/static/faces/will_kemp.webp" width="192" height="192" alt=""><b>Will Kemp</b><span>the company's clown</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#john_heminges"><img src="/static/faces/john_heminges.webp" width="192" height="192" alt=""><b>John Heminges</b><span>player</span></a></li>
+            <li><a class="person-link" href="{{READER}}/app/entities/#richard_field"><img src="/static/faces/richard_field.webp" width="192" height="192" alt=""><b>Richard Field</b><span>printer, from Stratford</span></a></li>
+          </ul>
+          <p>faces from his journal, made by an image model. open any face to see their page in his journal. his own face sits only on this page, not inside the journal.</p>
+        </div>
       </div>
       <div>
         <h2>is it real?</h2>
@@ -219,7 +386,6 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
         <p class="more"><a href="https://github.com/solpbc/william_journal">how it was made, with every source →</a></p>
       </div>
     </div>
-
   </div>
 </section>
 
@@ -263,9 +429,80 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
           </div>
         </article>
       </div>
+
+      <div class="memo-band">
+        <div class="memo-head">
+          <p class="welcome-eyebrow">a voice memo from his journal · 22 October, 08:44</p>
+          <a class="memo-day-link" href="{{READER}}/app/activities/20251022">open 22 October</a>
+        </div>
+        <div class="audio-row">
+          <button type="button" class="play-btn" data-player="memo" aria-label="play William's voice memo from 22 October" aria-pressed="false">
+            <svg class="icon-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.5l12 6.5-12 6.5V3.5z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 20 20" aria-hidden="true" hidden><path d="M4.5 3.5h4v13h-4zM11.5 3.5h4v13h-4z"/></svg>
+          </button>
+          <div class="scrub-box">
+            <input type="range" class="scrub" data-scrub="memo" min="0" max="1000" value="0" aria-label="seek voice memo audio">
+          </div>
+          <span class="audio-time" data-time="memo">0:00 / 0:24</span>
+        </div>
+        <p class="audio-quote">"Master Yaxley has his brass basin out on the pole already, and a carter on the stool within. Eight days since, on the Tuesday, I went in at that door holding my cheek like an apple, and came out lighter by twelvepence and three roots. Today I walk past his window with my mouth shut and my tongue in an empty place. Better the gap than the drum. Keep inside the posts till the wood-cart clears the chain."</p>
+        <p class="audio-note">a spoken recording from his journal, made by a speech model.</p>
+      </div>
     </div>
   </section>
+</div>
 
+<section class="leaf" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="fleuron" aria-hidden="true">❧</span>
+      <h2 id="gallery-title">other ways to see his year</h2>
+      <p>to step back from a single day, start here. AI agents built these views from this same journal.</p>
+    </div>
+
+    <div class="gal-grid">
+      <a class="gal-card" href="https://solstone.app/gallery/items/people-constellation/">
+        <div class="cabinet">
+          <span class="studs"></span>
+          <div class="bar" aria-hidden="true">✶︎ his people</div>
+          <img src="/static/gallery-people.webp" width="960" height="600" alt="a dark star chart of the people in William's 2025 journal, arranged in rings around the center by days shared" loading="lazy">
+          <div class="gal-cap"><b>the people i spent 2025 with</b>: his circle arranged by how many days they shared across the year.</div>
+        </div>
+      </a>
+      <a class="gal-card" href="https://solstone.app/gallery/items/atlas-where-i-spent-2025/">
+        <div class="cabinet">
+          <span class="studs"></span>
+          <div class="bar" aria-hidden="true">☉︎ his places</div>
+          <img src="/static/gallery-places.webp" width="960" height="600" alt="a dark map of William's journeys between London, Stratford-upon-Avon and Richmond, marked with photo pins and a year bar below" loading="lazy">
+          <div class="gal-cap"><b>where i spent 2025</b>: his journeys between London, Stratford-upon-Avon and Richmond, with photo pins.</div>
+        </div>
+      </a>
+      <a class="gal-card" href="https://solstone.app/gallery/items/year-in-photos/">
+        <div class="cabinet">
+          <span class="studs"></span>
+          <div class="bar" aria-hidden="true">☽︎ his photos</div>
+          <img src="/static/gallery-photos.webp" width="960" height="600" alt="a photograph from William's journal of a torchlit procession passing a carved stone archway between timber-framed buildings in winter daylight, paired with a spoken quote from that day and a year timeline" loading="lazy">
+          <div class="gal-cap"><b>2025 year in photos</b>: 183 photos from his journal, set beside lines from the same day.</div>
+        </div>
+      </a>
+      <a class="gal-card" href="https://solstone.app/gallery/items/apart-not-untied/">
+        <div class="cabinet">
+          <span class="studs"></span>
+          <div class="bar" aria-hidden="true">♃︎ one week as a book</div>
+          <img src="/static/gallery-week.webp" width="960" height="600" alt="an open two-page digital book spread titled Apart, Not Untied, holding 19 to 25 October from William's journal" loading="lazy">
+          <div class="gal-cap"><b>apart, not untied</b>: 19 to 25 October set as a printable 27-page book.</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="gal-foot">
+      <p class="more"><a href="https://solstone.app/gallery">see the full gallery →</a></p>
+      <p class="gal-credit">these four were built by Claude. the full gallery on solstone.app holds pieces built with Claude, ChatGPT, and ElevenLabs, each linking back to moments in this journal.</p>
+    </div>
+  </div>
+</section>
+
+<div class="night">
   <section class="desk" aria-labelledby="desk-title">
     <div class="wrap desk-grid">
       <figure class="cabinet" style="margin:0">
@@ -298,7 +535,8 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
     {{SUN_SVG}}
     <div>
       <h2 id="made-title">made with solstone</h2>
-      <p>William's journal is a solstone journal. solstone is a personal journal platform: the solstone app takes in what you share with it, and all of it goes into your journal. your journal is always private, only yours. his is public on purpose, so anyone can read it.</p>
+      <p>William's journal was made with solstone, a personal journal platform. the solstone app takes in what you share with it, and all of it goes into your journal. your journal is always private, only yours. his is public on purpose so you can read a journal before you keep one of your own.</p>
+      <p class="made-sub">free and open source, on a computer you own.</p>
       <p><a href="https://solstone.app">see solstone →</a></p>
     </div>
   </div>
@@ -310,6 +548,7 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
       <nav aria-label="footer">
         <a href="{{READER}}/app/home/">his journal</a>
         <a href="/desktop/">his desktop</a>
+        <a href="https://solstone.app/gallery">gallery</a>
         <a href="https://github.com/solpbc/william_journal">the source</a>
         <a href="https://solstone.app">solstone</a>
         <a href="https://solpbc.org">sol pbc</a>
@@ -318,5 +557,139 @@ footer.end { padding: 34px 0 40px; border-top: 1px solid rgba(201,162,74,.35); }
     </div>
   </footer>
 </div>
+
+<dialog class="lightbox" id="portraitDialog" aria-label="larger portrait of William Shakespeare">
+  <figure class="cabinet lb-box">
+    <span class="studs"></span>
+    <div class="lb-head">
+      <span class="bar" style="padding:0">☉︎ William Shakespeare <i>age 31</i></span>
+      <button type="button" class="lb-close" id="lbClose">close</button>
+    </div>
+    <img src="/static/william-p4-720.webp" width="720" height="720" alt="a portrait of William Shakespeare at age 31 in his timber-framed room, wearing a dark murrey wool doublet and plain linen collar, looking toward the camera; made by an image model">
+    <figcaption>William at 31, made by an image model for this page. his face does not appear inside the journal.</figcaption>
+  </figure>
+</dialog>
+
+<script>
+(function () {
+  var YEAR = 2025;
+  var todayLink = document.getElementById("todayLink");
+  if (todayLink) {
+    var reader = (todayLink.getAttribute("data-reader") || "").replace(/\/$/, "");
+    var now = new Date();
+    var m = now.getMonth() + 1;
+    var d = now.getDate();
+    if (m === 2 && d === 29) d = 28;
+    var months = [
+      "January", "February", "March", "April", "May", "June",
+      "July", "August", "September", "October", "November", "December"
+    ];
+    var ymd = String(YEAR) + String(m).padStart(2, "0") + String(d).padStart(2, "0");
+    todayLink.href = reader + "/app/activities/" + ymd;
+    todayLink.textContent = "or read " + d + " " + months[m - 1] + " in his year";
+  }
+
+  function fmtTime(sec) {
+    if (!Number.isFinite(sec) || sec < 0) return "0:00";
+    var s = Math.round(sec);
+    return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  }
+
+  var players = {
+    welcome: {
+      el: document.getElementById("audioWelcome"),
+      fallbackDur: 21.78,
+      label: "William's welcome"
+    },
+    memo: {
+      el: document.getElementById("audioMemo"),
+      fallbackDur: 24.03,
+      label: "William's voice memo from 22 October"
+    }
+  };
+
+  function syncPlayer(key) {
+    var cfg = players[key];
+    var a = cfg.el;
+    if (!a) return;
+    var playing = !a.paused && !a.ended;
+    var dur = Number.isFinite(a.duration) && a.duration > 0 ? a.duration : cfg.fallbackDur;
+    var cur = Number.isFinite(a.currentTime) ? a.currentTime : 0;
+    var ratio = dur > 0 ? Math.min(1000, Math.round((cur / dur) * 1000)) : 0;
+
+    var btn = document.querySelector('[data-player="' + key + '"]');
+    if (btn) {
+      btn.setAttribute("aria-pressed", String(playing));
+      btn.setAttribute("aria-label", (playing ? "pause " : "play ") + cfg.label);
+      btn.querySelector(".icon-play").hidden = playing;
+      btn.querySelector(".icon-pause").hidden = !playing;
+    }
+    var rng = document.querySelector('[data-scrub="' + key + '"]');
+    if (rng) {
+      if (document.activeElement !== rng) rng.value = String(ratio);
+      rng.setAttribute("aria-valuetext", fmtTime(cur) + " of " + fmtTime(dur));
+    }
+    var lbl = document.querySelector('[data-time="' + key + '"]');
+    if (lbl) lbl.textContent = fmtTime(cur) + " / " + fmtTime(dur);
+  }
+
+  ["welcome", "memo"].forEach(function (key) {
+    var a = players[key].el;
+    if (!a) return;
+    ["play", "pause", "ended", "timeupdate", "loadedmetadata", "durationchange"].forEach(function (ev) {
+      a.addEventListener(ev, function () { syncPlayer(key); });
+    });
+    var btn = document.querySelector('[data-player="' + key + '"]');
+    if (btn) {
+      btn.addEventListener("click", function () {
+        if (a.paused || a.ended) {
+          ["welcome", "memo"].forEach(function (other) {
+            if (other !== key && players[other].el && !players[other].el.paused) {
+              players[other].el.pause();
+            }
+          });
+          a.play().catch(function () {});
+        } else {
+          a.pause();
+        }
+      });
+    }
+    var rng = document.querySelector('[data-scrub="' + key + '"]');
+    if (rng) {
+      rng.addEventListener("input", function () {
+        var frac = Number(rng.value) / 1000;
+        var dur = Number.isFinite(a.duration) && a.duration > 0 ? a.duration : 0;
+        if (dur > 0) {
+          a.currentTime = frac * dur;
+        } else {
+          a.addEventListener("loadedmetadata", function onMeta() {
+            a.removeEventListener("loadedmetadata", onMeta);
+            if (Number.isFinite(a.duration) && a.duration > 0) a.currentTime = frac * a.duration;
+            syncPlayer(key);
+          });
+          a.load();
+        }
+        syncPlayer(key);
+      });
+    }
+    syncPlayer(key);
+  });
+
+  var dlg = document.getElementById("portraitDialog");
+  var opener = document.getElementById("stripPortraitBtn");
+  var closeBtn = document.getElementById("lbClose");
+  if (dlg && opener && closeBtn) {
+    opener.addEventListener("click", function () {
+      if (typeof dlg.showModal === "function") {
+        dlg.showModal();
+        closeBtn.focus();
+      }
+    });
+    closeBtn.addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", function () { opener.focus(); });
+  }
+})();
+</script>
 </body>
 </html>
