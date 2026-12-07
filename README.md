@@ -16,7 +16,7 @@ It is fiction, made by language models, image models and speech synthesis workin
 
 **A quiet year with three packed days.** Most days are ordinary: rehearsals, the bill, debts, a letter home. Three are filled wall to wall, 10 August in Stratford, 22 October and 30 December, so there is somewhere to look closely as well as a year to look across.
 
-**Photos that never show him.** Each photo is what his eye held, from his own eye level, in the light that was there: sun, fog, candle or fire. He never turns his face to the picture: no portrait and no mirror. Where he is in the frame, it is his hands, or the back of him seen from the yard or the door. Other people are caught mid-task and nobody poses. The look is a good phone camera of today pointed at 1595, not an old print. The sixty-four faces are a different set. Each is someone else, head and shoulders, looking into the camera. He has none.
+**Photos that never show him.** Each photo is what his eye held, from his own eye level, in the light that was there: sun, fog, candle or fire. He never turns his face to the picture: no portrait and no mirror. Where he is in the frame, it is his hands, or the back of him seen from the yard or the door. Other people are caught mid-task and nobody poses. The look is a good phone camera of today pointed at 1595, not an old print. The sixty-four faces are a different set. Each is someone else, head and shoulders, looking into the camera. He has none inside the journal.
 
 **One canon every day is held to.** Before any day was written there was a world bible ([`world/world.md`](world/world.md)): the cast, the places with coordinates, the dated events of the year and the rules above. Each week was written to it, and anything new a week invented went into [`content/canon-additions.md`](content/canon-additions.md) for every later week to honour. A calendar ([`calendar/merged/`](calendar/merged/)) and a set of running threads ([`content/threads/merged/`](content/threads/merged/)) keep the plays, debts, journeys and people consistent from January to December.
 
@@ -24,7 +24,7 @@ One thing is deliberately absent. His son Hamnet is ten in 1595 and dies in Augu
 
 ## how it was made
 
-The research came from three deep-research reports, by ChatGPT, Gemini and a third that reads as Claude's, reconciled into the source book in [`research/`](research/). Three models (GPT-6 Astra, Gemini 4 Carbon and Fable 5.2) each wrote a full world bible, and those were folded into one. Every week was then written twice, once by Grok and once by Gemini, and a Grok merge took the best of each into the accepted text in `content/weeks/*/merged/`. A deterministic generator ([`tools/`](tools/)) turned that text into the journal's stored files, and validators checked the result. The year photos and the faces were made with Gemini's image model. Each desk frame's picture is a screenshot of his desktop. Speech recordings for 299 transcripts (233 of 237 voice memos, all 34 calls and 32 multi-speaker talks, about 182 minutes in 16 kHz mono FLAC) were synthesized with ElevenLabs `eleven_v4` from 19 licensed stock voices, cloning nobody. Every recording was verified against solstone's WeSpeaker ResNet34-256 voiceprint pipeline ([`audio/README.md`](audio/README.md)).
+The research came from three deep-research reports, by ChatGPT, Gemini and a third that reads as Claude's, reconciled into the source book in [`research/`](research/). Three models (GPT-6 Astra, Gemini 4 Carbon and Fable 5.2) each wrote a full world bible, and those were folded into one. Every week was then written twice, once by Grok and once by Gemini, and a Grok merge took the best of each into the accepted text in `content/weeks/*/merged/`. A deterministic generator ([`tools/`](tools/)) turned that text into the journal's stored files, and validators checked the result. The year photos and the faces were made with Gemini's image model. Each desk frame's picture is a screenshot of his desktop. Speech recordings for 299 transcripts (233 of 237 voice memos, all 34 calls and 32 multi-speaker talks, about 182 minutes in 16 kHz mono FLAC) were synthesized with ElevenLabs `eleven_v4` from 19 licensed stock voices, with no custom voice cloning. Every recording was verified against solstone's WeSpeaker ResNet34-256 voiceprint pipeline ([`audio/README.md`](audio/README.md)).
 
 The journal was written by machines working to a human-reviewed plan. The alternative drafts and the merge notes are not included; this repo holds what was accepted.
 
@@ -76,9 +76,9 @@ A journal has an identity, and its mark is derived from it. This one's certifica
 
 ## license
 
-[CC BY-NC 4.0](LICENSE), covering the whole repository: the writing, the images, the audio, the journal and the code. You may share and adapt it for non-commercial purposes with attribution to sol pbc.
+[CC BY-NC 4.0](LICENSE), covering the repository except where noted below or in a subfolder's license file (bundled fonts are under SIL OFL 1.1; shared site graphics in `site/src/` are under MIT). You may share and adapt it for non-commercial purposes with attribution to sol pbc.
 
 - **Shakespeare's own works are in the public domain**, and lines quoted from them stay so.
 - **The images are generated.** No photograph of a real scene or person was used.
-- **The voices are synthesized.** Licensed stock voices from the ElevenLabs Voice Library were used, cloning nobody.
+- **The voices are synthesized.** Licensed stock voices from the ElevenLabs Voice Library were used, with no custom voice cloning.
 - **The historical people** have been dead for centuries, and everyone else is invented.

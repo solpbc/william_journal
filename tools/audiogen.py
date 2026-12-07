@@ -4,7 +4,7 @@
 
 """Synthesize and install William 2025 journal audio (`audio.flac` + aligned `audio.jsonl`).
 
-Uses ElevenLabs `eleven_v4` with Cast v2 licensed Voice Library voices (zero cloning),
+Uses ElevenLabs `eleven_v4` with Cast v2 licensed Voice Library voices (no custom voice cloning),
 scene-matched built-in `--audio-effects` room/outdoor acoustics, smooth 40 ms crossfaded
 per-turn RMS leveling, and subtle non-voice 1595 ambient beds mixed into 16 kHz mono
 FLAC (`audio.flac`).

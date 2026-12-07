@@ -30,7 +30,7 @@ All `299` recordings are encoded as `16 kHz`, mono, 16-bit PCM FLAC (compression
 
 ## Cast (19 Licensed Stock Voices)
 
-Every voice is a licensed stock voice from the ElevenLabs Voice Library (`rate=1.0`, zero custom voice slots, cloning nobody). Metrics below were measured across the `303` final leveled FLACs as synthesized, the four memos now missing included, by [`tools/voiceprint_eval.py`](../tools/voiceprint_eval.py):
+Every voice is a licensed stock voice from the ElevenLabs Voice Library (`rate=1.0`, zero custom voice slots, no custom voice cloning). Metrics below were measured across the `303` final leveled FLACs as synthesized, the four memos now missing included, by [`tools/voiceprint_eval.py`](../tools/voiceprint_eval.py):
 
 | # | Slug | Character | Library Name | Voice ID | Wave | Segs | Speech (s) | Held-out Top-1 | Median Margin | Max Centroid Impostor |
 |---:|---|---|---|---|---:|---:|---:|---:|---:|---|
@@ -94,7 +94,7 @@ WILLIAM_SOLSTONE_REPO=~/projects/solstone-journal \
 
 ### Adding a new voice
 
-1. Browse licensed `rate=1.0` stock voices in the ElevenLabs Voice Library matching the character's age, accent, and register (no voice cloning).
+1. Browse licensed `rate=1.0` stock voices in the ElevenLabs Voice Library matching the character's age, accent, and register (no custom voice cloning).
 2. Pre-screen preview clips in WeSpeaker against all existing `centroid_256` vectors in [`voiceprints.json`](voiceprints.json), targeting max cosine `< 0.38` on previews.
 3. Synthesize a `10` to `15 s` test line using `eleven_v4` (raw library previews can drift `0.05` to `0.10` in cosine after `eleven_v4` synthesis) and verify the synthesized embedding stays `< 0.43` against all existing centroids (`< 0.36` against William and frequent co-speakers).
 4. Audit the synthesized clip by ear for naturalness and character fit.
