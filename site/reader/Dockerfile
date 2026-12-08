@@ -22,6 +22,9 @@ COPY --from=prepare /canned /canned
 COPY site/reader/start.sh /start.sh
 ARG REVISION
 RUN test -n "$REVISION" && printf '%s\n' "$REVISION" >/revision && mkdir /empty && chmod 0555 /empty
+# The journal checks that its own folder is owner-only. The reader account owns
+# just the top folder; every file stays read-only, on a read-only filesystem.
+RUN chown 65534:65534 /journal && chmod 0700 /journal
 ENV HOME=/empty TZ=Europe/London
 EXPOSE 8080
 ENTRYPOINT ["/bin/sh","/start.sh"]
