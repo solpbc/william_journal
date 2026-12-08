@@ -8,7 +8,7 @@ Cloudflare serves the landing. Its VPC Service connects the reader Worker to an 
 
 Start from a clean checkout of a commit that passed the Journal site workflow on main. Authenticate Wrangler and set `WILLIAM_VPC_SERVICE_ID` to the Cloudflare VPC Service ID and `WILLIAM_ORIGIN_SSH` to the SSH target. Set `WILLIAM_SSH` if SSH needs a separate config file. The browser check uses Chrome at `/usr/bin/google-chrome` or Playwright Chromium.
 
-Use an x86-64 Linux host with Docker and noninteractive sudo for the SSH staging command. Place a clone of this repository in `/var/lib/william-reader/source`. Enable the Nginx systemd service with [the supplied configuration](reader/nginx.conf), which uses the `www-data` account. Point the VPC Service at its loopback listener on port 18080.
+Use an x86-64 Linux host with Docker, its buildx plugin, and noninteractive sudo for the SSH staging command. Place a clone of this repository in `/var/lib/william-reader/source`. Staging builds the reader with William’s identity key, which this repository never contains: put it on the host as a root-only regular file at `/var/lib/william-reader/identity/private.pem`, outside the clone. Enable the Nginx systemd service with [the supplied configuration](reader/nginx.conf), which uses the `www-data` account. Point the VPC Service at its loopback listener on port 18080.
 
 Build a preview at two temporary hostnames in the same zone. This stages the exact revision on the reader host and builds the landing with links to the preview reader.
 
