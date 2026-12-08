@@ -64,7 +64,7 @@ def main():
         json.dump(config, handle)
         handle.flush()
         wrangler = [os.environ["WRANGLER"]] if os.environ.get("WRANGLER") else ["npx", "--yes", "wrangler@4.170.0"]
-        subprocess.run([*wrangler, "deploy", "--config", handle.name], cwd=root, check=True)
+        subprocess.run([*wrangler, "deploy", "--config", handle.name], cwd=site, check=True)
 
 
 if __name__ == "__main__":
