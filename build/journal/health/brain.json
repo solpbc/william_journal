@@ -1,0 +1,31 @@
+{
+  "active_lane": "bundled",
+  "active_model": "local/qwen3.5-4b",
+  "active_provider": "local",
+  "aggregate_state": "ready",
+  "checking": null,
+  "diagnostic": {},
+  "evidence": {
+    "configuration": {
+      "expires_at": "2027-12-31T22:00:00Z",
+      "observed_at": "2025-12-31T21:59:50Z",
+      "status": "ok"
+    },
+    "generate": {
+      "expires_at": "2027-12-31T22:00:00Z",
+      "observed_at": "2025-12-31T21:59:50Z",
+      "status": "ok"
+    },
+    "lane_prerequisites": {
+      "expires_at": "2027-12-31T22:00:00Z",
+      "observed_at": "2025-12-31T21:59:50Z",
+      "status": "ok"
+    }
+  },
+  "fingerprint_sha256": "d896df35265893045975cec9472a768dff243e29592c7a8cf2ab17263c51b577",
+  "reason_code": null,
+  "revision": 1,
+  "runtime_failure_marker": null,
+  "schema_version": 1,
+  "updated_at": "2025-12-31T21:59:50Z"
+}

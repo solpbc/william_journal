@@ -7,5 +7,11 @@
   "timezone": "Europe/London",
   "setup": {
     "completed_at": 1735689600000
+  },
+  "providers": {
+    "active": {
+      "provider": "local",
+      "model": "local/qwen3.5-4b"
+    }
   }
 }

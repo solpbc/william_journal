@@ -331,9 +331,10 @@ def _write_facet_entity_link(
     ent_dir = journal_root / "facets" / facet_slug / "entities" / ent.slug
     _write_json_pretty(ent_dir / "entity.json", payload)
 
-    obs_texts = list(ent.observations) if ent.observations else [desc]
-    obs_lines = [_baseline_observation_line(obs_idx, obs_text) for obs_idx, obs_text in enumerate(obs_texts, start=1)]
-    (ent_dir / "observations.jsonl").write_text("\n".join(obs_lines) + "\n", encoding="utf-8")
+    obs_texts = _seed_observation_texts(ent, facet_slug)
+    if obs_texts:
+        obs_lines = [_baseline_observation_line(obs_idx, obs_text) for obs_idx, obs_text in enumerate(obs_texts, start=1)]
+        (ent_dir / "observations.jsonl").write_text("\n".join(obs_lines) + "\n", encoding="utf-8")
 
 
 def ensure_facet_entity_links(journal_root: Path) -> int:
@@ -355,12 +356,107 @@ def ensure_facet_entity_links(journal_root: Path) -> int:
 
 
 def _seed_observation_texts(ent: CastEntity, facet_slug: str) -> list[str]:
-    """Seed sentences for one facet link. Same choice as `_write_facet_entity_link`."""
-    if ent.observations:
-        return list(ent.observations)
+    """Seed sentences for one facet link.
+
+    The principal carries a distinct role sentence per facet. Every other
+    entity carries its seed facts on its primary facet (`ent.facets[0]`) only,
+    matching the journal's one-observation-one-facet contract.
+    """
     if ent.is_principal:
         return [PRINCIPAL_FACET_ROLES[facet_slug]]
+    if ent.facets and facet_slug != ent.facets[0]:
+        return []
+    if ent.observations:
+        return list(ent.observations)
     return [ent.description]
+
+
+def pick_observation_facet(
+    journal_root: Path,
+    slug: str,
+    day_key: str,
+    allowed_facets: list[str] | tuple[str, ...],
+) -> str:
+    """Choose the single facet where one day's observation for `slug` belongs.
+
+    Checks that day's per-facet entity detections first (`entities/<day>.jsonl`),
+    then scores activity participation, `active_entities`, and text mentions in
+    `activities/<day>.jsonl`. Ties and unmentioned days fall back to
+    `allowed_facets[0]` (the entity's primary facet).
+    """
+    if not allowed_facets:
+        return "company"
+    if len(allowed_facets) == 1:
+        return allowed_facets[0]
+
+    det_hits: list[str] = []
+    for facet_slug in allowed_facets:
+        det_path = journal_root / "facets" / facet_slug / "entities" / f"{day_key}.jsonl"
+        if not det_path.is_file():
+            continue
+        for line in det_path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                obj = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(obj, dict) and obj.get("id") == slug:
+                det_hits.append(facet_slug)
+                break
+    if len(det_hits) == 1:
+        return det_hits[0]
+
+    ent = CAST_BY_SLUG.get(slug)
+    names: list[str] = []
+    if ent is not None:
+        names = [ent.name.lower()] + [aka.lower() for aka in ent.aka if len(aka) >= 4]
+
+    candidates = det_hits if det_hits else list(allowed_facets)
+    scores: dict[str, int] = {}
+    for facet_slug in candidates:
+        act_path = journal_root / "facets" / facet_slug / "activities" / f"{day_key}.jsonl"
+        if not act_path.is_file():
+            continue
+        score = 0
+        for line in act_path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                obj = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if not isinstance(obj, dict):
+                continue
+            participation = obj.get("participation")
+            if isinstance(participation, list) and any(
+                isinstance(p, dict) and p.get("entity_id") == slug for p in participation
+            ):
+                score += 4
+            active_entities = obj.get("active_entities")
+            if ent is not None and isinstance(active_entities, list) and any(
+                isinstance(ae, str) and ae.lower() == ent.name.lower() for ae in active_entities
+            ):
+                score += 3
+            if names:
+                story = obj.get("story")
+                story_body = story.get("body", "") if isinstance(story, dict) else ""
+                blob = " ".join(
+                    part for part in (obj.get("title", ""), obj.get("description", ""), story_body) if isinstance(part, str)
+                ).lower()
+                if any(name in blob for name in names):
+                    score += 1
+        if score > 0:
+            scores[facet_slug] = score
+
+    if scores:
+        best = max(scores.values())
+        for facet_slug in candidates:
+            if scores.get(facet_slug) == best:
+                return facet_slug
+    if det_hits:
+        return det_hits[0]
+    return allowed_facets[0]
 
 
 def _baseline_observation_line(index: int, content: str) -> str:
@@ -412,15 +508,21 @@ def refresh_seed_observations(
         for facet_slug in ent.facets:
             obs_path = journal_root / "facets" / facet_slug / "entities" / ent.slug / "observations.jsonl"
             rel = obs_path.relative_to(journal_root).as_posix()
+            seed_texts = _seed_observation_texts(ent, facet_slug)
             if not obs_path.is_file():
-                missing.append(rel)
+                if seed_texts:
+                    missing.append(rel)
                 continue
             original = obs_path.read_text(encoding="utf-8")
-            other = [line for line in original.splitlines() if not _is_seed_baseline_line(line)]
+            other = [line for line in original.splitlines() if line.strip() and not _is_seed_baseline_line(line)]
             desired = [
                 _baseline_observation_line(index, text)
-                for index, text in enumerate(_seed_observation_texts(ent, facet_slug), start=1)
+                for index, text in enumerate(seed_texts, start=1)
             ]
+            if not desired and not other:
+                obs_path.unlink()
+                updated.append(rel)
+                continue
             new_text = "\n".join(desired + other) + "\n"
             if new_text == original:
                 unchanged += 1
@@ -528,19 +630,25 @@ def refresh_entity_metadata(
 
             obs_path = link_path.parent / "observations.jsonl"
             obs_rel = obs_path.relative_to(journal_root).as_posix()
+            seed_texts = _seed_observation_texts(ent, facet_slug)
             if not obs_path.is_file():
-                observations_missing.append(obs_rel)
+                if seed_texts:
+                    observations_missing.append(obs_rel)
                 continue
             original = obs_path.read_text(encoding="utf-8")
             lines = original.splitlines()
             if not any(_is_seed_baseline_line(line) for line in lines):
                 observations_left_without_seed.append(obs_rel)
                 continue
-            other = [line for line in lines if not _is_seed_baseline_line(line)]
+            other = [line for line in lines if line.strip() and not _is_seed_baseline_line(line)]
             desired = [
                 _baseline_observation_line(index, text)
-                for index, text in enumerate(_seed_observation_texts(ent, facet_slug), start=1)
+                for index, text in enumerate(seed_texts, start=1)
             ]
+            if not desired and not other:
+                obs_path.unlink()
+                observations_updated.append(obs_rel)
+                continue
             new_text = "\n".join(desired + other) + "\n"
             if new_text == original:
                 observations_unchanged += 1
@@ -1084,15 +1192,16 @@ def apply_dated_entity_notes(journal_root: Path) -> dict[str, Any]:
 
     for (slug, facet), notes in grouped.items():
         obs_path = journal_root / "facets" / facet / "entities" / slug / "observations.jsonl"
+        link_path = obs_path.parent / "entity.json"
         rel = obs_path.relative_to(journal_root).as_posix()
-        if not obs_path.is_file():
+        if not obs_path.is_file() and not link_path.is_file():
             for note in notes:
                 if supported(note):
                     missing_observations.append(f"{rel}:{note.source_day}")
                 else:
                     skipped_no_evidence.append(f"{facet}/{slug}/{note.source_day}")
             continue
-        lines = obs_path.read_text(encoding="utf-8").splitlines()
+        lines = obs_path.read_text(encoding="utf-8").splitlines() if obs_path.is_file() else []
         changed = False
         for note in notes:
             label = f"{facet}/{slug}/{note.source_day}"
@@ -1118,6 +1227,101 @@ def apply_dated_entity_notes(journal_root: Path) -> dict[str, Any]:
         "already_present": already_present,
         "skipped_no_evidence": skipped_no_evidence,
         "missing_observations": missing_observations,
+        "metadata": metadata,
+    }
+
+
+def deduplicate_observations(journal_root: Path) -> dict[str, Any]:
+    """Place each observation on a single facet and refresh facet metadata.
+
+    - Non-principal seed rows (`source_day == "20250101"` with `id`) stay on
+      `ent.facets[0]` only; principal keeps one distinct role per facet.
+    - Non-seed rows repeated across facets move to the single facet selected
+      by `DATED_ENTITY_NOTES` (if listed there) or `pick_observation_facet`.
+    - Empty `observations.jsonl` files are removed and `refresh_entity_metadata`
+      recomputes every facet link's `last_seen`.
+    """
+    dated_lookup = {
+        (note.slug, note.source_day, note.content): note.facet
+        for note in DATED_ENTITY_NOTES
+    }
+    rows_before = 0
+    rows_after = 0
+    files_updated: list[str] = []
+    files_removed: list[str] = []
+
+    for ent in sorted(ALL_ENTITIES, key=lambda item: item.slug):
+        non_seed_groups: dict[tuple[str, str], tuple[list[str], str]] = {}
+        existing_by_facet: dict[str, str | None] = {}
+        for facet_slug in ent.facets:
+            obs_path = journal_root / "facets" / facet_slug / "entities" / ent.slug / "observations.jsonl"
+            if not obs_path.is_file():
+                existing_by_facet[facet_slug] = None
+                continue
+            text = obs_path.read_text(encoding="utf-8")
+            existing_by_facet[facet_slug] = text
+            for line in text.splitlines():
+                if not line.strip():
+                    continue
+                rows_before += 1
+                if _is_seed_baseline_line(line):
+                    continue
+                obj = json.loads(line)
+                key = (str(obj.get("source_day", "")), str(obj.get("content", "")))
+                if key not in non_seed_groups:
+                    non_seed_groups[key] = ([facet_slug], line)
+                else:
+                    non_seed_groups[key][0].append(facet_slug)
+
+        target_non_seed: dict[str, list[str]] = {f: [] for f in ent.facets}
+        for (source_day, content), (seen_facets, raw_line) in non_seed_groups.items():
+            dated_facet = dated_lookup.get((ent.slug, source_day, content))
+            if dated_facet is not None and dated_facet in target_non_seed:
+                chosen = dated_facet
+            elif len(seen_facets) == 1:
+                chosen = seen_facets[0]
+            else:
+                chosen = pick_observation_facet(journal_root, ent.slug, source_day, list(ent.facets))
+            target_non_seed[chosen].append(raw_line)
+
+        for facet_slug in ent.facets:
+            obs_path = journal_root / "facets" / facet_slug / "entities" / ent.slug / "observations.jsonl"
+            rel = obs_path.relative_to(journal_root).as_posix()
+            seed_texts = _seed_observation_texts(ent, facet_slug)
+            desired_seeds = [
+                _baseline_observation_line(index, text)
+                for index, text in enumerate(seed_texts, start=1)
+            ]
+            non_seed_lines = sorted(
+                target_non_seed[facet_slug],
+                key=lambda ln: (
+                    str(json.loads(ln).get("source_day", "")),
+                    int(json.loads(ln).get("observed_at", 0)),
+                    str(json.loads(ln).get("content", "")),
+                ),
+            )
+            out_lines = desired_seeds + non_seed_lines
+            rows_after += len(out_lines)
+            if not out_lines:
+                if obs_path.is_file():
+                    obs_path.unlink()
+                    files_removed.append(rel)
+                continue
+            new_text = "\n".join(out_lines) + "\n"
+            if existing_by_facet.get(facet_slug) != new_text:
+                obs_path.parent.mkdir(parents=True, exist_ok=True)
+                obs_path.write_text(new_text, encoding="utf-8")
+                files_updated.append(rel)
+
+    metadata = refresh_entity_metadata(journal_root)
+    return {
+        "rows_before": rows_before,
+        "rows_after": rows_after,
+        "rows_removed": rows_before - rows_after,
+        "files_updated": files_updated,
+        "files_updated_count": len(files_updated),
+        "files_removed": files_removed,
+        "files_removed_count": len(files_removed),
         "metadata": metadata,
     }
 
@@ -2946,6 +3150,15 @@ def main(argv: list[str] | None = None) -> int:
         ),
     )
     parser.add_argument(
+        "--deduplicate-observations",
+        action="store_true",
+        help=(
+            "Place each entity observation on a single facet (primary facet for "
+            "non-principal seeds, day-attributed facet for weekly rows), remove "
+            "empty observations.jsonl files, and refresh facet metadata."
+        ),
+    )
+    parser.add_argument(
         "--slugs",
         type=str,
         default=None,
@@ -2966,6 +3179,7 @@ def main(argv: list[str] | None = None) -> int:
         args.refresh_entity_metadata,
         args.refresh_body_and_places,
         args.apply_dated_entity_notes,
+        args.deduplicate_observations,
     )
     if args.slugs and not (args.refresh_seed_observations or args.refresh_entity_metadata):
         parser.error("--slugs requires --refresh-seed-observations or --refresh-entity-metadata")
@@ -2974,14 +3188,21 @@ def main(argv: list[str] | None = None) -> int:
     only_slugs = None
     if args.slugs:
         only_slugs = {part.strip() for part in args.slugs.split(",") if part.strip()}
-    if args.refresh_seed_observations or args.refresh_entity_metadata or args.apply_dated_entity_notes:
+    if (
+        args.refresh_seed_observations
+        or args.refresh_entity_metadata
+        or args.apply_dated_entity_notes
+        or args.deduplicate_observations
+    ):
         try:
             if args.refresh_seed_observations:
                 summary = refresh_seed_observations(args.output, only_slugs=only_slugs)
             elif args.refresh_entity_metadata:
                 summary = refresh_entity_metadata(args.output, only_slugs=only_slugs)
-            else:
+            elif args.apply_dated_entity_notes:
                 summary = apply_dated_entity_notes(args.output)
+            else:
+                summary = deduplicate_observations(args.output)
         except ValueError as exc:
             print(str(exc), file=sys.stderr)
             return 1

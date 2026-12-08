@@ -1,0 +1,20 @@
+[
+  {
+    "fingerprint": "e54dd9aa50ad0b01f88c52634db7172a5b4e4c7c9e7fff278538ce6dd74ef6ef",
+    "device_label": "phone",
+    "paired_at": "2025-01-02T12:00:00Z",
+    "instance_id": "96997919-15cf-5b75-85ab-6fc8d204fe3f",
+    "role": "",
+    "kind": "cert",
+    "platform": "ios"
+  },
+  {
+    "fingerprint": "289e6f44b86562745d34ac2a14bf835312c1c4707dc478aa54efb9555a9b52e1",
+    "device_label": "computer",
+    "paired_at": "2025-01-02T12:00:00Z",
+    "instance_id": "ca7f4aa1-4f80-5d1d-b05e-44b90686d511",
+    "role": "",
+    "kind": "cert",
+    "platform": "macos"
+  }
+]

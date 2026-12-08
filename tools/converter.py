@@ -34,6 +34,7 @@ if __package__ in (None, ""):
         _deterministic_cid,
         facet_entity_last_seen_index,
         generate_backdrop,
+        pick_observation_facet,
         write_calendar_backdrop,
         write_device_descriptions,
         write_facet_link_entity_json,
@@ -62,6 +63,7 @@ else:
         _deterministic_cid,
         facet_entity_last_seen_index,
         generate_backdrop,
+        pick_observation_facet,
         write_calendar_backdrop,
         write_device_descriptions,
         write_facet_link_entity_json,
@@ -2437,6 +2439,61 @@ def rebuild_stream_chains(journal_dir: Path, registry: ContractRegistry, file_mt
     write_device_descriptions(journal_dir)
 
 
+def _day_pulse_counts(journal_dir: Path, day_key: str) -> tuple[int, int]:
+    """Segment directories and activity rows the day actually holds."""
+    day_dir = journal_dir / "chronicle" / day_key
+    segments = 0
+    if day_dir.is_dir():
+        for stream_dir in day_dir.iterdir():
+            if not stream_dir.is_dir() or stream_dir.name in {"talents", "health"}:
+                continue
+            segments += sum(1 for child in stream_dir.iterdir() if child.is_dir())
+    activities = 0
+    facets = journal_dir / "facets"
+    if facets.is_dir():
+        for activity_file in facets.glob(f"*/activities/{day_key}.jsonl"):
+            activities += sum(1 for line in activity_file.read_text(encoding="utf-8").splitlines() if line.strip())
+    return segments, activities
+
+
+def _attach_day_pulse_window(journal_dir: Path, day_key: str) -> None:
+    """Store `window` after talent-schema validation, the same way `ts` is stored.
+
+    The API name `narrative_window` is not a jsonl field.
+    """
+    pulse_path = journal_dir / "chronicle" / day_key / "talents" / "pulse.jsonl"
+    rows = [line for line in pulse_path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if len(rows) != 1:
+        raise ContentFormatError(f"{pulse_path}: expected one pulse row")
+    obj = json.loads(rows[0])
+    if "narrative_window" in obj:
+        raise ContentFormatError(f"{pulse_path}: narrative_window is not the stored field")
+    segments, activities = _day_pulse_counts(journal_dir, day_key)
+    obj["window"] = {
+        "segments": segments,
+        "activities": activities,
+        "input_segments": segments,
+        "input_activities": activities,
+        "since_ms": None,
+        "gaps": [],
+    }
+    pulse_path.write_text(json.dumps(obj, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def refresh_pulse_windows(journal_dir: Path) -> int:
+    """Rewrite every existing pulse row with the coverage window of its day."""
+    chronicle = journal_dir / "chronicle"
+    if not chronicle.is_dir():
+        return 0
+    updated = 0
+    for day_dir in sorted(chronicle.iterdir()):
+        if not day_dir.is_dir() or not (day_dir / "talents" / "pulse.jsonl").is_file():
+            continue
+        _attach_day_pulse_window(journal_dir, day_dir.name)
+        updated += 1
+    return updated
+
+
 def convert_content_to_journal(
     content_dir: Path,
     journal_dir: Path,
@@ -2603,6 +2660,8 @@ def convert_content_to_journal(
                 encoding="utf-8",
             )
 
+        _attach_day_pulse_window(journal_dir, day_spec.day_key)
+
         # Write health receipts file for this day
         receipt_file = day_health_dir / f"{base_receipt_ts_ms}_segment.jsonl"
         receipt_file.write_text(
@@ -2757,10 +2816,13 @@ def _write_week_outputs(
                 if json.loads(ln).get("source_day") not in week_day_keys or _is_baseline_observation(ln)
             ]
             if len(kept_lines) != len(raw_lines):
-                existing_obs_file.write_text(
-                    ("\n".join(kept_lines) + "\n") if kept_lines else "",
-                    encoding="utf-8",
-                )
+                if kept_lines:
+                    existing_obs_file.write_text(
+                        "\n".join(kept_lines) + "\n",
+                        encoding="utf-8",
+                    )
+                else:
+                    existing_obs_file.unlink()
 
     obs_by_entity: dict[str, list[dict[str, Any]]] = {}
     for slug, day_iso, obs_text in week_spec.observations:
@@ -2776,15 +2838,28 @@ def _write_week_outputs(
 
     last_seen_index: dict[tuple[str, str], str] | None = None
     for slug, obs_rows in sorted(obs_by_entity.items()):
-        # Determine target facets for this entity
+        # Determine allowed facets for this entity, primary facet first.
         if slug in CAST_BY_SLUG:
-            target_facets = list(CAST_BY_SLUG[slug].facets)
+            allowed_facets = list(CAST_BY_SLUG[slug].facets)
         elif slug in FACET_ENTITIES_BY_SLUG:
-            target_facets = list(FACET_ENTITIES_BY_SLUG[slug].facets)
+            allowed_facets = list(FACET_ENTITIES_BY_SLUG[slug].facets)
         else:
-            target_facets = ["company"]
+            allowed_facets = ["company"]
 
-        for facet_name in target_facets:
+        # Place each observation in the single facet where that day's event
+        # occurred (falling back to the entity's primary facet), matching the
+        # journal's one-observation-one-facet model.
+        rows_by_facet: dict[str, list[dict[str, Any]]] = {}
+        for row in obs_rows:
+            chosen_facet = pick_observation_facet(
+                journal_dir,
+                slug,
+                str(row["source_day"]),
+                allowed_facets,
+            )
+            rows_by_facet.setdefault(chosen_facet, []).append(row)
+
+        for facet_name, facet_obs_rows in sorted(rows_by_facet.items()):
             ent_subdir = journal_dir / "facets" / facet_name / "entities" / slug
             ent_subdir.mkdir(parents=True, exist_ok=True)
             target_ent = ent_subdir / "entity.json"
@@ -2801,7 +2876,7 @@ def _write_week_outputs(
                     baseline_lines.append(ln)
                 else:
                     week_obs_map[(str(obj.get("source_day", "")), str(obj.get("content", "")))] = obj
-            for row in obs_rows:
+            for row in facet_obs_rows:
                 week_obs_map[(str(row["source_day"]), str(row["content"]))] = row
             sorted_week_obs = sorted(
                 week_obs_map.values(),

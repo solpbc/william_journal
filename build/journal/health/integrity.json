@@ -1,0 +1,1902 @@
+{
+  "checked_at_ms": 1767218400000,
+  "checksums": null,
+  "days_checked": 90,
+  "days_total": 366,
+  "days_unreadable": 0,
+  "duration_ms": 893,
+  "findings": [],
+  "full_coverage_complete": false,
+  "incomplete": false,
+  "maintenance_count": 0,
+  "older_missing_originals": [
+    {
+      "day": "20251004",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251004/talk/171000_840",
+      "segment": "171000_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251005",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251005/talk/123000_720",
+      "segment": "123000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251006",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251006/talk/080500_180",
+      "segment": "080500_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251006",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251006/talk/091500_480",
+      "segment": "091500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251007",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251007/talk/090500_840",
+      "segment": "090500_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251008",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251008/talk/121500_480",
+      "segment": "121500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251008",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251008/talk/141500_480",
+      "segment": "141500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251009",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251009/talk/140000_720",
+      "segment": "140000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251010",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251010/talk/081500_600",
+      "segment": "081500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251010",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251010/talk/091500_480",
+      "segment": "091500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251010",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251010/talk/184000_480",
+      "segment": "184000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251011",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251011/talk/124000_480",
+      "segment": "124000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251011",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251011/talk/164500_600",
+      "segment": "164500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251012",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251012/talk/160000_480",
+      "segment": "160000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251013",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251013/talk/090000_360",
+      "segment": "090000_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251014",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251014/talk/100500_240",
+      "segment": "100500_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251014",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251014/talk/104500_360",
+      "segment": "104500_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251015",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251015/talk/113000_480",
+      "segment": "113000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251016",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251016/talk/123000_360",
+      "segment": "123000_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251017",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251017/talk/191000_120",
+      "segment": "191000_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251018",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251018/talk/162000_480",
+      "segment": "162000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251018",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251018/talk/171000_480",
+      "segment": "171000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251019",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251019/talk/114000_720",
+      "segment": "114000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251019",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251019/talk/170500_720",
+      "segment": "170500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251020",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251020/talk/084000_480",
+      "segment": "084000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251020",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251020/talk/170500_840",
+      "segment": "170500_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251021",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251021/talk/090500_840",
+      "segment": "090500_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251021",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251021/talk/114000_720",
+      "segment": "114000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/061800_840",
+      "segment": "061800_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/063200_780",
+      "segment": "063200_780",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/064500_480",
+      "segment": "064500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/073500_900",
+      "segment": "073500_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/075000_240",
+      "segment": "075000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/075400_900",
+      "segment": "075400_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/080900_360",
+      "segment": "080900_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/083200_180",
+      "segment": "083200_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/083500_300",
+      "segment": "083500_300",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/090000_240",
+      "segment": "090000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/090500_720",
+      "segment": "090500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/092200_360",
+      "segment": "092200_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/092800_600",
+      "segment": "092800_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/094800_420",
+      "segment": "094800_420",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/095500_600",
+      "segment": "095500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/101600_840",
+      "segment": "101600_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/104100_180",
+      "segment": "104100_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/105000_300",
+      "segment": "105000_300",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/105500_240",
+      "segment": "105500_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/105900_900",
+      "segment": "105900_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/122200_480",
+      "segment": "122200_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/130800_300",
+      "segment": "130800_300",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/131300_720",
+      "segment": "131300_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/140000_300",
+      "segment": "140000_300",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/140500_180",
+      "segment": "140500_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/141300_540",
+      "segment": "141300_540",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/142200_360",
+      "segment": "142200_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/144800_240",
+      "segment": "144800_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/145200_780",
+      "segment": "145200_780",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/150600_360",
+      "segment": "150600_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/151200_360",
+      "segment": "151200_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/151800_900",
+      "segment": "151800_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/153300_900",
+      "segment": "153300_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/154800_840",
+      "segment": "154800_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/160200_180",
+      "segment": "160200_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/160500_900",
+      "segment": "160500_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/162000_360",
+      "segment": "162000_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/165200_300",
+      "segment": "165200_300",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/165700_780",
+      "segment": "165700_780",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/171000_600",
+      "segment": "171000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/180500_180",
+      "segment": "180500_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251022",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251022/talk/202200_240",
+      "segment": "202200_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251023",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251023/talk/114000_480",
+      "segment": "114000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251023",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251023/talk/173000_480",
+      "segment": "173000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251023",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251023/talk/184000_720",
+      "segment": "184000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251024",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251024/talk/091000_840",
+      "segment": "091000_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251024",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251024/talk/121500_480",
+      "segment": "121500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251025",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251025/talk/165000_840",
+      "segment": "165000_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251026",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251026/talk/105000_480",
+      "segment": "105000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251027",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251027/talk/083000_720",
+      "segment": "083000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251028",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251028/talk/084500_360",
+      "segment": "084500_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251028",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251028/talk/121500_480",
+      "segment": "121500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251029",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251029/talk/103000_720",
+      "segment": "103000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251030",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251030/talk/090000_720",
+      "segment": "090000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251101",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251101/talk/090000_720",
+      "segment": "090000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251101",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251101/talk/165000_720",
+      "segment": "165000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251101",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251101/talk/183000_360",
+      "segment": "183000_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251101",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251101/talk/192500_480",
+      "segment": "192500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251102",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251102/talk/105000_480",
+      "segment": "105000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251103",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251103/talk/121500_480",
+      "segment": "121500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251103",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251103/talk/165000_480",
+      "segment": "165000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251104",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251104/talk/090500_480",
+      "segment": "090500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251105",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251105/talk/103500_480",
+      "segment": "103500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251105",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251105/talk/180000_480",
+      "segment": "180000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251106",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251106/talk/092000_240",
+      "segment": "092000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251106",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251106/talk/165000_480",
+      "segment": "165000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251107",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251107/talk/171000_240",
+      "segment": "171000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251108",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251108/talk/184000_240",
+      "segment": "184000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251109",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251109/memos/000000_60",
+      "segment": "000000_60",
+      "stream": "memos"
+    },
+    {
+      "day": "20251109",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251109/talk/105000_720",
+      "segment": "105000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251110",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251110/talk/083000_600",
+      "segment": "083000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251111",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251111/talk/101700_60",
+      "segment": "101700_60",
+      "stream": "talk"
+    },
+    {
+      "day": "20251111",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251111/talk/104000_840",
+      "segment": "104000_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251112",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251112/talk/091000_720",
+      "segment": "091000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251113",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251113/talk/110500_720",
+      "segment": "110500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251113",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251113/talk/115000_240",
+      "segment": "115000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251114",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251114/talk/094500_720",
+      "segment": "094500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251116",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251116/talk/104800_360",
+      "segment": "104800_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251117",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251117/talk/094000_120",
+      "segment": "094000_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251117",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251117/talk/154000_240",
+      "segment": "154000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251117",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251117/talk/200500_480",
+      "segment": "200500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251119",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251119/talk/090800_720",
+      "segment": "090800_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251119",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251119/talk/110500_600",
+      "segment": "110500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251120",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251120/talk/181500_720",
+      "segment": "181500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251121",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251121/talk/140800_240",
+      "segment": "140800_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251122",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251122/talk/165000_180",
+      "segment": "165000_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251122",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251122/talk/173200_840",
+      "segment": "173200_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251123",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251123/talk/082000_480",
+      "segment": "082000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251123",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251123/talk/094000_480",
+      "segment": "094000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251123",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251123/talk/152000_300",
+      "segment": "152000_300",
+      "stream": "talk"
+    },
+    {
+      "day": "20251124",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251124/talk/082000_360",
+      "segment": "082000_360",
+      "stream": "talk"
+    },
+    {
+      "day": "20251124",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251124/talk/162000_240",
+      "segment": "162000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251124",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251124/talk/192000_720",
+      "segment": "192000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251126",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251126/talk/084000_180",
+      "segment": "084000_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251126",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251126/talk/170500_840",
+      "segment": "170500_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251127",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251127/talk/091000_720",
+      "segment": "091000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251127",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251127/talk/180500_840",
+      "segment": "180500_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251129",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251129/talk/083000_240",
+      "segment": "083000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251129",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251129/talk/165000_720",
+      "segment": "165000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251130",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251130/talk/111500_480",
+      "segment": "111500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251201",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251201/talk/091000_600",
+      "segment": "091000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251201",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251201/talk/105000_540",
+      "segment": "105000_540",
+      "stream": "talk"
+    },
+    {
+      "day": "20251202",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251202/talk/092000_720",
+      "segment": "092000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251202",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251202/talk/121500_600",
+      "segment": "121500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251203",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251203/talk/093000_840",
+      "segment": "093000_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251204",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251204/talk/091000_720",
+      "segment": "091000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251204",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251204/talk/172000_480",
+      "segment": "172000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251205",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251205/talk/092000_720",
+      "segment": "092000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251206",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251206/talk/170500_720",
+      "segment": "170500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251207",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251207/talk/152000_120",
+      "segment": "152000_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251207",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251207/talk/173000_480",
+      "segment": "173000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251208",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251208/talk/090000_600",
+      "segment": "090000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251209",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251209/talk/091000_600",
+      "segment": "091000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251209",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251209/talk/164000_120",
+      "segment": "164000_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251209",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251209/talk/170500_120",
+      "segment": "170500_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251209",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251209/talk/174500_480",
+      "segment": "174500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251209",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251209/talk/214000_480",
+      "segment": "214000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251209",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251209/talk/234000_120",
+      "segment": "234000_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251210",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251210/talk/123000_180",
+      "segment": "123000_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251211",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251211/talk/090500_600",
+      "segment": "090500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251212",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251212/talk/162000_120",
+      "segment": "162000_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251213",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251213/talk/164500_720",
+      "segment": "164500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251214",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251214/talk/104000_420",
+      "segment": "104000_420",
+      "stream": "talk"
+    },
+    {
+      "day": "20251215",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251215/talk/161000_480",
+      "segment": "161000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251216",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251216/talk/074000_240",
+      "segment": "074000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251216",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251216/talk/092000_600",
+      "segment": "092000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251217",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251217/talk/091000_720",
+      "segment": "091000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251218",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251218/talk/120200_480",
+      "segment": "120200_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251219",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251219/talk/104500_480",
+      "segment": "104500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251219",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251219/talk/140500_120",
+      "segment": "140500_120",
+      "stream": "talk"
+    },
+    {
+      "day": "20251220",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251220/talk/165000_600",
+      "segment": "165000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251221",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251221/talk/080500_480",
+      "segment": "080500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251221",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251221/talk/092800_180",
+      "segment": "092800_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251221",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251221/talk/125000_600",
+      "segment": "125000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251222",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251222/talk/122000_480",
+      "segment": "122000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251222",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251222/talk/161000_480",
+      "segment": "161000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251223",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251223/talk/093000_720",
+      "segment": "093000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251223",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251223/talk/164000_480",
+      "segment": "164000_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251224",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251224/talk/082000_720",
+      "segment": "082000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251224",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251224/talk/155000_600",
+      "segment": "155000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251225",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251225/talk/131000_720",
+      "segment": "131000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251226",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251226/talk/103500_480",
+      "segment": "103500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251226",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251226/talk/180500_480",
+      "segment": "180500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251226",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251226/talk/230500_600",
+      "segment": "230500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251227",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251227/talk/111000_600",
+      "segment": "111000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251227",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251227/talk/235000_600",
+      "segment": "235000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251228",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251228/talk/000500_480",
+      "segment": "000500_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251228",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251228/talk/091000_720",
+      "segment": "091000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251228",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251228/talk/201500_720",
+      "segment": "201500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251228",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251228/talk/220500_600",
+      "segment": "220500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251228",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251228/talk/225500_720",
+      "segment": "225500_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251228",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251228/talk/235000_600",
+      "segment": "235000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251229",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251229/talk/083000_720",
+      "segment": "083000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251229",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251229/talk/140000_720",
+      "segment": "140000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251229",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251229/talk/143500_1080",
+      "segment": "143500_1080",
+      "stream": "talk"
+    },
+    {
+      "day": "20251229",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251229/talk/161500_600",
+      "segment": "161500_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/073500_240",
+      "segment": "073500_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/073900_900",
+      "segment": "073900_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/075400_900",
+      "segment": "075400_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/122000_720",
+      "segment": "122000_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/123200_900",
+      "segment": "123200_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/124700_900",
+      "segment": "124700_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/130200_900",
+      "segment": "130200_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/131700_480",
+      "segment": "131700_480",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/164000_180",
+      "segment": "164000_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/175000_240",
+      "segment": "175000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/175400_840",
+      "segment": "175400_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/194500_840",
+      "segment": "194500_840",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/195900_660",
+      "segment": "195900_660",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/201000_240",
+      "segment": "201000_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/201400_900",
+      "segment": "201400_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/202900_660",
+      "segment": "202900_660",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/210600_900",
+      "segment": "210600_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/212100_900",
+      "segment": "212100_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/213600_900",
+      "segment": "213600_900",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/215100_240",
+      "segment": "215100_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/215500_240",
+      "segment": "215500_240",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/230000_600",
+      "segment": "230000_600",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/231000_180",
+      "segment": "231000_180",
+      "stream": "talk"
+    },
+    {
+      "day": "20251230",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251230/talk/231300_720",
+      "segment": "231300_720",
+      "stream": "talk"
+    },
+    {
+      "day": "20251231",
+      "files": [
+        "audio.flac"
+      ],
+      "path": "chronicle/20251231/talk/082000_720",
+      "segment": "082000_720",
+      "stream": "talk"
+    }
+  ],
+  "rolling_cursor_day": "20251003",
+  "schema_version": 1,
+  "scope_kind": "routine",
+  "segments_checked": 2463,
+  "state": "ok",
+  "unavailable": false,
+  "urgent_count": 0
+}

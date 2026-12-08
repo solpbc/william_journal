@@ -9,5 +9,6 @@ build/journal/link/ca/private.pem
 !site/reader/
 !site/reader/Dockerfile
 !site/reader/prepare.py
+!site/reader/canned.py
 !site/reader/start.sh
 !site/reader/release.json

@@ -172,13 +172,18 @@ def test_ensure_facet_entity_links_fills_only_gaps(tmp_path: Path) -> None:
     backdrop.write_entities_and_facets(journal)
     kept = journal / "facets" / "stratford" / "entities" / "anne_shakespeare" / "entity.json"
     original = kept.read_bytes()
-    missing = journal / "facets" / "company" / "entities" / "anne_shakespeare"
-    if missing.exists():
-        shutil.rmtree(missing)
+    missing_secondary = journal / "facets" / "company" / "entities" / "anne_shakespeare"
+    if missing_secondary.exists():
+        shutil.rmtree(missing_secondary)
+    missing_primary = journal / "facets" / "company" / "entities" / "richard_burbage"
+    if missing_primary.exists():
+        shutil.rmtree(missing_primary)
     created = backdrop.ensure_facet_entity_links(journal)
-    assert created >= 1
-    assert (missing / "entity.json").is_file()
-    assert (missing / "observations.jsonl").is_file()
+    assert created >= 2
+    assert (missing_secondary / "entity.json").is_file()
+    assert not (missing_secondary / "observations.jsonl").exists()
+    assert (missing_primary / "entity.json").is_file()
+    assert (missing_primary / "observations.jsonl").is_file()
     assert kept.read_bytes() == original
     assert backdrop.ensure_facet_entity_links(journal) == 0
 
@@ -1500,9 +1505,13 @@ def test_recorded_birthdays_mirror_into_seed_observations() -> None:
         ent = by_slug[slug]
         assert ent.is_principal is False
         assert any(obs == sentence or obs.startswith(sentence) for obs in ent.observations), slug
-        for facet in ent.facets:
+        primary = ent.facets[0]
+        primary_path = journal / "facets" / primary / "entities" / slug / "observations.jsonl"
+        assert _baseline_contents(primary_path) == list(ent.observations), (slug, primary)
+        for facet in ent.facets[1:]:
             path = journal / "facets" / facet / "entities" / slug / "observations.jsonl"
-            assert _baseline_contents(path) == list(ent.observations), (slug, facet)
+            if path.is_file():
+                assert _baseline_contents(path) == [], (slug, facet)
 
     for ent in world_data.CANON_CAST:
         if ent.slug in mirrored:
@@ -1561,8 +1570,7 @@ def test_refresh_seed_observations_keeps_weekly_rows_and_entity_json(tmp_path: P
 
     summary = backdrop.refresh_seed_observations(journal, only_slugs={slug})
     assert summary["updated"] == [f"facets/{facet}/entities/{slug}/observations.jsonl"]
-    assert "facets/writing/entities/hamnet_shakespeare/observations.jsonl" in summary["missing"]
-    assert "facets/household/entities/hamnet_shakespeare/observations.jsonl" in summary["missing"]
+    assert summary["missing"] == []
     assert entity_path.read_bytes() == entity_before
     assert anne_obs.read_text(encoding="utf-8") == anne_body
     assert anne_entity.read_text(encoding="utf-8") == "{}\n"
@@ -1934,11 +1942,14 @@ def test_built_journal_jan1_baseline_has_no_post_jan1_spoilers() -> None:
     assert malformed == []
     assert mismatched == []
 
-    for facet in backdrop.CAST_BY_SLUG["dorcas_ansell"].facets:
-        text = (
-            journal / "facets" / facet / "entities" / "dorcas_ansell" / "observations.jsonl"
-        ).read_text(encoding="utf-8")
-        assert _DORCAS_NEW_YEAR_WEEKLY in text.splitlines()
+    dorcas_household = (
+        journal / "facets" / "household" / "entities" / "dorcas_ansell" / "observations.jsonl"
+    ).read_text(encoding="utf-8")
+    assert _DORCAS_NEW_YEAR_WEEKLY in dorcas_household.splitlines()
+    for other_facet in ("company", "writing", "stratford"):
+        other_obs = journal / "facets" / other_facet / "entities" / "dorcas_ansell" / "observations.jsonl"
+        if other_obs.is_file():
+            assert _DORCAS_NEW_YEAR_WEEKLY not in other_obs.read_text(encoding="utf-8").splitlines()
 
     # Company observations were weekly-only. The refresh must not invent a seed there.
     # Household already carried a seed, so that one seed is rewritten and the weekly rows stay.
@@ -1955,7 +1966,7 @@ def test_built_journal_jan1_baseline_has_no_post_jan1_spoilers() -> None:
 
 
 def test_converter_gap_fill_writes_a_facet_link_and_leaves_an_existing_one(tmp_path: Path) -> None:
-    """A missing facet link is a real link, and its last_seen includes the week just written."""
+    """Weekly observations land on one facet, gap-fill a missing link there, and leave existing links alone."""
     journal = tmp_path / "journal"
     slug = "davy_gannet"
     root = journal / "entities" / slug
@@ -1964,10 +1975,10 @@ def test_converter_gap_fill_writes_a_facet_link_and_leaves_an_existing_one(tmp_p
         '{"id": "davy_gannet", "name": "Davy Gannet", "type": "Person", "description": "root copy"}\n',
         encoding="utf-8",
     )
-    activity = journal / "facets" / "company" / "activities" / "20250106.jsonl"
+    activity = journal / "facets" / "company" / "activities" / "20250111.jsonl"
     activity.parent.mkdir(parents=True)
     activity.write_text(
-        json.dumps({"day": "20250106", "participation": [{"entity_id": slug}]}) + "\n",
+        json.dumps({"day": "20250111", "participation": [{"entity_id": slug}]}) + "\n",
         encoding="utf-8",
     )
     kept_path = journal / "facets" / "company" / "entities" / "thomas_pope" / "entity.json"
@@ -1999,35 +2010,32 @@ def test_converter_gap_fill_writes_a_facet_link_and_leaves_an_existing_one(tmp_p
     )
     converter._write_week_outputs(journal, week, {})
 
-    for facet in ("company", "household"):
-        link = json.loads(
-            (journal / "facets" / facet / "entities" / slug / "entity.json").read_text()
-        )
-        assert link["entity_id"] == slug
-        assert "name" not in link and "id" not in link
-        assert link["last_seen"] == "20250111"
-        rows = [
-            json.loads(line)
-            for line in (
-                journal / "facets" / facet / "entities" / slug / "observations.jsonl"
-            ).read_text().splitlines()
-            if line.strip()
-        ]
-        assert rows == [
-            {"content": "He rowed.", "observed_at": rows[0]["observed_at"], "source_day": "20250111"}
-        ]
-        assert "id" not in rows[0]
-
-    assert kept_path.read_bytes() == kept_bytes
-    writing = json.loads(
-        (journal / "facets" / "writing" / "entities" / "thomas_pope" / "entity.json").read_text()
+    # Davy appeared in a company activity on 20250111, so the observation lands on company only.
+    link = json.loads(
+        (journal / "facets" / "company" / "entities" / slug / "entity.json").read_text()
     )
-    assert writing["entity_id"] == "thomas_pope"
-    assert writing["last_seen"] == "20250111"
-    assert "name" not in writing
+    assert link["entity_id"] == slug
+    assert "name" not in link and "id" not in link
+    assert link["last_seen"] == "20250111"
+    rows = [
+        json.loads(line)
+        for line in (
+            journal / "facets" / "company" / "entities" / slug / "observations.jsonl"
+        ).read_text().splitlines()
+        if line.strip()
+    ]
+    assert rows == [
+        {"content": "He rowed.", "observed_at": rows[0]["observed_at"], "source_day": "20250111"}
+    ]
+    assert "id" not in rows[0]
+    assert not (journal / "facets" / "household" / "entities" / slug / "observations.jsonl").exists()
+
+    # Thomas Pope had no 20250111 activity, so he falls back to his primary facet (company),
+    # leaving the existing company link untouched and not duplicating to writing.
+    assert kept_path.read_bytes() == kept_bytes
+    assert not (journal / "facets" / "writing" / "entities" / "thomas_pope" / "observations.jsonl").exists()
 
 
-LIVE_WILLIAM_JOURNAL = Path.home() / "retained/agent-reveals-william/build/journal"
 _DATED_NOTE_SLUGS = (
     "a_midsummer_nights_dream",
     "richard_ii",
@@ -2267,44 +2275,120 @@ def _assert_dated_notes_on_tree(journal: Path) -> None:
         del event_id, start, title
         for slug in slugs:
             ent = backdrop.CAST_BY_SLUG[slug]
-            for facet in ent.facets:
-                contents = _baseline_contents(
-                    journal / "facets" / facet / "entities" / slug / "observations.jsonl"
-                )
-                assert any(item == sentence or item.startswith(sentence) for item in contents)
-    # Workshop carries the row on every facet. Live already had it on household
-    # only; the other live facets are not a copy of the workshop file.
-    dorcas_facets = (
-        backdrop.CAST_BY_SLUG["dorcas_ansell"].facets
-        if journal == BACKDROP_BUILD_DIR
-        else ("household",)
+            primary_contents = _baseline_contents(
+                journal / "facets" / ent.facets[0] / "entities" / slug / "observations.jsonl"
+            )
+            assert any(item == sentence or item.startswith(sentence) for item in primary_contents)
+            for facet in ent.facets[1:]:
+                other_path = journal / "facets" / facet / "entities" / slug / "observations.jsonl"
+                if other_path.is_file():
+                    assert _baseline_contents(other_path) == [], (slug, facet)
+    dorcas_text = (
+        journal / "facets" / "household" / "entities" / "dorcas_ansell" / "observations.jsonl"
+    ).read_text(encoding="utf-8")
+    assert _DORCAS_NEW_YEAR_WEEKLY in dorcas_text.splitlines()
+    for other_facet in ("company", "writing", "stratford"):
+        other_path = journal / "facets" / other_facet / "entities" / "dorcas_ansell" / "observations.jsonl"
+        if other_path.is_file():
+            assert _DORCAS_NEW_YEAR_WEEKLY not in other_path.read_text(encoding="utf-8").splitlines()
+
+
+def test_dated_entity_notes_are_on_workshop() -> None:
+    """The built workshop tree carries all 60 grounded notes idempotently."""
+    journal = BACKDROP_BUILD_DIR
+    summary = backdrop.apply_dated_entity_notes(journal)
+    assert summary["skipped_no_evidence"] == []
+    assert summary["missing_observations"] == []
+    _assert_dated_notes_on_tree(journal)
+    before = {
+        path: path.read_bytes()
+        for path in (journal / "facets").glob("*/entities/*/*")
+        if path.suffix in {".json", ".jsonl"}
+    }
+    second = backdrop.apply_dated_entity_notes(journal)
+    after = {
+        path: path.read_bytes()
+        for path in (journal / "facets").glob("*/entities/*/*")
+        if path.suffix in {".json", ".jsonl"}
+    }
+    assert second["added_count"] == 0
+    assert second["skipped_no_evidence"] == []
+    assert before == after
+
+
+def test_built_journal_observations_are_single_facet_with_no_cross_facet_duplicates() -> None:
+    """Each observation in the built workshop tree lives in one facet only."""
+    journal = BACKDROP_BUILD_DIR
+    seen_texts: dict[tuple[str, str], list[str]] = {}
+    counts_by_entity: dict[str, dict[str, int]] = {}
+    for ent in backdrop.ALL_ENTITIES:
+        counts_by_entity[ent.slug] = {}
+        for facet in ent.facets:
+            obs_path = journal / "facets" / facet / "entities" / ent.slug / "observations.jsonl"
+            if not obs_path.is_file():
+                counts_by_entity[ent.slug][facet] = 0
+                continue
+            lines = [ln for ln in obs_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+            assert lines, f"empty observations.jsonl should not be left behind: {obs_path}"
+            counts_by_entity[ent.slug][facet] = len(lines)
+            if not ent.is_principal and facet != ent.facets[0]:
+                assert _baseline_contents(obs_path) == [], (ent.slug, facet)
+            for ln in lines:
+                obj = json.loads(ln)
+                norm = " ".join(str(obj.get("content", "")).lower().split())
+                seen_texts.setdefault((ent.slug, norm), []).append(facet)
+        assert sum(counts_by_entity[ent.slug].values()) >= 1, ent.slug
+
+    duplicates = {k: v for k, v in seen_texts.items() if len(v) > 1}
+    assert duplicates == {}
+    assert counts_by_entity["anne_shakespeare"] == {
+        "stratford": 10,
+        "company": 0,
+        "writing": 0,
+        "household": 3,
+    }
+    assert counts_by_entity["dorcas_ansell"] == {
+        "household": 58,
+        "company": 0,
+        "writing": 0,
+        "stratford": 0,
+    }
+
+
+def test_deduplicate_observations_strips_duplicate_seeds_and_weekly_copies(tmp_path: Path) -> None:
+    """`deduplicate_observations` collapses legacy multi-facet copies to one facet idempotently."""
+    journal = tmp_path / "journal"
+    backdrop.write_entities_and_facets(journal)
+    # Plant a legacy duplicate seed and duplicate weekly note on a non-primary facet of Anne.
+    anne = backdrop.CAST_BY_SLUG["anne_shakespeare"]
+    dup_weekly = json.dumps(
+        {"content": "She asked once.", "observed_at": 1744488000000, "source_day": "20250412"},
+        sort_keys=True,
     )
-    for facet in dorcas_facets:
-        text = (
-            journal / "facets" / facet / "entities" / "dorcas_ansell" / "observations.jsonl"
-        ).read_text(encoding="utf-8")
-        assert _DORCAS_NEW_YEAR_WEEKLY in text.splitlines()
+    act = journal / "facets" / "household" / "activities" / "20250412.jsonl"
+    act.parent.mkdir(parents=True, exist_ok=True)
+    act.write_text(
+        json.dumps({"day": "20250412", "title": "Gave Anne's opinion", "participation": [{"entity_id": "anne_shakespeare"}]}) + "\n",
+        encoding="utf-8",
+    )
+    for facet in anne.facets:
+        obs_path = journal / "facets" / facet / "entities" / "anne_shakespeare" / "observations.jsonl"
+        seed_lines = [
+            backdrop._baseline_observation_line(i, t) for i, t in enumerate(anne.observations, start=1)
+        ]
+        obs_path.write_text("\n".join(seed_lines + [dup_weekly]) + "\n", encoding="utf-8")
 
+    first = backdrop.deduplicate_observations(journal)
+    assert first["rows_removed"] > 0
+    stratford_obs = journal / "facets" / "stratford" / "entities" / "anne_shakespeare" / "observations.jsonl"
+    household_obs = journal / "facets" / "household" / "entities" / "anne_shakespeare" / "observations.jsonl"
+    assert _baseline_contents(stratford_obs) == list(anne.observations)
+    assert dup_weekly not in stratford_obs.read_text(encoding="utf-8").splitlines()
+    assert household_obs.read_text(encoding="utf-8").splitlines() == [dup_weekly]
+    assert not (journal / "facets" / "company" / "entities" / "anne_shakespeare" / "observations.jsonl").exists()
+    assert not (journal / "facets" / "writing" / "entities" / "anne_shakespeare" / "observations.jsonl").exists()
 
-def test_dated_entity_notes_are_on_workshop_and_live() -> None:
-    """Both built journals carry the grounded notes. A missing live tree fails loudly."""
-    assert LIVE_WILLIAM_JOURNAL.is_dir()
-    for journal in (BACKDROP_BUILD_DIR, LIVE_WILLIAM_JOURNAL):
-        summary = backdrop.apply_dated_entity_notes(journal)
-        assert summary["skipped_no_evidence"] == []
-        assert summary["missing_observations"] == []
-        _assert_dated_notes_on_tree(journal)
-        before = {
-            path: path.read_bytes()
-            for path in (journal / "facets").glob("*/entities/*/*")
-            if path.suffix in {".json", ".jsonl"}
-        }
-        second = backdrop.apply_dated_entity_notes(journal)
-        after = {
-            path: path.read_bytes()
-            for path in (journal / "facets").glob("*/entities/*/*")
-            if path.suffix in {".json", ".jsonl"}
-        }
-        assert second["added_count"] == 0
-        assert second["skipped_no_evidence"] == []
-        assert before == after
+    second = backdrop.deduplicate_observations(journal)
+    assert second["rows_removed"] == 0
+    assert second["files_updated"] == []
+    assert second["files_removed"] == []

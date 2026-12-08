@@ -19,7 +19,16 @@ flock -x 9
 if ! docker image inspect "$image" >/dev/null 2>&1; then
     git -C "$source_dir" fetch --depth 1 origin "$revision" </dev/null
     git -C "$source_dir" switch --detach "$revision" </dev/null
-    docker build --build-arg "REVISION=$revision" -f "$source_dir/site/reader/Dockerfile" -t "$image" "$source_dir" </dev/null
+    identity=${WILLIAM_IDENTITY_KEY:-/var/lib/william-reader/identity/private.pem}
+    if [[ ! -f "$identity" || -L "$identity" ]]; then
+        echo "The reader identity key must be a regular file outside the public clone." >&2
+        exit 1
+    fi
+    DOCKER_BUILDKIT=1 docker build \
+        --secret "id=william_ca,src=$identity" \
+        --build-arg "REVISION=$revision" \
+        --build-arg WILLIAM_READER_PRIVATE=1 \
+        -f "$source_dir/site/reader/Dockerfile" -t "$image" "$source_dir" </dev/null
 fi
 if [[ $(docker run --rm --network none --entrypoint cat "$image" /revision </dev/null) != "$revision" ]]; then
     echo "Image revision does not match the requested release." >&2
@@ -51,6 +60,40 @@ shell=$(curl -fsS --retry 15 --retry-all-errors --retry-delay 1 --max-time 5 \
     -H 'Host: read.williams-journal.org' "http://$ip:8080/api/shell")
 python3 -c 'import json, sys; assert json.load(sys.stdin)["clock"]["today"] == "20251231"' <<< "$shell"
 
+# Answers the read-only reader cannot give, captured at build by canned.py.
+# They come from this revision's image, and a path the reader answers itself
+# is left to the reader.
+canned="/etc/nginx/william-reader-canned/$revision"
+canned_locations=
+rm -rf "$canned.next"
+install -d -m 0755 "$canned.next"
+if docker run --rm --network none --entrypoint cat "$image" /canned/routes.tsv >"$canned.next/routes.tsv" 2>/dev/null </dev/null; then
+    while IFS=$'\t' read -r path file; do
+        if [[ ! "$path" =~ ^/app/[a-z0-9/_-]+$ || ! "$file" =~ ^[a-z0-9-]+\.json$ ]]; then
+            echo "Unexpected canned route: $path $file" >&2
+            exit 1
+        fi
+        code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 \
+            -H 'Host: read.williams-journal.org' "http://$ip:8080$path" </dev/null || true)
+        if [[ "$code" == 200 ]]; then
+            echo "The reader answers $path itself; serving its answer."
+            continue
+        fi
+        docker run --rm --network none --entrypoint cat "$image" "/canned/$file" >"$canned.next/$file" </dev/null
+        python3 -c 'import json, sys; json.load(open(sys.argv[1]))' "$canned.next/$file"
+        chmod 0644 "$canned.next/$file"
+        canned_locations+="
+    location = /$revision$path {
+        types { }
+        default_type application/json;
+        alias $canned/$file;
+        add_header X-William-Revision $revision always;
+    }"
+    done <"$canned.next/routes.tsv"
+fi
+rm -rf "$canned"
+mv "$canned.next" "$canned"
+
 install -d -m 0755 "$(dirname "$route")"
 candidate=$(mktemp "$route.XXXXXXXX")
 if [[ -f "$route" ]]; then
@@ -69,7 +112,7 @@ location ^~ /$revision/ {
     proxy_set_header If-None-Match \$http_if_none_match;
     proxy_set_header Content-Type \$http_content_type;
     proxy_set_header Connection "";
-    add_header X-William-Revision $revision always;
+    add_header X-William-Revision $revision always;$canned_locations
 }
 CONF
 chmod 0644 "$candidate"

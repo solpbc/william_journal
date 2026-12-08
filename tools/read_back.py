@@ -5,7 +5,9 @@
 
 Runs exclusively against a `/var/tmp` scratch copy of the generated journal with
 `SOLSTONE_JOURNAL`, `SOLSTONE_JOURNAL_SOCKET`, and `SOLSTONE_CONVEY_PORT` all set
-explicitly to scratch values, and no thinking provider configured.
+explicitly to scratch values. The built journal may carry the local thinking
+lane. This harness removes that provider from the scratch copy before convey
+starts, so the read-back does not launch a model.
 
 Validates:
 1. Schema checks (`core/payload/solstone/talent/*.schema.json` and `bundle.json`)
@@ -307,16 +309,34 @@ def run_read_back(
                 solstone_repo=solstone_root,
             )
 
-        # 2. Verify no thinking provider or lane is configured
+        # 2. The built journal's thinking lane is the local bundled provider.
+        #    A converted fixture still has none. Either way, convey below runs
+        #    with no provider so this harness does not start a model.
         config_data = json.loads(
             (scratch_journal / "config" / "journal.json").read_text(encoding="utf-8")
         )
         assert "thinking" not in config_data, (
             f"Unexpected thinking key in config/journal.json: {config_data}"
         )
-        assert not config_data.get("providers"), (
-            f"Expected no providers in config/journal.json, got: {config_data.get('providers')}"
-        )
+        providers = config_data.get("providers")
+        if committed_journal is not None:
+            active = providers.get("active") if isinstance(providers, dict) else None
+            assert isinstance(active, dict), providers
+            assert active.get("provider") == "local" and active.get("model") == "local/qwen3.5-4b", (
+                providers
+            )
+            blob = json.dumps(providers)
+            assert "endpoint_url" not in blob and "served_model_id" not in blob and "credential" not in blob
+            services = config_data.get("services") or {}
+            assert "confidential" not in services
+            config_data.pop("providers", None)
+            (scratch_journal / "config" / "journal.json").write_text(
+                json.dumps(config_data) + "\n", encoding="utf-8"
+            )
+        else:
+            assert not providers, (
+                f"Expected no providers in config/journal.json, got: {providers}"
+            )
         has_lived_in = (scratch_journal / "mcp-endpoint" / "oauth.json").is_file()
         if has_lived_in:
             config_data.setdefault("pairing", {})["direct_port"] = _allocate_free_port()
