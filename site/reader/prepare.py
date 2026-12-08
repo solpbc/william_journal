@@ -41,7 +41,7 @@ def main() -> None:
         assert conn.execute("PRAGMA quick_check").fetchone() == ("ok",)
     config = journal / "config/journal.json"
     data = json.loads(config.read_text())
-    views = ["activities", "transcripts", "entities", "map", "body", "year", "search"]
+    views = ["activities", "transcripts", "entities", "map", "body", "year", "search", "speakers"]
     convey = data.setdefault("convey", {})
     convey["pin_offers_seen"] = list(dict.fromkeys(convey.get("pin_offers_seen", []) + views))
     config.write_text(json.dumps(data, ensure_ascii=False) + "\n")

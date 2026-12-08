@@ -28,6 +28,9 @@ CAPTURED = {
     "/app/agents/api/suggestions": ("suggestions.json", "?status=pending&limit=100"),
     # As the journal reports it on Linux, where the local network is open.
     "/app/network/api/local-network": ("local-network.json", ""),
+    # Idle. Read-only serving cannot make a staging folder and reports a failed copy.
+    "/app/export/api/state": ("export-state.json", ""),
+    "/app/agents/api/state": ("agents-state.json", ""),
 }
 # The product's own empty answer. Capturing it would list this script's probes.
 FIXED = {
