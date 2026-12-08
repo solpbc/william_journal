@@ -85,5 +85,6 @@ fi
 if [[ -f "$candidate.previous" ]]; then
     unlink "$candidate.previous"
 fi
-curl -fsS "http://127.0.0.1:18080/$revision/api/shell" >/dev/null
+curl -fsS --retry 8 --retry-all-errors --retry-delay 1 --max-time 5 \
+    "http://127.0.0.1:18080/$revision/api/shell" >/dev/null
 printf 'Origin ready for %s\n' "$revision"
