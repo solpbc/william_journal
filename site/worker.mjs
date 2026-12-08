@@ -66,8 +66,12 @@ async function awsReader(request, url, env, ctx) {
   const cacheControl = response.headers.get("Cache-Control") ?? "";
   const vary = response.headers.get("Vary")?.trim().toLowerCase();
   const type = response.headers.get("Content-Type") ?? "";
+  // The journal uses no-cache with an ETag for build assets at stable URLs.
+  // This Worker revalidates their identity by routing and caching by revision.
+  const publicAsset = /^public\b/i.test(cacheControl)
+    || (cacheControl === "no-cache" && response.headers.has("ETag"));
   if (cacheable && response.status === 200 && !response.headers.has("Set-Cookie")
-    && (!vary || vary === "accept-encoding") && !/\b(?:private|no-store|no-cache)\b/i.test(cacheControl)
+    && publicAsset && (!vary || vary === "accept-encoding") && !/\b(?:private|no-store)\b/i.test(cacheControl)
     && /^(?:(?:text|application)\/(?:css|javascript)|font\/woff2?)(?:;|$)/i.test(type)) {
     const stored = new Headers(response.headers);
     stored.set("Cache-Control", "public, max-age=86400");
