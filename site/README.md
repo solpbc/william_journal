@@ -1,15 +1,34 @@
-# William’s journal on Cloudflare
+# William’s journal on the web
 
-The landing page opens the read-only journal on Home. It also links to three enriched days and to William’s desktop. The desktop uses the same files that produce his screenshots.
+The landing page opens the read-only journal on Home. It also links to three full days and to William’s desktop.
 
-The site runs from this repository. GitHub Actions builds the landing and the Linux/AMD64 reader image on pushes to main and tests the prepared journal. To deploy, check out the tested commit in a clean clone, authenticate Wrangler with the destination Cloudflare account, and run the following with Docker and Wrangler 4.170.0 available.
+Cloudflare serves the landing. Its VPC Service connects the reader Worker to an always-on Linux host through a Tunnel. The release image uses the pinned journal archive and prepared fixture. The reader opens on 31 December 2025, the calendar used for Shakespeare’s 1595.
+
+## Deploy
+
+Start from a clean checkout of a commit that passed the Journal site workflow on main. Authenticate Wrangler and set `WILLIAM_VPC_SERVICE_ID` to the Cloudflare VPC Service ID and `WILLIAM_ORIGIN_SSH` to the SSH target. Set `WILLIAM_SSH` if SSH needs a separate config file. The browser check uses Chrome at `/usr/bin/google-chrome` or Playwright Chromium.
+
+Use an x86-64 Linux host with Docker and noninteractive sudo for the SSH staging command. Place a clone of this repository in `/var/lib/william-reader/source`. Enable the Nginx systemd service with [the supplied configuration](reader/nginx.conf), which uses the `www-data` account. Point the VPC Service at its loopback listener on port 18080.
+
+Build a preview at two temporary hostnames in the same zone. This stages the exact revision on the reader host and builds the landing with links to the preview reader.
 
 ```sh
-python3 site/deploy.py
+python3 site/deploy.py --preview "$PREVIEW_SITE" "$PREVIEW_READER"
+python3 site/check_reader.py "https://$PREVIEW_READER"
+uv run --with playwright python site/check.py --live "https://$PREVIEW_SITE" --reader "https://$PREVIEW_READER"
+```
+
+After both preview checks pass, promote the same checkout. During the migration, use `python3 site/deploy.py --keep-container` to retain the Cloudflare container for rollback. Once it can be retired, use `python3 site/deploy.py` to remove the old Durable Object class. Use that same command for subsequent releases.
+
+```sh
 python3 site/check_reader.py https://read.williams-journal.org
 uv run --with playwright python site/check.py --live https://williams-journal.org
 ```
 
-The deploy rebuilds the desktop feed from the checked-out journal. The image build verifies the pinned release archive, restores the fixture timestamps, and prepares the search and location indexes. Each revision gets its own reader instance. The reader refuses writes and opens on 31 December 2025, the calendar used for Shakespeare’s 1595.
+Confirm that `/.well-known/journal-release` on both hosts reports the deployed commit. The reader caches eligible scripts, styles and fonts at the edge under the commit SHA. Journal pages and API requests use the origin.
 
-Compare the checkout SHA with `/.well-known/journal-release` on the landing and reader hosts. To roll back, deploy the preceding verified commit from a clean clone and repeat the checks. The zone’s browser privacy rules are set by running `site/configure_zone.py` with a zone-edit token in `CLOUDFLARE_API_TOKEN`.
+## Roll back
+
+Keep the previous verified reader image, container, and Nginx route ready. Before removing the Durable Object class, use Wrangler rollback to restore the verified Worker version that served the release. After removal, roll back to a verified version deployed after that change, or redeploy a verified AWS-backed commit with the removal migration. Repeat the live checks and compare the two release endpoints.
+
+The zone’s browser privacy rules can be set with `site/configure_zone.py`. Set `CLOUDFLARE_API_TOKEN` to a token that can read the zone and edit its Configuration Rules and Response Header Transform Rules.

@@ -2,14 +2,21 @@
 import json
 import sys
 from urllib.error import HTTPError
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 base = sys.argv[1].rstrip("/")
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+opener = build_opener(NoRedirect())
 
 def get(path, **kwargs):
     request = Request(base + path, **kwargs)
     request.add_header("User-Agent", "williams-journal-site-check")
-    return urlopen(request, timeout=95)
+    return opener.open(request, timeout=95)
 
 def record(path):
     with get(path) as resp:

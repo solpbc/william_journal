@@ -10,13 +10,24 @@ failed request, a request to any other host, sideways overflow on the landing,
 an image that stays empty, or a landing link to the journal that does not answer 200. With --live it
 also follows those journal links. Screenshots go to --shots.
 """
-import argparse, functools, http.server, json, pathlib, re, socketserver, sys, threading, urllib.request
+import argparse, functools, http.server, json, pathlib, socketserver, sys, threading, urllib.request
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
 
 HERE = pathlib.Path(__file__).resolve().parent
 CHROME = "/usr/bin/google-chrome"
 MOMENTS = ["frame=2025-08-10/", "frame=2025-10-22/", "frame=2025-12-30/"]  # one desk frame on each full day
+READER = "https://read.williams-journal.org"
+REQUIRED_READER_PATHS = {"/app/home/", "/app/activities/20250810", "/app/activities/20251022",
+                         "/app/activities/20251230", "/app/entities/#anne_shakespeare"}
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+opener = urllib.request.build_opener(NoRedirect())
 
 
 def serve(root):
@@ -41,7 +52,7 @@ def first_frames():
 def status(url):
     req = urllib.request.Request(url, method="GET", headers={"User-Agent": "williams-journal-site-check"})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with opener.open(req, timeout=60) as r:
             return r.status
     except urllib.error.HTTPError as e:
         return e.code
@@ -52,8 +63,10 @@ def status(url):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--live", help="check this origin instead of the built files")
+    ap.add_argument("--reader", default=READER, help="expected journal origin in the landing links")
     ap.add_argument("--shots", default="/var/tmp/williams-journal-site-check")
     a = ap.parse_args()
+    reader = a.reader.rstrip("/")
     shots = pathlib.Path(a.shots); shots.mkdir(parents=True, exist_ok=True)
     srv = None
     if a.live:
@@ -80,8 +93,10 @@ def main():
             if landing:
                 row["overflow"] = pg.evaluate("document.documentElement.scrollWidth - innerWidth")
                 for href in pg.eval_on_selector_all("a[href]", "xs => xs.map(x => x.href)"):
-                    if re.match(r"https://read\.williams-journal\.org/", href):
+                    if href.startswith(reader + "/"):
                         journal_links.add(href)
+                    if reader != READER and href.startswith(READER + "/"):
+                        bad.append(f"preview links to the production reader: {href}")
                     if href.endswith("/desktop/") and urlsplit(href).hostname != host:
                         row.setdefault("bad", []).append(f"desktop link leaves the site: {href}")
                 pg.set_viewport_size({"width": w, "height": pg.evaluate("document.documentElement.scrollHeight")})
@@ -103,6 +118,11 @@ def main():
             visit("/desktop/" + q, 1440, 900, "light", f"desktop-moment-{i}")
         b.close()
 
+    missing = sorted(reader + path for path in REQUIRED_READER_PATHS if reader + path not in journal_links)
+    if missing:
+        row = {"missing_reader_links": missing}
+        fails.append(row)
+        print(json.dumps(row))
     if a.live:
         for url in sorted(journal_links):
             s = status(url)
