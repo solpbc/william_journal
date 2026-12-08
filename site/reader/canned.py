@@ -28,8 +28,6 @@ CAPTURED = {
     "/app/agents/api/suggestions": ("suggestions.json", "?status=pending&limit=100"),
     # As the journal reports it on Linux, where the local network is open.
     "/app/network/api/local-network": ("local-network.json", ""),
-    # Idle. Read-only serving cannot make a staging folder and reports a failed copy.
-    "/app/export/api/state": ("export-state.json", ""),
     "/app/agents/api/state": ("agents-state.json", ""),
 }
 # The product's own empty answer. Capturing it would list this script's probes.
@@ -79,9 +77,16 @@ def main() -> None:
         for path, (name, body) in FIXED.items():
             (OUT / name).write_text(json.dumps(body) + "\n")
             routes.append((path, name))
-        (OUT / "routes.tsv").write_text("".join(f"{path}\t{name}\n" for path, name in routes))
+        # Read-only serving answers this one, but cannot make a staging folder and
+        # reports a failed copy. "replace" keeps the captured answer; "fill" yields
+        # to the reader once it answers a path itself.
+        state = get("/app/export/api/state")
+        (OUT / "export-state.json").write_text(json.dumps(state, ensure_ascii=False) + "\n")
+        lines = [f"{path}\t{name}\tfill\n" for path, name in routes]
+        lines.append("/app/export/api/state\texport-state.json\treplace\n")
+        (OUT / "routes.tsv").write_text("".join(lines))
         breakdown = estimate["breakdown"]
-        print(f"canned.py: {len(routes)} answers; export {breakdown['full_bytes']} bytes, "
+        print(f"canned.py: {len(lines)} answers; export {breakdown['full_bytes']} bytes, "
               f"{breakdown['full_files']} files, {estimate['days_counted']} days")
     finally:
         server.kill()

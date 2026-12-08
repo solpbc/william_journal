@@ -61,21 +61,21 @@ shell=$(curl -fsS --retry 15 --retry-all-errors --retry-delay 1 --max-time 5 \
 python3 -c 'import json, sys; assert json.load(sys.stdin)["clock"]["today"] == "20251231"' <<< "$shell"
 
 # Answers the read-only reader cannot give, captured at build by canned.py.
-# They come from this revision's image, and a path the reader answers itself
-# is left to the reader.
+# They come from this revision's image. A "fill" path the reader answers
+# itself is left to the reader; a "replace" path is always served.
 canned="/etc/nginx/william-reader-canned/$revision"
 canned_locations=
 rm -rf "$canned.next"
 install -d -m 0755 "$canned.next"
 if docker run --rm --network none --entrypoint cat "$image" /canned/routes.tsv >"$canned.next/routes.tsv" 2>/dev/null </dev/null; then
-    while IFS=$'\t' read -r path file; do
-        if [[ ! "$path" =~ ^/app/[a-z0-9/_-]+$ || ! "$file" =~ ^[a-z0-9-]+\.json$ ]]; then
+    while IFS=$'\t' read -r path file mode; do
+        if [[ ! "$path" =~ ^/app/[a-z0-9/_-]+$ || ! "$file" =~ ^[a-z0-9-]+\.json$ || ! "${mode:-fill}" =~ ^(fill|replace)$ ]]; then
             echo "Unexpected canned route: $path $file" >&2
             exit 1
         fi
         code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 \
             -H 'Host: read.williams-journal.org' "http://$ip:8080$path" </dev/null || true)
-        if [[ "$code" == 200 ]]; then
+        if [[ "${mode:-fill}" == fill && "$code" == 200 ]]; then
             echo "The reader answers $path itself; serving its answer."
             continue
         fi
