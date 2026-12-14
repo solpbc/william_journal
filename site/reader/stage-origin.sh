@@ -1,11 +1,137 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+validate_keep_revisions() {
+    local value=$1
+    if [[ ! "$value" =~ ^[1-9][0-9]*$ ]] || (( value < 2 )); then
+        echo "WILLIAM_KEEP_REVISIONS must be an integer >= 2." >&2
+        return 2
+    fi
+}
+
+resolve_live_revision() {
+    local url=$1
+    local body
+    body=$(curl -fsS --retry 3 --retry-all-errors --retry-delay 1 --max-time 5 "$url") || return 1
+    python3 -c '
+import json, re, sys
+data = json.load(sys.stdin)
+rev = data.get("revision") if isinstance(data, dict) else None
+if not isinstance(rev, str) or not re.fullmatch(r"[0-9a-f]{40}", rev):
+    sys.exit(1)
+print(rev)
+' <<< "$body"
+}
+
+prune_old_revisions() {
+    local current_rev=$1
+    local keep_revisions=$2
+    local releases_dir=${WILLIAM_RELEASES_DIR:-/etc/nginx/william-reader-releases}
+    local canned_root=${WILLIAM_CANNED_DIR:-/etc/nginx/william-reader-canned}
+    local live_url=${WILLIAM_LIVE_RELEASE_URL-https://williams-journal.org/.well-known/journal-release}
+
+    declare -A keep=()
+    keep["$current_rev"]=1
+
+    local skip_retirement=0
+    if [[ -n "$live_url" ]]; then
+        local live_rev
+        if live_rev=$(resolve_live_revision "$live_url"); then
+            keep["$live_rev"]=1
+        else
+            echo "WARNING: could not verify live revision from $live_url; skipping old revision retirement." >&2
+            skip_retirement=1
+        fi
+    fi
+
+    if [[ "$skip_retirement" -eq 0 ]]; then
+        local staged_revs
+        staged_revs=$(
+            find "$releases_dir" -maxdepth 1 -type f -name '*.conf' -printf '%T@ %f\n' \
+                | sort -rn \
+                | awk '{ sub(/\.conf$/, "", $2); if ($2 ~ /^[0-9a-f]{40}$/) print $2 }'
+        )
+        if ! grep -Fxq "$current_rev" <<< "$staged_revs"; then
+            echo "Refusing to prune: current revision $current_rev missing from $releases_dir." >&2
+            return 1
+        fi
+
+        local staged_rev
+        while IFS= read -r staged_rev; do
+            [[ -n "$staged_rev" ]] || continue
+            if (( ${#keep[@]} >= keep_revisions )); then
+                break
+            fi
+            keep["$staged_rev"]=1
+        done <<< "$staged_revs"
+
+        local release_revs canned_revs container_revs image_revs existing_revs
+        release_revs=$(find "$releases_dir" -maxdepth 1 -type f -name '*.conf' -printf '%f\n' | sed 's/\.conf$//')
+        canned_revs=$(find "$canned_root" -maxdepth 1 -mindepth 1 -type d -printf '%f\n')
+        container_revs=$(docker ps -a --format '{{.Names}}' | sed -n 's/^william-reader-\([0-9a-f]\{40\}\)$/\1/p')
+        image_revs=$(docker images --format '{{.Repository}}:{{.Tag}}' | sed -n 's/^william-reader:\([0-9a-f]\{40\}\)$/\1/p')
+        existing_revs=$(printf '%s\n%s\n%s\n%s\n' "$release_revs" "$canned_revs" "$container_revs" "$image_revs" | sort -u)
+
+        declare -A retire=()
+        local existing_rev
+        while IFS= read -r existing_rev; do
+            [[ "$existing_rev" =~ ^[0-9a-f]{40}$ ]] || continue
+            if [[ -z "${keep[$existing_rev]+x}" ]]; then
+                retire["$existing_rev"]=1
+            fi
+        done <<< "$existing_revs"
+
+        if (( ${#retire[@]} > 0 )); then
+            local backup_dir routes_changed old_rev
+            backup_dir=$(mktemp -d)
+            routes_changed=0
+            for old_rev in "${!retire[@]}"; do
+                if [[ -e "$releases_dir/$old_rev.conf" ]]; then
+                    mv "$releases_dir/$old_rev.conf" "$backup_dir/$old_rev.conf"
+                    routes_changed=1
+                fi
+            done
+            if [[ "$routes_changed" -eq 1 ]]; then
+                if ! nginx -t || ! systemctl reload nginx; then
+                    for old_rev in "${!retire[@]}"; do
+                        if [[ -e "$backup_dir/$old_rev.conf" ]]; then
+                            mv "$backup_dir/$old_rev.conf" "$releases_dir/$old_rev.conf"
+                        fi
+                    done
+                    rm -rf "$backup_dir"
+                    echo "nginx config test or reload failed during revision retirement; routes restored." >&2
+                    return 1
+                fi
+            fi
+            rm -rf "$backup_dir"
+
+            for old_rev in "${!retire[@]}"; do
+                rm -rf "$canned_root/$old_rev"
+                if docker container inspect "william-reader-$old_rev" >/dev/null 2>&1; then
+                    docker rm -f "william-reader-$old_rev" >/dev/null
+                fi
+                if docker image inspect "william-reader:$old_rev" >/dev/null 2>&1; then
+                    docker rmi "william-reader:$old_rev" >/dev/null
+                fi
+            done
+        fi
+    fi
+
+    docker image prune -f >/dev/null
+    docker builder prune -af --max-used-space=2GB >/dev/null
+}
+
+if [[ "${WILLIAM_STAGE_LIB_ONLY:-0}" == "1" ]]; then
+    return 0
+fi
+
 revision=${1:?Pass the full release commit SHA}
 if [[ ! "$revision" =~ ^[0-9a-f]{40}$ ]]; then
     echo "Expected a full SHA-1 commit ID." >&2
     exit 2
 fi
+keep_revisions=${WILLIAM_KEEP_REVISIONS-3}
+validate_keep_revisions "$keep_revisions"
 
 directory=/var/lib/william-reader
 source_dir="$directory/source"
@@ -130,4 +256,7 @@ if [[ -f "$candidate.previous" ]]; then
 fi
 curl -fsS --retry 8 --retry-all-errors --retry-delay 1 --max-time 5 \
     "http://127.0.0.1:18080/$revision/api/shell" >/dev/null
+
+prune_old_revisions "$revision" "$keep_revisions"
+
 printf 'Origin ready for %s\n' "$revision"
