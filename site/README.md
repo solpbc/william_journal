@@ -18,7 +18,7 @@ python3 site/check_reader.py "https://$PREVIEW_READER"
 uv run --with playwright python site/check.py --live "https://$PREVIEW_SITE" --reader "https://$PREVIEW_READER"
 ```
 
-After both preview checks pass, promote the same checkout. During the migration, use `python3 site/deploy.py --keep-container` to retain the Cloudflare container for rollback. Once it can be retired, use `python3 site/deploy.py` to remove the old Durable Object class. Use that same command for subsequent releases.
+After both preview checks pass, promote the same checkout with `python3 site/deploy.py`. The Cloudflare container and the old Durable Object class were retired on 2026-12-08, so `--keep-container` and `--container` no longer apply.
 
 ```sh
 python3 site/check_reader.py https://read.williams-journal.org
@@ -29,6 +29,6 @@ Confirm that `/.well-known/journal-release` on both hosts reports the deployed c
 
 ## Roll back
 
-Keep the previous verified reader image, container, and Nginx route ready. Before removing the Durable Object class, use Wrangler rollback to restore the verified Worker version that served the release. After removal, roll back to a verified version deployed after that change, or redeploy a verified AWS-backed commit with the removal migration. Repeat the live checks and compare the two release endpoints.
+Keep the previous verified reader image and Nginx route ready. The Durable Object class was removed on 2026-12-08, so roll back to a verified Worker version deployed after that change, or redeploy a verified AWS-backed commit with the removal migration. Repeat the live checks and compare the two release endpoints.
 
 The zone’s browser privacy rules can be set with `site/configure_zone.py`. Set `CLOUDFLARE_API_TOKEN` to a token that can read the zone and edit its Configuration Rules and Response Header Transform Rules.
