@@ -12,9 +12,9 @@ What that governs:
 
 - A desk frame is his computer, the Theatre of Memory, unless the segment was made a photo because the thing is a physical scene: a bill nailed up out of doors, a packet in the room, a stage seen from the yard or the door.
 - The cabinets are the board (foul papers, the tables, parts and plots), the bookwheel (books, bills, pamphlets and proofs), the almanack, the account book, letters, the commonplace book, and the glass.
-- `glass` is a desk surface. A call can show the other person's face, looking out of the glass. His own place on it is an empty oval. He still has no face. Nobody in the world remarks on the glass.
+- `glass` is a desk surface. A call can show the other person's face, looking out of the glass. His own place on it is an empty oval. Nobody in the world remarks on the glass.
 - A frame's visual line may name those cabinets. It describes what is on the cabinet. It does not say computer, screenshot, window or cursor.
-- Profile pictures look into the camera, one manner for the whole year. William still has no picture.
+- Profile pictures look into the camera, one manner for the whole year. William has one too, since 2026-12-23. In the photos of the year he never looks into the camera, though a few show the side of his face.
 
 ## Week of 9 Mar 2025
 

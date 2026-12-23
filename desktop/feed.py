@@ -3,6 +3,7 @@
 Reads build/journal and writes desktop/feed.js: every desk frame's legible text
 and surface, the calendar, the calls with their speakers and lines, and the
 people in them (their faces are read from build/journal/entities/<id>/photo.jpg).
+William's own picture stays out: his glass shows no face, so the desktop has no use for it.
 The desktop assembles any moment from this feed (stage.js). Nothing here reaches
 the screen except what the journal says was in front of William.
 
@@ -128,7 +129,7 @@ def main():
         if not (e / "entity.json").exists():
             continue
         meta = json.load(open(e / "entity.json"))
-        has = (e / "photo.jpg").exists()
+        has = d != "william_shakespeare" and (e / "photo.jpg").exists()
         people[d] = {"name": meta["name"], "face": f"../build/journal/entities/{d}/photo.jpg" if has else None}
 
     out = {"frames": frames, "calendar": calendar, "calls": calls, "people": people, "roster": ROSTER}

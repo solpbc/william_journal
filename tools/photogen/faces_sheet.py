@@ -111,7 +111,7 @@ def render_sheet(cards: list[dict[str, str]], left_out: list[dict[str, str]], sp
         parts.append("<figcaption>")
         parts.append(f'<div class="name">{html.escape(card["name"])}</div>')
         parts.append(
-            f'<div class="meta">{html.escape(card["slug"])} · § 3 age {html.escape(card["age"])}</div>'
+            f'<div class="meta">{html.escape(card["slug"])} · age {html.escape(card["age"])}</div>'
         )
         parts.append(f'<p class="who">{html.escape(card["who"])}</p>')
         parts.append("</figcaption></figure>")

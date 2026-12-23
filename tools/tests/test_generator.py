@@ -196,11 +196,10 @@ def test_committed_faces_cite_real_activities_and_facet_links() -> None:
     journal = BACKDROP_BUILD_DIR
     install = json.loads((PROJECT_DIR / "photos" / "faces" / "install.json").read_text())
     portraits = install["by_entity"]
-    assert len(portraits) == 64
-    for slug in ("giles_allen", "john_florio"):
+    assert len(portraits) == 65
+    for slug in ("giles_allen", "john_florio", "william_shakespeare"):
         assert slug in portraits
     faceless = (
-        "william_shakespeare",
         "the_lady_unnamed",
         "hired_men",
         "francis_langley",

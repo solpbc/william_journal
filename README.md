@@ -2,7 +2,7 @@
 
 One year in the journal of William Shakespeare: 1595, kept on 2025's calendar.
 
-This is a complete [solstone](https://solstone.app) journal, built for demos, screenshots and agent experiments. Every day of the year has something in it, drawn from transcripts of meetings, calls and voice memos, notes, the page on his desk, photos, steps, sleep, heart rate, places and a calendar. The summaries, entities, briefings and reflections the journal's thinking would normally write were written in with everything else, so the journal reads as fully processed. It also holds 64 faces, a record of one connected agent and its history, and the journal's own mark, `crablike · cosmos`, which shows only with its identity key (see below).
+This is a complete [solstone](https://solstone.app) journal, built for demos, screenshots and agent experiments. Every day of the year has something in it, drawn from transcripts of meetings, calls and voice memos, notes, the page on his desk, photos, steps, sleep, heart rate, places and a calendar. The summaries, entities, briefings and reflections the journal's thinking would normally write were written in with everything else, so the journal reads as fully processed. It also holds 65 faces, a record of one connected agent and its history, and the journal's own mark, `crablike · cosmos`, which shows only with its identity key (see below).
 
 It is fiction, made by language models, image models and speech synthesis working to a researched canon. Nobody living is in it.
 
@@ -16,7 +16,7 @@ It is fiction, made by language models, image models and speech synthesis workin
 
 **A quiet year with three packed days.** Most days are ordinary: rehearsals, the bill, debts, a letter home. Three are filled wall to wall, 10 August in Stratford, 22 October and 30 December, so there is somewhere to look closely as well as a year to look across.
 
-**Photos that never show him.** Each photo is what his eye held, from his own eye level, in the light that was there: sun, fog, candle or fire. He never turns his face to the picture: no portrait and no mirror. Where he is in the frame, it is his hands, or the back of him seen from the yard or the door. Other people are caught mid-task and nobody poses. The look is a good phone camera of today pointed at 1595, not an old print. The sixty-four faces are a different set. Each is someone else, head and shoulders, looking into the camera. He has none inside the journal.
+**Photos he never poses for.** Most photos are what his eye held, from his own eye level, in the light that was there: sun, fog, candle or fire. He never looks into the camera: no portrait and no mirror. Where he is in the frame, it is mostly his hands, or the back of him seen from the yard or the door. In a few, the side of his face shows. Other people are caught mid-task and nobody poses. The look is a good phone camera of today pointed at 1595, not an old print. The sixty-five faces are a different set, head and shoulders, looking into the camera. Sixty-four are people he knows or sees. The other is William himself.
 
 **One canon every day is held to.** Before any day was written there was a world bible ([`world/world.md`](world/world.md)): the cast, the places with coordinates, the dated events of the year and the rules above. Each week was written to it, and anything new a week invented went into [`content/canon-additions.md`](content/canon-additions.md) for every later week to honour. A calendar ([`calendar/merged/`](calendar/merged/)) and a set of running threads ([`content/threads/merged/`](content/threads/merged/)) keep the plays, debts, journeys and people consistent from January to December.
 
@@ -34,7 +34,7 @@ The journal was written by machines working to a human-reviewed plan. The altern
 |---|---|
 | `build/journal/` | the finished journal: 365 days, the search index, entities, facets, reflections, 299 `audio.flac` recordings, photos, faces, the connected agent's record and the journal's identity (minus its key) |
 | `audio/` | the 19-voice cast registry (`voices.json`), extracted WeSpeaker ResNet34-256 voiceprints (`voiceprints.json`), install manifest (`install.json`), ambient beds, batch lists and generation guide ([`audio/README.md`](audio/README.md)) |
-| `photos/` | the accepted images, 237 year photos, 606 page images and 64 faces, with the install file that places each one and a contact sheet in each folder (`index.html`) |
+| `photos/` | the accepted images, 237 year photos, 606 page images and 65 faces, with the install file that places each one and a contact sheet in each folder (`index.html`) |
 | `world/world.md` | the world bible, *The Weight of a Penny* |
 | `content/` | the accepted days and weeks, the day plans, the threads, the canon additions and the format and lint they follow |
 | `calendar/merged/` | the year's 795 calendar events and the script that builds them |

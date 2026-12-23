@@ -5,9 +5,14 @@ A face is owed only when an accepted day in content/weeks/*/merged/
 tags the person (attendee) or (visible) on a meeting or a photo.
 Calls, memos, notes and frames do not count, nor do (mentioned) or (heard).
 
-Three further exclusions are policy, even if a tag would otherwise qualify:
-william_shakespeare (§ 2.9, never his face), the_lady_unnamed (a face would
-invite identifying her), and hired_men (three men in one entity).
+Two further exclusions are policy, even if a tag would otherwise qualify:
+the_lady_unnamed (a face would invite identifying her) and hired_men (three
+men in one entity).
+
+william_shakespeare has a face this script does not prompt for. His portrait
+was made for the landing page and installed beside the others (editor,
+2026-12-23), so he is counted with a face and stays out of CAST and the prompt
+set. § 2.9 is still the rule for prompting the photos he takes.
 
 Two people are included without an in-person meeting or photo tag, because a
 person in a multi-person activity needs a face an agent can show (editor,
@@ -34,12 +39,23 @@ OUT_REASONING = PROJECT / "photos" / "faces" / "reasoning.md"
 SEE_KINDS = {"meeting", "photo"}
 SEE_ROLES = {"attendee", "visible"}
 POLICY_NONE = {
-    "william_shakespeare": "§ 2.9: never his face, not a mirror, a reflection or a shadow.",
     "the_lady_unnamed": (
         "the editor's call, not world canon. A face would invite identifying her, "
         "and her § 3 rules forbid ruling that in or out."
     ),
     "hired_men": "Three men, William Blackwage, Ralph Raye and Richard Hoope, share one entity.",
+}
+# A face installed from a portrait made elsewhere: no CAST entry and no prompt here.
+FACE_ELSEWHERE = {
+    "william_shakespeare": {
+        "age": 31,
+        "source": "site/src/static/william-p4-720.webp",
+        "look": (
+            "The landing page's portrait of him, cropped to 256 pixels. Brown hair drawing back "
+            "from a high forehead, a short brown beard, hazel eyes, no earring, a plain murrey "
+            "wool doublet, window light in a timbered room."
+        ),
+    },
 }
 # Included even when no meeting or photo tags them attendee or visible.
 FACE_ALSO = ("giles_allen", "john_florio")
@@ -599,6 +615,8 @@ def build() -> None:
         hits = seen(rows)
         if slug in POLICY_NONE:
             none_rows.append((slug, POLICY_NONE[slug], rows, hits))
+        elif slug in FACE_ELSEWHERE:
+            continue
         elif hits or slug in FACE_ALSO:
             face_slugs.append(slug)
         else:
@@ -714,7 +732,8 @@ def build() -> None:
         "The first qualifying sighting is the evidence below. `n` is how many such sightings "
         "the year holds for that person.",
         "",
-        f"**Face: {len(face_slugs)}. None: {len(none_rows)}. Person entities: {len(entities)}.**",
+        f"**Face: {len(face_slugs) + len(FACE_ELSEWHERE)}. None: {len(none_rows)}. "
+        f"Person entities: {len(entities)}.**",
         "",
         "## Face",
         "",
@@ -738,6 +757,13 @@ def build() -> None:
         lines.append(
             f"| `{slug}` | {name} | {heading_age} | {spec['age']} | {cite(cited)} | {count} |"
         )
+    for slug, spec in FACE_ELSEWHERE.items():
+        hits = seen(evidence.get(slug, []))
+        heading_age = headings[slug].split(" · ")[1] if slug in headings else ""
+        lines.append(
+            f"| `{slug}` | {entities[slug]['name']} | {heading_age} | {spec['age']} "
+            f"| {cite(hits[0])} | {len(hits)} |"
+        )
 
     lines += ["", "## What the face is", ""]
     for slug in face_slugs:
@@ -746,6 +772,11 @@ def build() -> None:
         anchor = spec.get("anchor")
         extra = f" Anchored on {anchor}" if anchor else ""
         lines.append(f"- **{name}** (`{slug}`), {spec['sex']} of {spec['age']}. {spec['look']} {spec['action']}{extra}")
+    for slug, spec in FACE_ELSEWHERE.items():
+        lines.append(
+            f"- **{entities[slug]['name']}** (`{slug}`), {spec['age']}. {spec['look']} "
+            f"Not prompted here: the source is `{spec['source']}`."
+        )
 
     lines += [
         "",
