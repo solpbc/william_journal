@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edmund_shakespeare", "start": "15:40:00", "text": "Stand back from the rain-barrel. When the king comes out of the wash-house, thou art to kneel and offer him the bowl.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "judith_shakespeare", "start": "15:40:16", "text": "Why must I be the woman? I was the horse yesterday.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "hamnet_shakespeare", "start": "15:40:28", "text": "Thou wast a bad horse. Thou sat on the well-curb in the middle of it and ate an apple.", "timing": {"end": 42.0, "start": 28.0}}

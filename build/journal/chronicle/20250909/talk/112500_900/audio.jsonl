@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "11:25:00", "text": "Mutton, and the heel of a loaf. Sit where I can see who is not eating.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_pope", "start": "11:25:10", "text": "He is at war with his bread already, and the dinner is hardly down.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:25:20", "text": "The heel will do. I am not particular, until I am.", "timing": {"end": 30.0, "start": 20.0}}

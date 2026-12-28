@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "15:00:00", "text": "Twenty-six pound and eight shillings. That is the whole of it, on the table.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "15:00:14", "text": "Count it where I can see the piles, or it is a story.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "15:00:26", "text": "Six pounds into the linen belt. The belt goes next the skin.", "timing": {"end": 40.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:20:00", "text": "You are in the passage, which is the right room. The play did not need you. The reckoning does.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:14", "text": "I came for the reckoning only. I waited here. I did not go into the yard.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "16:20:28", "text": "Two Gents is at its end out there. It wants no dukes of yours. You have missed none that were yours.", "timing": {"end": 44.0, "start": 28.0}}

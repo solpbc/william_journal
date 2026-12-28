@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:05:00", "text": "The door is shut. The Shrew is done, and you were not in it, Will. We are seven, and the book is open.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:05:14", "text": "Then you shall have him word for word. The court removes to Richmond today, my lord with it. Sir Thomas's place is not filled. His lady must render the accounts before any man signs a new one. The Chamber pays nobody till then.", "timing": {"end": 36.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "17:05:36", "text": "And the being sent for. Say that plainly, Will, before John makes it shorter.", "timing": {"end": 48.0, "start": 36.0}}

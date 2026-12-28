@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "14:05:00", "text": "You will hear it from me, and you will hear it once. Allen was civil. He named four-and-twenty pound a year. We pay fourteen.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "14:05:16", "text": "Four-and-twenty against fourteen. I start a sentence once. I am not calling that a bargain.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "14:05:30", "text": "Four-and-twenty is a number. Fourteen is a number. Say the length, James.", "timing": {"end": 42.0, "start": 30.0}}

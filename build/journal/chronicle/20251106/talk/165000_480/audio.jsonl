@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "The king, for the sixth time. A full house, and a raw day to bring them in.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:10", "text": "The sixth. The jaw held. I was done at the second act, and the door was enough.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:50:20", "text": "The door was enough. They stayed. I could hear them with you standing in the way of the crack.", "timing": {"end": 30.0, "start": 20.0}}

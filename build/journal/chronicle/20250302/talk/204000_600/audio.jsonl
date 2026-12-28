@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_nashe", "start": "20:40:00", "text": "Harvey writes like a man walking on his own beard. I have said it in the street, and I will say it over a chine. The chine is the better audience. It does not answer, and it does not keep a Cambridge.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "20:40:20", "text": "Let it not answer. I am in the middle of a bite, and a man in the middle of a bite is not a congregation. You may have the mustard when I have had the shine off it.", "timing": {"end": 38.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "20:40:38", "text": "May a man fast from another man's explanations? I ask it over the marrow, which is the honest part of the meal. The beef I understand. The doctor I have not been introduced to, and I decline the introduction.", "timing": {"end": 58.0, "start": 38.0}}

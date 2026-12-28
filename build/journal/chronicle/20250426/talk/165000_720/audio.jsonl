@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "Thirty-eight shillings the share. I am entering it as a share. I am not opening your coffer.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:14", "text": "Leave it a share. Easter week brings the best share since February. I am not adding it to an old count, and I am not stating one.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:50:32", "text": "Thirty-eight. I heard you. I am not asking what the afternoon did wrong.", "timing": {"end": 44.0, "start": 32.0}}

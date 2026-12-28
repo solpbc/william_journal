@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "17:10:00", "text": "Sit. The hall candle is lit. You are hungry, by the look of you, and you are early enough that I am not worried.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:10:16", "text": "I am hungry. I did not stay to help the yard empty itself. The bowl will do more for me than a conversation in a lane.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "17:10:32", "text": "Broth, and the crabs from the dish by the fire. I did not send out for either. The penny loaf is done with for today.", "timing": {"end": 48.0, "start": 32.0}}

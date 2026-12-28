@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:20:00", "text": "The king this afternoon. You are Gaunt. You are done when the second act is done.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:20:10", "text": "The second act. The jaw is whole. I am not asking for more of the play than the book has.", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:20:22", "text": "The book as we play it. Nothing put back. The join stands where the Master left it.", "timing": {"end": 32.0, "start": 22.0}}

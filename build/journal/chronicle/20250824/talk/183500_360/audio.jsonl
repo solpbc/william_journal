@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "18:35:00", "text": "Here, Alse. Three of them, out of Smithfield, and the middle one has gilt on him.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "18:35:12", "text": "Oh, sir, all three of them whole. Look at the gold on him, Mistress.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "18:35:22", "text": "Fairings rot the teeth. Put them on the dresser, girl, and do not eat the gilt before your supper.", "timing": {"end": 34.0, "start": 22.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alice_brambleby", "start": "12:05:00", "text": "Elbows off my table, Master Kemp, or the story ends where it is.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "12:05:14", "text": "The story is wider than the table, mistress. By my hose, give me the edge and I will bring the end in with me.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alice_brambleby", "start": "12:05:30", "text": "You have the edge. You do not have the gravy. Sit in.", "timing": {"end": 42.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "10:35:00", "text": "You wait where I put you. A passage, then a room, and the room is plain on purpose. Do not wander in order to feel busy.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:35:14", "text": "The towers are seen. The waiting is the work, and it will be longer than we like. I am not going to dignify it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "10:35:28", "text": "Thou goest in first, when it is time. The line is the line thou hast. Do not grow it in a corridor.", "timing": {"end": 40.0, "start": 28.0}}

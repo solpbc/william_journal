@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "ambrose_kettleby", "start": "08:30:10", "text": "My lord bids me say (and I soften it) that he is content.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:30:24", "text": "I hear you. I am not going to add a speech to his content.", "timing": {"end": 38.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "ambrose_kettleby", "start": "08:30:38", "text": "You will be sent for. Whether you will be paid for is a question for another office. This purse is not that question.", "timing": {"end": 56.0, "start": 38.0}}

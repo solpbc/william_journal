@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:00:00", "text": "Fish. Threepence. And do not tell me it is a feast because someone has put pepper on it. Pepper is not a dispensation. Sit.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:00:16", "text": "Threepence is the breakfast. The loaf is a penny and a finger short. I am not building a week out of one fish, and I am not asking the fish to mean more than a meal.", "timing": {"end": 36.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "09:00:36", "text": "Is the finger the fast, sir, or was the finger already there before the church made us holy?", "timing": {"end": 52.0, "start": 36.0}}

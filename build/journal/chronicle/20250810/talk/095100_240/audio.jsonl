@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hamnet_shakespeare", "start": "09:51:00", "text": "The schoolhouse door is bolted with the great staple on a Sunday, Edmund. You can walk past it without your Latin and the master cannot call you in.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "edmund_shakespeare", "start": "09:51:14", "text": "He can call me in tomorrow morning if I drop a word of the syntax. Keep off the mounting-block, or Grandmother will say we are climbing.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:51:26", "text": "That oak door looked twice as wide when I was twelve and coming down Chapel Street with cold fingers.", "timing": {"end": 38.0, "start": 26.0}}

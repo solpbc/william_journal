@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:10:00", "text": "The door is shut. Half a yard, and that is the afternoon done. Sit on the chests. I have a sheet, and I would like it heard once.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "17:10:16", "text": "Hear the road first. In Kent they've not heard one word of it set down. I could be new every night.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "17:10:32", "text": "We do not know that it is Kent. Kent is only the tiring-house guess. I was at Elsinore with you, ten years since. A marshal's man in every county, by the look of that paper.", "timing": {"end": 52.0, "start": 32.0}}

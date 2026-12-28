@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:20:00", "text": "Once more, Master Will, and the book is the same book. The column beside Costard is open. I have no figure to give you, and I will not borrow one.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:20:16", "text": "Borrow nothing. Tomorrow is the first time a yard hears it. Today is to see that we still have what we had yesterday.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "09:20:32", "text": "What you had yesterday was a quiet messenger and a song, and a clown standing out of the light. Tomorrow the yard will want a reason it walked to Gracechurch Street. Remuneration is still a word you have underfed.", "timing": {"end": 52.0, "start": 32.0}}

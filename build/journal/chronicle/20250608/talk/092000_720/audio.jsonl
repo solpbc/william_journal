@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:20:00", "text": "Move in, Alse, and keep your hem out of the green rushes. The floor is rushes, and the church is full. Count the Mayor's door before you sit.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:20:12", "text": "Two more than at Easter. They are servants, and they are not here for the psalm.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "09:20:24", "text": "I can hardly see my shoe for the green.", "timing": {"end": 32.0, "start": 24.0}}

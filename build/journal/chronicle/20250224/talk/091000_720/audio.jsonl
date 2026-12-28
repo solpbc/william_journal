@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:10:00", "text": "The horn is empty enough to insult a man. Sit, and eat, and then tell me whether you will have it filled or whether you will write in water.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:22", "text": "Fill it. Twopence, as you sell it. Yesterday's spoon has done its work in the galls. I would like a horn that has not been a quarrel.", "timing": {"end": 44.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "09:10:44", "text": "The spoon is soaking. The black is still in the neck. I told you it would not wipe. The horn is the clean one, from the cupboard, not from the basket.", "timing": {"end": 64.0, "start": 44.0}}

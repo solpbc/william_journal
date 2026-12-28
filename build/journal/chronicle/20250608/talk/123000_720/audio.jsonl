@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "jacqueline_field", "start": "12:30:00", "text": "The shop is shut. Come up. There is lamb, and the first peas, and you will not talk of paper until you have eaten.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_field", "start": "12:30:14", "text": "Sit, Will. I live like a printer who keeps his doors shut on a Sunday. Here is thy bundle, back.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:30:28", "text": "I came to be angry at this table, as thou bidst me on Thursday. I am hungry first.", "timing": {"end": 42.0, "start": 28.0}}

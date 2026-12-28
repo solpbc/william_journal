@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "15:20:00", "text": "Two candles, and it is three in the afternoon. I can see them from the stair.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:20:14", "text": "The porch is gone. The close ends at the window.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "15:20:28", "text": "Then write by those two, and do not ask me for a third. Your sixpence is the firing.", "timing": {"end": 46.0, "start": 28.0}}

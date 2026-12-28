@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "15:50:00", "text": "Richard the Third is off. You had no part in it. I am not going to invent one after the fact.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:50:16", "text": "I had no part. I was in the house. That is the whole of my share of the afternoon.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "15:50:32", "text": "And the yard did not listen. I stood the stair. I know a house that is not hearing a play.", "timing": {"end": 48.0, "start": 32.0}}

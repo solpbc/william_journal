@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:45:00", "text": "Item, the week. Thirty-seven shillings. That is the playing. It is not a house. I am not telling you a house.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:45:14", "text": "Thirty-seven. Say the other one beside it. Do not build a sum out of the pair.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:45:26", "text": "Sir Edward. Twelve shillings and sixpence. It lies beside the thirty-seven. It does not go into it. Five pounds was the purse. Four shillings was the glass. The four shillings is not off the five, and it is not off the twelve and six.", "timing": {"end": 50.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "09:05:00", "text": "He asked me, before we were well in the door, whether I had brought a verdict. I brought a purse, a rising, and two names. I did not bring a verdict.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "09:05:16", "text": "Was he pleased? I am asking by daylight, Will, and George is here, so I cannot pretend it was only the cold.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:05:30", "text": "Pleased is a face. A powerful man's face is not a verdict. I have decided not to read it.", "timing": {"end": 44.0, "start": 30.0}}

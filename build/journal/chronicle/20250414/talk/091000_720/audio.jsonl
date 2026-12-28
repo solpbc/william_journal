@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:10:00", "text": "Item, the house is dark. Item, there is no bill on the door. Item, Easter Monday is seven days from this morning, and seven is a date.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:16", "text": "Seven days. We rehearse the comedy. I am not opening a house to an empty yard.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "09:10:30", "text": "Seven is a long fast if a man wants a laugh. You have given me very little to do with my hat this week, Will.", "timing": {"end": 46.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "13:10:00", "text": "The big book is off the shelf. The cat has been up the stair to see the cloth gone, and he is offended in a personal way.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "13:10:14", "text": "I am carrying the loaf, which is still a finger short of the notch, so I shall ask. Are you beginning a play, or are you only troubling Master Field's property?", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "13:10:30", "text": "I am reading. I am not beginning. Nobody in it has a line.", "timing": {"end": 42.0, "start": 30.0}}

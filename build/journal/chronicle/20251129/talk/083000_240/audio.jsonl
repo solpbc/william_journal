@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "08:30:00", "text": "The loaf is still two fingers short. I paid the penny. I am not starting a quarrel with a stall on a playing day.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "08:30:18", "text": "A penny remains the price. He has Titus at two, and a reckoning after, and I am not feeding the company.", "timing": {"end": 38.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:30:38", "text": "I am in it. I do not know what they will call the gown, and I am not asking at breakfast. The boxes open after.", "timing": {"end": 56.0, "start": 38.0}}

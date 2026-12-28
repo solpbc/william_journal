@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "14:00:00", "text": "You are in good time, Master Shakespeare, which from me is not a compliment. It means the stair is not yet a quarrel. The gallery is filling with coats.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:00:18", "text": "Let it fill. I am not taking a count, and I am not taking a name to sew into this coat.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "14:00:34", "text": "The bill is on the post. You may read it as you pass, or not. You are in the play. The book does not need you to announce yourself to the yard.", "timing": {"end": 52.0, "start": 34.0}}

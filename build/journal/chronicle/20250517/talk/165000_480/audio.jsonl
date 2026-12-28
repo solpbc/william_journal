@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "The reckoning stands thus. Doors open, the ordinary costs out before anyone is witty. Your share, Will, forty shillings.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "james_burbage", "start": "16:50:16", "text": "Forty. Say it once, John. I am not here for a speech about a good week.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "16:50:30", "text": "Forty shillings. Last Saturday was eight-and-twenty. I have both.", "timing": {"end": 44.0, "start": 30.0}}

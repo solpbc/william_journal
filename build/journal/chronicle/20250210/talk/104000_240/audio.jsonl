@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the porter)", "start": "10:40:00", "text": "Your name, sir. Or the name you have brought with the paper.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:40:14", "text": "Shakespeare. Of the company. I have a paper for Master Florio, to give or not as he judges.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "(the porter)", "start": "10:40:32", "text": "I know the name. Or I say I do, which will serve at a lodge.", "timing": {"end": 48.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "13:20:00", "text": "This came home in a paper, Susanna. A penny. It was not opened on the way.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "susanna_shakespeare", "start": "13:20:12", "text": "I can smell it through the paper. Thank you. I was not required at the market, and the penny arrived anyway.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "judith_shakespeare", "start": "13:20:26", "text": "I carried it and I did not open it. Opening would have made three, and I had counted to two.", "timing": {"end": 38.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:20:00", "text": "Threepence for the bench again, Master Shakespeare. Sunday was the first. This is the second. I am not offering a third with the dish in my hand.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:20:14", "text": "Count the second. The dish can stay a dish.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:20:22", "text": "Herring. The loaf is the penny one, short by a finger, as it was. And those hose on the chair are not from any London shop. I can see the stitch from the door.", "timing": {"end": 38.0, "start": 22.0}}

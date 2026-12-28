@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "06:45:00", "text": "You are down before I have called. Eat from the soft side. I am not ready for a jaw to be proved at my table.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "06:45:14", "text": "Then I will not prove it. The soft side is the morning's. There is the better part of an hour yet to nine.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "06:45:30", "text": "The loaf is a penny, and it is a full thumb short of the notch. I set it to the mark while the fire took. I cannot bake a healing into it.", "timing": {"end": 46.0, "start": 30.0}}

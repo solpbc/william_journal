@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_harrison", "start": "10:35:00", "text": "You have been at three stalls already, and you have bought nothing. I saw you from the board. A page here, a gathering there. That is a man stretching his legs, not a man in want of a book.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:35:20", "text": "It is the first free morning I have had in six weeks. I came to read standing. I did not come to carry a parcel home.", "timing": {"end": 36.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "john_harrison", "start": "10:35:36", "text": "Your Venus moves, Master Shakespeare. The Lucrece is\u2026 respected. I say it as I would say it of another man's book, because that is how they leave the board.", "timing": {"end": 56.0, "start": 36.0}}

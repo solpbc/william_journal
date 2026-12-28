@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 780.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 780.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "14:52:40", "text": "Sit down. Your next is a while off. There is a draught under the skirting that would freeze a bishop's ankles. It is not a reason to open the door.", "timing": {"end": 130.0, "start": 40.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:54:10", "text": "I am sitting. The stitch held, which is more than I ask of a shoulder in October. I will hear the yard through the cloth, if I hear it at all.", "timing": {"end": 240.0, "start": 130.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "14:56:00", "text": "I heard them through the cloth. I am leaving it as a hearing. If I say the line again in here, I will only make my mouth want the laugh.", "timing": {"end": 340.0, "start": 240.0}}

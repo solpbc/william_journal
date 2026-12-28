@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "joan_shakespeare", "start": "13:51:20", "text": "The basin is at the door. The lane comes off before any of you are a boat.", "timing": {"end": 280.0, "start": 80.0}}
 {"sentence_id": 2, "speaker": "hamnet_shakespeare", "start": "13:54:40", "text": "My hands are clean enough for a river.", "timing": {"end": 320.0, "start": 280.0}}
 {"sentence_id": 3, "speaker": "joan_shakespeare", "start": "13:55:20", "text": "They are not clean enough for my board. Again.", "timing": {"end": 490.0, "start": 320.0}}

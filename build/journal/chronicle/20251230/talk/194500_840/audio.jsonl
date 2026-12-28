@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_field", "start": "19:45:00", "text": "Sit by the fire. The wine is Jacqueline's, and the cups were on the oak before you came, so do not thank the press for them. What hast thou brought me that is not a chronicle?", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:45:16", "text": "Pages. Not a play. A dozen leaves, no title, and no last act. I am going to read, and I am not going to pretend the pile is finished because it is thick enough to warm a hand.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "jacqueline_field", "start": "19:45:34", "text": "Read, then. If both of you begin on paper prices I will take the cups away. Non. I came for the page, not for a quire.", "timing": {"end": 48.0, "start": 34.0}}

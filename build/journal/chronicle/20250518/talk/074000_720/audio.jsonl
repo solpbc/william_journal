@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "07:40:00", "text": "You are up. The floor was busy at one. Breakfast is threepence if you eat it, and threepence if you look at it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:40:16", "text": "I will eat it. I sat too long, and the page is no better for that.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "07:40:32", "text": "The porridge is by the salt. Gib is on the thin book again. I will not lift him. He bites the honest hand.", "timing": {"end": 48.0, "start": 32.0}}

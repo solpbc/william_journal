@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "davy_gannet", "start": "12:20:08", "text": "Hold that corner, Master Will, and do not argue with the knot. The wind has the other one.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:20:20", "text": "I have the corner. Knot it. Heminges bespoke you for Wednesday's flood.", "timing": {"end": 32.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "davy_gannet", "start": "12:20:32", "text": "Wednesday's flood, six oars, and myself at the stern. If the Queen leaves any water in the river.", "timing": {"end": 46.0, "start": 32.0}}

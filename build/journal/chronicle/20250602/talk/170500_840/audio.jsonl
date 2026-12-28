@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:05:00", "text": "Easter term ends today. The gowns go. I have put the almanac on the chest, where we can all see June.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "augustine_phillips", "start": "17:05:14", "text": "It is open at the week. I can see Sunday from where I am standing.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "17:05:26", "text": "Whitsun is Sunday. I want the comedy for the Monday holiday.", "timing": {"end": 36.0, "start": 26.0}}

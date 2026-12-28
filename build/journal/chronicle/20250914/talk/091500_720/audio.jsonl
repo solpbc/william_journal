@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:15:00", "text": "Keep to your half of the mat, Master Shakespeare. The board is behind you, and the stone is damp.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:14", "text": "I have my half, Mistress. I will ask the board before I leave it.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "09:15:26", "text": "Look at the north aisle. Every house that went out of the City in July is back in its bench.", "timing": {"end": 52.0, "start": 26.0}}

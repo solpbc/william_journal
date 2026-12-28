@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "16:10:00", "text": "Four shillings and tenpence, and I'd have given them their pennies back to go home.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:10:12", "text": "How many bodies did the four and tenpence buy?", "timing": {"end": 20.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "16:10:20", "text": "Some sixty souls, and a few wet gowns. I counted the gowns by the drip on my stair, and the souls by the pennies. Do not ask me to call it a house.", "timing": {"end": 36.0, "start": 20.0}}

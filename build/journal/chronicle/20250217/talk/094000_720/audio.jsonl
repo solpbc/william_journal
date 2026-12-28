@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:40:00", "text": "Stop there. The vizard is over your mouth, and you have given the Princess the line that belongs to Rosaline.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "09:40:14", "text": "The vizard smells of glue, Abel, and it hides half the room. How art thou to have me tell which lady holds the favour?", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:40:28", "text": "By where we stand, Master Burbage. I am the shorter. Arthur is the taller, even when he tries not to be.", "timing": {"end": 42.0, "start": 28.0}}

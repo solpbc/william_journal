@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "17:20:00", "text": "They would not let me off. A quarter of an hour, and the yard still beating the boards. I am wet through.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:20:14", "text": "I stood at the door. A man who cannot keep to eleven set lines keeps time to a hair for two hundred bars.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "17:20:30", "text": "He'll keep anything he made himself.", "timing": {"end": 38.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:06:00", "text": "The door is shut. The reckoning is done. This is the other matter.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "17:06:14", "text": "The Mayor has written to the Lord Treasurer about yesterday. He will blame the playhouses next. He has always blamed the playhouses next.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "17:06:32", "text": "Let him. I'm my Lord Chamberlain's man and I'll open my own doors.", "timing": {"end": 46.0, "start": 32.0}}

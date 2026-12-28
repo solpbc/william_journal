@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "09:10:00", "text": "The frost is still on the rail, and the stage is empty enough. Nick, lad, read it once to thyself. Exactly. Then give it.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "nick_sorrell", "start": "09:10:14", "text": "I will read it as it is. No courage added, and none taken off.", "timing": {"end": 40.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:10:40", "text": "I haue a faint cold feare thrills through my veines,", "timing": {"end": 48.0, "start": 40.0}}

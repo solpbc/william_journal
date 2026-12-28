@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "bartholomew_hathaway", "start": "14:55:00", "text": "Ewes are in the pen. The first buds are pink at the tip. You'll see them from the lane.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:55:16", "text": "The basket is thine before we ask anything of the afternoon.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "14:55:28", "text": "He has the hurdle to mend. Take the cup, Will, and do not make him a host.", "timing": {"end": 42.0, "start": 28.0}}

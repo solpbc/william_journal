@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "You have been on the floor since I boiled the ink. The jug is in my other hand. Is this the king who was dying, or a new trouble.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:16", "text": "The dying was the second act, Mistress. This is the third. He has come ashore.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:10:30", "text": "Ashore where, sir.", "timing": {"end": 38.0, "start": 30.0}}

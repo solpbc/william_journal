@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "16:45:00", "text": "Flour in your eyebrow, Master Shakespeare. Either the ghost has been baking, or the stable has opinions.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:45:12", "text": "The sheet, and the flour, and the boards over my head. I heard the horses cough. That I will swear to.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:45:24", "text": "The gallery of lawyers went quiet. I had it from the stage, at the end of the light. Thou wert under the boards, so the quiet is mine to tell and the horses are thine.", "timing": {"end": 40.0, "start": 24.0}}

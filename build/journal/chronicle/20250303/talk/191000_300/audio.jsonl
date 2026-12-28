@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "19:10:00", "text": "Which queen? I ask it with the eggs in my hand, so you need not make it a visit. There are queens in your work, and there is the Queen, and I like to know which one has had my lodger.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:10:22", "text": "Neither had me as a guest. The Queen is at Whitehall. The gentlemen of the Inns are taking a rock before her tonight. Nobody asked us. I played a duke at the Cross Keys. He is not a queen, whatever the gown did.", "timing": {"end": 44.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "19:10:44", "text": "Was there a ruff in it, sir? Mistress likes a ruff when there is a queen. I can understand a ruff. A rock I shall have to be told slowly.", "timing": {"end": 62.0, "start": 44.0}}

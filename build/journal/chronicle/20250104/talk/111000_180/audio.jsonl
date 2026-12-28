@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "11:10:08", "text": "A hundred yards, and the whole street is backs.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "11:10:20", "text": "Look at the horse, not the plumes. A law-student king, and he sits a hired horse as if the horse had read the proclamation.", "timing": {"end": 38.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:10:38", "text": "Thou art studying the seat. I am looking at the porch.", "timing": {"end": 50.0, "start": 38.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:10:00", "text": "You are early for a player. The pot is bean and a bone. Take the bowl while it is still a bowl.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:10:14", "text": "I left the Keys at eleven. The Shrew was their bill at two. I was not in it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "18:10:28", "text": "Then whose was it, sir, if you write for them and do not go?", "timing": {"end": 40.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "joan_shakespeare", "start": "13:38:00", "text": "Thou art late for a house that has been listening to a pie since the lane.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "hamnet_shakespeare", "start": "13:38:14", "text": "We raced. I was first at the door. Judith says a race is not a race if nobody counted.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "judith_shakespeare", "start": "13:38:30", "text": "Nobody counted because it was not a race. It was thee running, and me walking, and the pie in neither of our hands.", "timing": {"end": 46.0, "start": 30.0}}

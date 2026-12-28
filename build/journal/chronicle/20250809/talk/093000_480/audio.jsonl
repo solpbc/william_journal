@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "09:30:00", "text": "The eighteenth, as you said when you came home. I have not grown it into a new promise.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:30:16", "text": "The eighteenth. Letters, not a chest. The carrier has the day. I have not given him a second one.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "joan_shakespeare", "start": "09:30:34", "text": "Then the pack can wait to be a pack. I am not sewing a speech into a shirt for the road.", "timing": {"end": 50.0, "start": 34.0}}

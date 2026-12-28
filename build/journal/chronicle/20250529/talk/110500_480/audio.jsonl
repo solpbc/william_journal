@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the cheesemonger)", "start": "11:05:00", "text": "Twopence the pound. That is the price this morning.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:05:10", "text": "It was three-halfpence. That was the old price.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "(the cheesemonger)", "start": "11:05:20", "text": "And butter is fourpence, and rising. If you have come for butter, the stall is across. I sell the cheese.", "timing": {"end": 34.0, "start": 20.0}}

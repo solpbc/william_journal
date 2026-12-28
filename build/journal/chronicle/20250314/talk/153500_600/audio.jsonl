@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "15:35:00", "text": "There. Ten days of Lent they got, and a new coat of paint out of it. We got our consciences.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:35:12", "text": "A conscience needs no elm boards.", "timing": {"end": 20.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "hired_men", "start": "15:35:20", "text": "It is the last. I came back from over the water. The players are stopped. Henslowe has carpenters and a painter in from Monday, to board the house and paint it.", "timing": {"end": 34.0, "start": 20.0}}

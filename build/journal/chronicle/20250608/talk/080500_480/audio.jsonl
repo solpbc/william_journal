@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:05:00", "text": "Eat before the bell. The loaf is shrunk on the pan, the price is a penny, and I will hear no speech on it.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:05:14", "text": "I was looking for the butter, not for an argument.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:05:22", "text": "The butter is at your elbow, sir. You are looking at the empty side.", "timing": {"end": 32.0, "start": 22.0}}

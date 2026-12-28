@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 660.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 660.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "judith_sadler", "start": "12:10:00", "text": "Sit, Will. You stand in my bakehouse like a man waiting to be paid for it. The shoulder has been in the bread oven since the second batch.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:14", "text": "Then I am in good time, and I have brought three critics who were promised a pie on Thursday.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "judith_shakespeare", "start": "12:10:26", "text": "I was promised the corner with the most crust. Hamnet says the corner is his because he thought of it first.", "timing": {"end": 36.0, "start": 26.0}}

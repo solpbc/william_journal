@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "09:10:00", "text": "The other baker. High Street. Gilbert's ticket says not the first baker. One and forty shillings.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "(the baker)", "start": "09:10:12", "text": "One and forty it is. I have had it on the leaf since before Lady Day.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:10:24", "text": "Count it with me. Twenty. Thirty. Forty. And the shilling. The belt had fifty-eight when I came out.", "timing": {"end": 38.0, "start": 24.0}}

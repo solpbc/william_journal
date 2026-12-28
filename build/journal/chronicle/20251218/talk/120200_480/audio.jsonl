@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "12:02:00", "text": "Twopence the letter, sixpence the parcel, and I will have the list before the cord. I am not carrying a Christmas on a shout.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:02:14", "text": "The list is written. Read it back. I will not shout anything after you.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "12:02:26", "text": "Sixty shillings, in canvas. The quarter. I am not a coffer, Master Shakespeare, and I will not count one for you on a horse-block.", "timing": {"end": 40.0, "start": 26.0}}

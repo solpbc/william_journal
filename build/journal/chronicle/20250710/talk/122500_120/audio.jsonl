@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "12:25:00", "text": "He has cut the glass.", "timing": {"end": 4.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "12:25:04", "text": "The whole of it?", "timing": {"end": 7.0, "start": 4.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:25:07", "text": "The Parliament. York may bring word. Nobody is to see a crown change hands.", "timing": {"end": 15.0, "start": 7.0}}

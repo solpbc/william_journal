@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:20:00", "text": "In, and keep to our pew. The floor is rushes, the church is full, and the Mayor is already seated.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:20:14", "text": "Halberds at his door. They were not at that door on Whitsunday.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "09:20:28", "text": "Then you have seen them. Sit, and do not walk the aisle to count them.", "timing": {"end": 42.0, "start": 28.0}}

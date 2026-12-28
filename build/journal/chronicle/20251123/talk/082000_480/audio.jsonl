@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "08:20:00", "text": "The loaf is two fingers short of the notch. I paid the penny.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "08:20:14", "text": "Two fingers, and a penny. We are not paying tuppence to feel virtuous.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:20:32", "text": "A penny. I will not argue with a stall before church.", "timing": {"end": 48.0, "start": 32.0}}

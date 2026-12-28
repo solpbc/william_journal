@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:00:00", "text": "Look at him. A jaw like a quince.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:00:10", "text": "It is a tooth, Mistress. It has a side, and the side is the left.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "13:00:24", "text": "There is Master Yaxley in Bishopsgate Street will have it out for a shilling, as I am a Christian woman.", "timing": {"end": 40.0, "start": 24.0}}

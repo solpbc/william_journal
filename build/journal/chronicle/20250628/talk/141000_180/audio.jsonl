@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "14:10:00", "text": "The third time this week we are on at two. Same play. I am not making a new matter of a thing we have done.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "14:10:18", "text": "Then I will be no newer than I was on Thursday. No added line. Do not offer me one.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "14:10:34", "text": "I am not offering you one. I am on. The morning is not in it.", "timing": {"end": 48.0, "start": 34.0}}

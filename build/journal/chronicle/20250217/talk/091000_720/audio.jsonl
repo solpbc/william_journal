@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:10:00", "text": "The plot is on the nail, Master Will. The book is here. The column beside Costard is open, and I have no total to read you.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:16", "text": "Keep it open. Nothing is played until Thursday. A tally of a rehearsal is a tally of air.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "09:10:30", "text": "Air is what they pay for, if it makes them laugh. You have left Costard his remuneration and a door. I want another pass at the word before a yard hears it cold.", "timing": {"end": 48.0, "start": 30.0}}

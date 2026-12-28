@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "14:20:08", "text": "James has been busy.", "timing": {"end": 12.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "abel_garnish", "start": "14:20:12", "text": "James has been spending. Mind the posts. They are marble until they are dry.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "14:20:22", "text": "Behind the arras. Every part of the king's in rolls, tied and named, and the plot ruled on its pasteboard.", "timing": {"end": 36.0, "start": 22.0}}

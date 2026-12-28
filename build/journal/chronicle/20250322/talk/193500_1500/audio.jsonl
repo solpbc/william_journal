@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_morley", "start": "19:35:00", "text": "Come up. Lenten viols, and a few Italian airs. The lane is no place for either, and the wind has had the kennel all evening.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:35:12", "text": "I have the time I came with. I am not bringing a part to sing.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "19:35:22", "text": "This is the window. On Twelfth Eve I stood under it and heard a pavan, and I did not know the house. I know it now because you asked me in.", "timing": {"end": 36.0, "start": 22.0}}

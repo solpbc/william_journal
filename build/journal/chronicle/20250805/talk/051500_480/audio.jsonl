@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "05:15:00", "text": "The shoe goes on. Hewlands will not take a bare foot.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "05:15:12", "text": "It will go on. I do not promise it will thank me.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "john_shakespeare", "start": "05:15:24", "text": "Six. A sickle needs a back. You said you would be out.", "timing": {"end": 36.0, "start": 24.0}}

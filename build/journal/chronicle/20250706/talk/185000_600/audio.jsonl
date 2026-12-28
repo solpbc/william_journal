@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:50:00", "text": "Penny loaf. Still a thumb short of the notch. The price is a penny. I am not paying more, and I am not pretending the loaf grew.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:50:16", "text": "A thumb. I can see it. I am not arguing the notch.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "18:50:28", "text": "Gregory will not carry cold. I heard you say it through the floor, yesterday, when the cat was the only other creature awake. Carry cold. It is a good line. I should like to say it in the yard.", "timing": {"end": 48.0, "start": 28.0}}

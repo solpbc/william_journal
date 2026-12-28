@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "13:10:08", "text": "I carve. Sit down. Christmas is not a rehearsal, and this pie will not wait on a speech.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "george_bryan", "start": "13:10:20", "text": "The bands were clean. The parish stared, which is what a parish does with players. Their chapel is two hundred yards off. It is theirs. We are not in it.", "timing": {"end": 36.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "13:10:36", "text": "Let them stare. We went in a body, and we are at this table, and the table is the stock's.", "timing": {"end": 48.0, "start": 36.0}}

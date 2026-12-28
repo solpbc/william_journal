@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "bartholomew_hathaway", "start": "15:40:00", "text": "Four. Leave the hook. You have bound what was cut while you were here.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:40:16", "text": "Six till four. The hour for dinner was the hour.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "bartholomew_hathaway", "start": "15:40:30", "text": "The hands will tell you where a pen does not reach. Wash them at your father's, not in my ditch.", "timing": {"end": 48.0, "start": 30.0}}

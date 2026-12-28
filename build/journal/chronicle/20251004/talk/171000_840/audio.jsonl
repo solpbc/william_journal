@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:10:00", "text": "The boxes are open. Pennies, half-groats, threepences, a few sixpences, and one clipped shilling. Margery swears she never took it. I am not calling her back to swear it again. The swear is already in the count.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:10:22", "text": "Leave her the swear. She said her yard on Thursday, and once was the right number of times.", "timing": {"end": 38.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "cuthbert_burbage", "start": "17:10:38", "text": "My hand is on the lid, if anyone wants a witness that the silver was in the box. I unlock. I do not orate. The heap can speak for itself better than a son of the house.", "timing": {"end": 58.0, "start": 38.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the reaper)", "start": "11:10:00", "text": "You need not slow down. I am only saying it to the road.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:10:10", "text": "Say it, then. I did not ask.", "timing": {"end": 18.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "(the reaper)", "start": "11:10:18", "text": "Two for one where it should be four. And the maltsters'll have it before it's dry.", "timing": {"end": 32.0, "start": 18.0}}

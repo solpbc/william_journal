@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "Ten shillings. Sit, and do not make me say the figure twice for the pleasure of the echo.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:10", "text": "Ten. Write it received. I was not at the comedy. I am not asking the book to pretend I was.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:50:20", "text": "Two Gentlemen, at two. An old comedy. The book will say you were at home, because you were at home. The share does not require your attendance at a play that was cast without you.", "timing": {"end": 34.0, "start": 20.0}}

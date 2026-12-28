@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_field", "start": "12:15:00", "text": "And keep us this day from a grace we have not earned. Amen.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "jacqueline_field", "start": "12:15:10", "text": "Amen. Sit. The hen has waited longer than the prayer.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:15:20", "text": "I came over Paul's with the comedy under my cloak. All of it. The book-keeper will live without it a few nights.", "timing": {"end": 34.0, "start": 20.0}}

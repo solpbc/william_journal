@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:15:00", "text": "You are at my table in the middle of the day. I am not asking why. I am asking whether the page ate.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:15:16", "text": "He got off the wall. He is at the foot of it. I have not given him a speech for the ground.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:15:34", "text": "Off a wall. Did he fall, or did he come down?", "timing": {"end": 46.0, "start": 34.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "16:52:00", "text": "You are in. Shut the door. The close is cold, which I can say without having been anywhere but here.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:52:14", "text": "The door is shut. I am not bringing the yard in with me. You asked for no title at noon. You still do not have one.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "16:52:30", "text": "There is a smear by your ear. I am saying it once, in this passage, and not at the table. The basin is at the turn. The water is cold, as it was.", "timing": {"end": 46.0, "start": 30.0}}

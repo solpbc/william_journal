@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:20:00", "text": "We shall be brief, brethren. And we shall not be. Two turns of the glass, and fourteenthly is where I am bound.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "09:20:16", "text": "Two turns is the Sunday I came for. I have a dinner under a cloth at home.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:20:30", "text": "Sir John is in his pew. He has the book open. He is not adding to it.", "timing": {"end": 44.0, "start": 30.0}}

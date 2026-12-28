@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:15:00", "text": "Entrances, not speeches. We are on at two, and I am not rehearsing a play we already know by heart.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "09:15:16", "text": "Then give me my door and let me be. I am not adding a line at nine in the morning.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:15:32", "text": "Your door is the door it was. I have nothing new to put in your mouth.", "timing": {"end": 46.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edith_kettlewood", "start": "09:10:00", "text": "The account is written out. I am not threading a needle until that is true, and it is true. Master Heminges has said it will be paid before Twelfth Night. He is not in this room. I do not need him in it.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:18", "text": "Before Twelfth Night. I heard you. Ask what you came to ask.", "timing": {"end": 28.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "humphrey_larkham", "start": "09:10:28", "text": "I will name a copy by the mark on it, not by the man who is surest. If two of you are sure, one of you is holding last month.", "timing": {"end": 42.0, "start": 28.0}}

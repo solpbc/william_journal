@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "susanna_shakespeare", "start": "14:22:00", "text": "Fourteen, if I counted the first arch and not the bank. This is the middle you named. I have brought the book, and I am keeping it off the grass.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:22:18", "text": "This is the grass, and the grass is as far as the middle goes. The knife stays in my hand until there are three hulls.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "hamnet_shakespeare", "start": "14:22:34", "text": "The water is slow. It looks as if it were waiting.", "timing": {"end": 46.0, "start": 34.0}}

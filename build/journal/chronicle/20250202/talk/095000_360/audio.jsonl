@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:50:00", "text": "The light is brought into the temple, brethren. We shall be brief.", "timing": {"end": 40.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "09:50:40", "text": "Candlemas. Sit as if you had come for it.", "timing": {"end": 52.0, "start": 40.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:50:52", "text": "I have come for it.", "timing": {"end": 68.0, "start": 52.0}}

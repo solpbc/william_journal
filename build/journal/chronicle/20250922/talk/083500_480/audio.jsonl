@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "davy_gannet", "start": "08:35:00", "text": "Raleigh's home! Landed at Plymouth with a ship so deep in gold she'd hardly steer. I told you in February. And it'll hold fair.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:35:18", "text": "You told me in February he was gone for gold. You have had the second half in your mouth ever since.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "davy_gannet", "start": "08:35:36", "text": "And now I've spent it. Gold, Will. A ship that sat wrong in the water for the weight of it. The stairs had it before Paul's will.", "timing": {"end": 54.0, "start": 36.0}}

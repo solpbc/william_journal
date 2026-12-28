@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "16:20:00", "text": "You are still in one piece. I will take that as the review.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:10", "text": "I am in it, and I am not naming the roll. The afternoon is done.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:20:20", "text": "Thou stood where the book put thee. That is enough talk of it.", "timing": {"end": 30.0, "start": 20.0}}

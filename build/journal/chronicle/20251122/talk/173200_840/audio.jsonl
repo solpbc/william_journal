@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "17:32:00", "text": "Eggs. The sheets are by your trencher. I am not going to read them for you.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "17:32:14", "text": "Is all our company heere?", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:32:24", "text": "Read it as it is written. Six tradesmen, met to cast a play.", "timing": {"end": 38.0, "start": 24.0}}

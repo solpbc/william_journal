@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "17:35:00", "text": "Fish, and eggs after. Sit, the pair of you. Sixpence each, and I am not keeping a kitchen hot for a man with papers.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:35:14", "text": "Four sheets, Mistress Tipping. He asked, in a manner of speaking. I brought them.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "17:35:26", "text": "Not the manner. The paper. Quarrel first, if that is the first.", "timing": {"end": 36.0, "start": 26.0}}

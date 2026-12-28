@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "davy_gannet", "start": "17:40:00", "text": "Drake's out! Sir Francis and old Hawkins, from Plymouth, six-and-thirty sail and four thousand men, gone to burn the King of Spain in his bed. And it'll blow.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "george_bryan", "start": "17:40:18", "text": "Hold the boat, Davy. We came down for the air. We are not crossing.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "davy_gannet", "start": "17:40:30", "text": "Seven days it's been going, and Paul's hasn't got it. The river had it first. They went out on Thursday the eight-and-twentieth. Here's to Frankie Drake.", "timing": {"end": 48.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "10:20:00", "text": "Messenger next. Master Sincler, you are the black among the colours. The plot names you, and nobody beside you.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_sincler", "start": "10:20:16", "text": "I have the half-line. I have been saying it into my sleeve since the parts came out.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "10:20:30", "text": "We are the colours. I am in the blue. Sam is left of my sleeve. The rest can stand where they were.", "timing": {"end": 44.0, "start": 30.0}}

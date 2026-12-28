@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 540.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 540.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_harrison", "start": "10:50:00", "text": "Master Shakespeare. You are between a rehearsal and a dinner, by the ink on the hand. I have a thing from the Hall, and I shall tell it as I tell a sale, which is to say of a third party.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:50:16", "text": "Tell it so. Navarre is at two. What did the Hall do this morning?", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "john_harrison", "start": "10:50:28", "text": "Cuthbert Burby entered a book. A play of King Edward the Third, that has been played about the City. I am told there are scenes in it of a king and a countess that are thought to be in your manner, Master Shakespeare.", "timing": {"end": 48.0, "start": 28.0}}

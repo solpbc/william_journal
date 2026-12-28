@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the carter)", "start": "11:10:00", "text": "Bishopsgate is straight on, master, if you want the straight.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:10:08", "text": "I don't. The long way. The same as I came.", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "(the carter)", "start": "11:10:16", "text": "It's a mile out of the way, and the horse has already got opinions.", "timing": {"end": 26.0, "start": 16.0}}

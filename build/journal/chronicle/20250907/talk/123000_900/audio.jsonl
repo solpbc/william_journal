@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_field", "start": "12:30:00", "text": "Thou art up the stair. Come and sit. It has been since Whitsun.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:30:10", "text": "Thou. The first time I have sat down in this house since then.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "jacqueline_field", "start": "12:30:20", "text": "Sit, Master Will. I have made a pottage. It has a French name, and I am not going to translate it.", "timing": {"end": 32.0, "start": 20.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "16:08:00", "text": "The day is not over because the morning was long. This is the evening prayer. I will not add a sermon to a passion.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "16:08:16", "text": "Black this morning and black now. We are not dressing the parish up.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "16:08:28", "text": "I am stood. I have nothing to add to it.", "timing": {"end": 38.0, "start": 28.0}}

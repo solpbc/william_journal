@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "19:05:00", "text": "Sit. The table is this one. I have had the gate from Alse, who had it from the lane, and I do not propose to send anyone back to improve the account.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "19:05:16", "text": "I only said the gate was open when people came past. I did not say I knew the man. I would like to know if he was hurt. That is the whole of my question.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "19:05:32", "text": "I do not know if he was hurt. I saw the gate standing open, the hasp wrenched, a cap in the road, and backs running north. I did not see them bring him out.", "timing": {"end": 50.0, "start": 32.0}}

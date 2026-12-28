@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the boy)", "start": "08:30:00", "text": "A book for Master Shakespeare. My lord's house in Holborn. I am to leave it in a hand, and I am not to wait for an answer.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "08:30:12", "text": "Open the latch. I have the corner of it, and I am not letting a boy try the stair.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "(the boy)", "start": "08:30:24", "text": "My lord of Southampton, mistress. The slip is in the book. They said a proverb, and they did not tell me which.", "timing": {"end": 36.0, "start": 24.0}}

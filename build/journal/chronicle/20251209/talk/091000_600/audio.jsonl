@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "09:10:00", "text": "Bow to the chair by the fire, whoever is in it. I said it on the step last night. I am saying it where the men are.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:14", "text": "Whoever is in it. We were not given a name. We will not spend the morning inventing one.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "09:10:28", "text": "Item, the boy came. Four lines. Tuesday, Canon Row, by water at five, the king whole. No fifth line. I thanked him for that.", "timing": {"end": 46.0, "start": 28.0}}

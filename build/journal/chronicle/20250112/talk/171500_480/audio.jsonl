@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "17:15:00", "text": "The cloth is slick, sir. It will not hold a bow.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "17:15:08", "text": "Hold it by the corner, girl. A bow is how a parcel becomes a story on the road.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:15:20", "text": "A cake of hard soap, and a skein of Coventry blue. Those two I have.", "timing": {"end": 32.0, "start": 20.0}}

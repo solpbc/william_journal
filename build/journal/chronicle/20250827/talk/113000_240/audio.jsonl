@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:30:00", "text": "Look at him, a hand on my wainscot, and it is not yet noon. What have you lifted?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:30:14", "text": "An armour-basket, out of Will Sly's way. I came by every wall.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:30:28", "text": "Shall I fetch the little pot of bay grease your mother put in your pack?", "timing": {"end": 40.0, "start": 28.0}}

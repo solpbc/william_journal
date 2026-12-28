@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:15:00", "text": "The book is the book, Master Will. The column is open. I will tick this afternoon, if there is anything to tick. I will not tick a hope.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:16", "text": "Tick nothing now. Two of the clock. We have the gown, the song, the pause, and the half-line. That is the morning's list, and it is short on purpose.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:15:34", "text": "The gown is on me, sir. The sleeves cover the wrist. I will not show the boy under the Princess unless I lift my arm like a fool.", "timing": {"end": 50.0, "start": 34.0}}

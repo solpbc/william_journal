@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "15:33:50", "text": "October is in the slit of the wall. If you are going to complain of it, complain now, while it is only weather.", "timing": {"end": 190.0, "start": 50.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:36:10", "text": "I am not complaining. The coat is enough. The jaw is a jaw, and it has already had its dinner. This room does not get a second report of it.", "timing": {"end": 340.0, "start": 190.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "15:38:40", "text": "Burbage is in the passage. He has not come in. I am not going out to fetch a word he has not offered.", "timing": {"end": 480.0, "start": 340.0}}

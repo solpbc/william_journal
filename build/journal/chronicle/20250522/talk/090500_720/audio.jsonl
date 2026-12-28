@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:05:00", "text": "The old Hamlet. The book is the company's book, and it is older than your king. Flour is in the dish. A handful, not a bag.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:18", "text": "A handful. I will look like a man who slept in a bakehouse, and that is the point of a ghost.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "09:05:36", "text": "You enter when I have finished the line I am about to murder. I will murder it twice. Be ready both times.", "timing": {"end": 54.0, "start": 36.0}}

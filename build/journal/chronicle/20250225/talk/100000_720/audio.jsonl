@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "10:00:00", "text": "God's body. Put your hand on it before you give me a poem. North side. The sill is damp, and the post under it is the one I laid in seventy-six.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:00:22", "text": "I am putting my hand on it. It gives. I do not need a poem to feel a sponge. Two inches of knife will tell us the rest, if you mean to spend the knife.", "timing": {"end": 44.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "10:00:44", "text": "I mean to spend it. There.", "timing": {"end": 52.0, "start": 44.0}}

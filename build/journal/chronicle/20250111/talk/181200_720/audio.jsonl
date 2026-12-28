@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "18:12:10", "text": "Eggs, and ling, and the settle by the fire. Sit down before you read him anything. A man who reads standing spills.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:12:24", "text": "Buttered eggs and ling. Sixpence, when you come for it. Dick has not heard this act. I am going to read it as far as it goes, and it does not go to the end.", "timing": {"end": 42.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "18:12:42", "text": "Then read. Thou hast promised it since Thursday by the way thou wouldst not show it. I am here. Begin.", "timing": {"end": 56.0, "start": 42.0}}

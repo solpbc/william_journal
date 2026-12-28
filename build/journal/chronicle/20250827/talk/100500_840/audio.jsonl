@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "10:05:00", "text": "Stop me there, Will. I have held these speeches so hard all month that I cannot feel the join from the lists to the farewell to Gaunt. It sounds as if three different men had learned them.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:05:18", "text": "A plain reading, Dick, no more, before anybody changes a word. Read them straight through, and let the cues join them.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "10:05:34", "text": "Take it from the banishment. I will give you Bolingbroke flat on the tail of your verse.", "timing": {"end": 46.0, "start": 34.0}}

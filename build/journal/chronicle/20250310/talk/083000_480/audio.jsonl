@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "08:30:00", "text": "Three baskets, the hamper, and no more. The trestles are the inn's. Stack them, and leave them stacked.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "abel_garnish", "start": "08:30:14", "text": "The books go in my arms. No other hand.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "hired_men", "start": "08:30:24", "text": "The hamper is shut, Master Heminges. Three baskets beside it. The cords are new.", "timing": {"end": 34.0, "start": 24.0}}

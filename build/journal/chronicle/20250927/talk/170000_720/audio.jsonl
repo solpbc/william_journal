@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:00:00", "text": "Saturday. The week is this table. I have the book. I do not have your coffer, and I do not want it.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:00:14", "text": "The coffer stays at home, shut. Tell the share.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "humphrey_larkham", "start": "17:00:26", "text": "On the line, John, if you please. Not a flourish at the foot that makes the week look kinder than the days.", "timing": {"end": 44.0, "start": 26.0}}

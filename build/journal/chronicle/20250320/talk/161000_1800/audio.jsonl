@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1800.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1800.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:10:00", "text": "The baskets are still roped. They came over from the Cross Keys, and nobody has talked them into being useful. Edith. Your eight shillings.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "edith_kettlewood", "start": "16:10:14", "text": "I have my account in my hand. I will fold it away before I am glad of anything. Eight shillings arrives better as a folded paper than as a promise.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:10:30", "text": "Out of the stock's share. Not out of a man's part. Lady Day is five days off. I would rather pay a debt with the five days to spare.", "timing": {"end": 44.0, "start": 30.0}}

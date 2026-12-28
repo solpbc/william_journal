@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_field", "start": "10:40:00", "text": "There. Still wet. Read it in the air if you can.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:40:10", "text": "A running title, and a letter turned. The rest is type. I am not pretending I have the page by heart.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "(the pressman)", "start": "10:40:24", "text": "The bar's free when you've done looking. I'll not pull while a man's nose is in the sheet.", "timing": {"end": 38.0, "start": 24.0}}

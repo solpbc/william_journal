@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "14:00:00", "text": "Every third man asked at my stair when the king is played. I said Thursday next and they wrote it down like a hearing.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:00:16", "text": "Thursday next was the day they wrote. This is that afternoon, and the bill on the door is not the king.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "14:00:32", "text": "Sweet Master Shakespeare. The bill is the comedy, and they have already paid me the compliment. Hear them.", "timing": {"end": 46.0, "start": 32.0}}

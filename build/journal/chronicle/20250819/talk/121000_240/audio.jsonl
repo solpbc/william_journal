@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "12:10:00", "text": "He went by us at a hand-gallop. There he is, leading the horse. The horse is lame.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_hobbins", "start": "12:10:14", "text": "I've known three that rode post, and I've outlived them. Soft and steady has the miles.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:10:28", "text": "You have not turned your head.", "timing": {"end": 34.0, "start": 28.0}}

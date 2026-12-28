@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "07:35:30", "text": "You have been quiet up here, which I distrust until I see your hands. Empty. Good. The cloak is the peg's, and then it is yours.", "timing": {"end": 100.0, "start": 30.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:36:40", "text": "Empty hands. Three words, and none of them a price. The cloak, and then I am down.", "timing": {"end": 180.0, "start": 100.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "07:38:00", "text": "She is at the street door already, moving the cloth from one arm to the other. That is her way of telling a clock to hurry without owning a clock.", "timing": {"end": 270.0, "start": 180.0}}

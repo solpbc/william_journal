@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "15:50:08", "text": "Four hours and a little. I am not giving you the middle of it. We are here.", "timing": {"end": 18.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "15:50:18", "text": "Here is the work. Three to a bed. You, and I, and George. A fourth man can find the next bed without a speech.", "timing": {"end": 32.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "15:50:32", "text": "I have slept in worse state. The dry room is for the paper, not for my importance. The chest goes there, and the chest does not share a bed.", "timing": {"end": 46.0, "start": 32.0}}

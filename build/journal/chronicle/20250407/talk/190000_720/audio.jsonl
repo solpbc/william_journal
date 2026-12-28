@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "19:00:00", "text": "Set another billet on the dogs, Edmund. The April wind comes under that door like a clerk.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:00:12", "text": "Before the fire goes down. One thing apiece from London, and no changing it on the stair tomorrow. Susanna first.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "susanna_shakespeare", "start": "19:00:24", "text": "A book in English, with no riddles in it.", "timing": {"end": 32.0, "start": 24.0}}

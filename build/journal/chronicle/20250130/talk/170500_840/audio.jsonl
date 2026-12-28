@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:05:00", "text": "The almanac is open. New moon, which it knew before we did. Lent begins on the fifth of March. That is five playing weeks, if we mean to have them.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "17:05:16", "text": "I have the afternoons counted. Twenty-eight before Lent, and I want four of them for the comedy.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "17:05:28", "text": "Then give me the time to learn him. I want three full weeks for Berowne, for he never stops talking.", "timing": {"end": 42.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "08:15:00", "text": "The sword stays on the nail. School is not a tiring-house, and the lane is not a stage.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "hamnet_shakespeare", "start": "08:15:14", "text": "Tomorrow the master lets me off. Grandfather said. Today I only wanted the hilt as far as the corner, and then back.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_shakespeare", "start": "08:15:30", "text": "Tomorrow morning, and not the sword. I have spoken to the master. Today thou declines hic, haec, hoc like a Christian, and the nail does the keeping.", "timing": {"end": 48.0, "start": 30.0}}

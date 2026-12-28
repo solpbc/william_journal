@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:20:00", "text": "The February book is not in the house. I have the plot. I have not got the play. Friday is the old Knave, and nobody has it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_cowley", "start": "09:20:16", "text": "Then I will start where it failed in February. Give me the middle.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "09:20:28", "text": "It is gone. Master Garnish, I ask your pardon. That is the same place.", "timing": {"end": 42.0, "start": 28.0}}

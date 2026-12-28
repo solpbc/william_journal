@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "davy_gannet", "start": "18:40:00", "text": "Bankside. The Rose goes by with the flagstaff bare. A dark house does not need a sermon.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "james_burbage", "start": "18:40:14", "text": "I did not come for the Rose. I came for the next roof.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "18:40:24", "text": "The first time on the river since May. I am looking. I am not stepping out.", "timing": {"end": 38.0, "start": 24.0}}

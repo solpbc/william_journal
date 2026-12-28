@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edmund_tilney", "start": "11:00:00", "text": "Two oaths, Master Shakespeare, and then I am done being troubled. By my holidame, in the clown's mouth. God's me, in the young man's. The Queen's ladies may hear God's name in church, Master Shakespeare. Elsewhere, 'by Jove' serves.", "timing": {"end": 24.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:00:24", "text": "Then those two come out. By Jove can stand where they stood. I will not spend the morning arguing a clown back into an oath.", "timing": {"end": 40.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "(the tailor)", "start": "11:00:40", "text": "The sleeve is short by a hand's breadth. I will let it out before Sunday. The silver thread can wait on the other bench.", "timing": {"end": 54.0, "start": 40.0}}

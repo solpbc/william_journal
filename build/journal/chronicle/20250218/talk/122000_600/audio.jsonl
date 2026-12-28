@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:20:00", "text": "Your hands are blue to the knuckles, Master Shakespeare. Was there no fire in that yard?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:20:14", "text": "Not where we stood, mistress. The plot was on the nail, and the sun does not clear the stable roof in February.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:20:28", "text": "Hot pottage, sir, and the crust from the end of the loaf.", "timing": {"end": 40.0, "start": 28.0}}

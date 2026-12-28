@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_quiney", "start": "11:10:00", "text": "You walked from London!", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_quiney", "start": "11:10:08", "text": "Then you'll walk as far as my shop.", "timing": {"end": 18.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "richard_quiney", "start": "11:10:18", "text": "It is not for myself, Will, it is for the town.", "timing": {"end": 32.0, "start": 18.0}}

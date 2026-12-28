@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hired_men", "start": "16:10:00", "text": "I have seen the Wise Man. Wizard's disguises and Welsh jokes, and it holds two thousand in its hand.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:10:14", "text": "Two thousand is a house. It is not a receipt. I will not write a sum beside it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:10:28", "text": "Nor will I. A title on a bill is enough. You have four sheets for the Jackdaw, and the eggs will not wait on a Rose book.", "timing": {"end": 44.0, "start": 28.0}}

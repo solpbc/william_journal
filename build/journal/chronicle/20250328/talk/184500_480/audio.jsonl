@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "18:45:00", "text": "You've come, then.", "timing": {"end": 6.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:45:06", "text": "I said Friday.", "timing": {"end": 12.0, "start": 6.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "18:45:12", "text": "You said it in a letter.", "timing": {"end": 22.0, "start": 12.0}}

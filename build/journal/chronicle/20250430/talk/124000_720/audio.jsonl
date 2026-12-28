@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "12:40:00", "text": "Sit. The meat is on the board. I am not waiting on a man who has been across the water.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "agnes_tipping", "start": "12:40:14", "text": "Sit when you are sat. I have a room of men and one dinner. I am not running a second for a man on the bridge.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "12:40:28", "text": "He said he would come. We are due at the house by the second bell. Eat.", "timing": {"end": 40.0, "start": 28.0}}

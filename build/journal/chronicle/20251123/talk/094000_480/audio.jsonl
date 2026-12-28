@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:40:00", "text": "The grace of our Lord Jesus Christ, and the love of God, and the fellowship of the Holy Ghost, be with us all evermore.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "09:40:18", "text": "Amen. The sand is out. The close is still there, which is more than a river week usually keeps.", "timing": {"end": 38.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:40:38", "text": "I am for home. Dinner, and then the garret. I have no errand west today.", "timing": {"end": 54.0, "start": 38.0}}

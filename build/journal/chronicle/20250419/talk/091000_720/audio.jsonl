@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:10:00", "text": "Item, two days. Item, the door is dark until Monday. Item, we rehearse the book we have and we do not open it this morning.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:16", "text": "Two days. Navarre's entrances, and then home. I have not brought a new page.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "09:10:30", "text": "Sam, the song. On the breath. Short, and then done.", "timing": {"end": 40.0, "start": 30.0}}

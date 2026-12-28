@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "09:10:00", "text": "Friday is what I asked. You are a day early, if Thursday counts as early.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:12", "text": "Friday is today enough. The pointing is in your hand. The spring note, as in the book. The winter note, as in the book. Do not better it.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:10:28", "text": "And Egeon. Thou openst the play, and then thou art idle till the end. I would not trade with thee.", "timing": {"end": 40.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "23:40:00", "text": "Did he like it? The little man?", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "23:40:08", "text": "He said he'd remember.", "timing": {"end": 14.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "23:40:14", "text": "Is that good?", "timing": {"end": 18.0, "start": 14.0}}

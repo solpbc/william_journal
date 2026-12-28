@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:55:00", "text": "You were on the boards before the house was up. I have a dish in my hands. Eat while it is still a breakfast.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:55:14", "text": "I will eat. I was writing.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "09:55:22", "text": "I heard you walking. Was it the lovers again?", "timing": {"end": 32.0, "start": 22.0}}

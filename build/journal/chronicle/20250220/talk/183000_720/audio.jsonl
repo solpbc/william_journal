@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "18:30:00", "text": "We sup on the boxes, and I would rather say the figure while the mutton is hot. Item, seven pound eleven. Item, this table. The one can bear the other.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:30:16", "text": "Then let it bear it, John. I have already had the sum once, in the tiring-parlour. I am glad to have it again from you, because you do not garnish a total.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "18:30:32", "text": "The Inns were on the stair, term or no term. I began to count caps and I stopped, which is the correct use of me. Margery's sort of counting is the one that comes to a penny. Mine comes to a mood.", "timing": {"end": 50.0, "start": 32.0}}

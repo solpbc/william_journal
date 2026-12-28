@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_sly", "start": "09:20:00", "text": "Give me the ground, Master Shakespeare, and I'll give you the fight. Words are for after. Tybalt says little and means it. I like him. He is tomorrow's man, not this morning's speech.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "augustine_phillips", "start": "09:20:16", "text": "He steps in under the arm. Sam, stand off the measure. This is a street, not a lesson you take on the ribs.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "sam_latchet", "start": "09:20:30", "text": "I am off it. I can see his feet from here. I do not need to be the man he steps under.", "timing": {"end": 42.0, "start": 30.0}}

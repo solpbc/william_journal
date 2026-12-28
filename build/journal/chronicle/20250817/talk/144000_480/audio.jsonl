@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "14:40:00", "text": "Six at the bridge. Not a quarter after. I don't hold a string for a man who is bidding his house goodbye by the inch.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:40:16", "text": "Six. I'll be on the stones.", "timing": {"end": 22.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "14:40:22", "text": "Six horses, nose to tail, and the spare. The spare is for you as far as Shipston, and I'll hear no argument out of a back.", "timing": {"end": 36.0, "start": 22.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:30:00", "text": "You are at my table, and there is a king on at the Theatre. I can tell the difference. You are here.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:30:16", "text": "Richard the Third, at two. I am not in it. The bill was read to me on Saturday. I did not ask to be written back in.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:30:34", "text": "Then the board is the afternoon. Threepence, the same as any meal you take in this house.", "timing": {"end": 48.0, "start": 34.0}}

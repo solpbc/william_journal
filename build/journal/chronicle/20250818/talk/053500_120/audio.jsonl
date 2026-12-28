@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "05:35:00", "text": "Mend the back. And when you write, say something.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "05:35:12", "text": "I'll mend what a road can mend. And when I write, I will say something. Not a price. Not a prettier no.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "05:35:28", "text": "Thou wilt say it in words I can keep, or the walk is only a walk.", "timing": {"end": 40.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "16:38:00", "text": "You never sounded so near death, and I say it kindly.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:38:08", "text": "I heard you. Egeon is a long tale for a shut throat. I got through it at two.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "16:38:20", "text": "On breath and on the consonants. The vowels went elsewhere.", "timing": {"end": 30.0, "start": 20.0}}

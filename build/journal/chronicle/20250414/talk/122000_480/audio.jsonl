@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:20:00", "text": "Sit. The loaf is not done with us. A finger and a half, still. A penny, still.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "12:20:14", "text": "I set it by the notch. I did not put it on a pan. It is the same short loaf as yesterday.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:20:28", "text": "I see it. I am not arguing a penny loaf. Threepence for the meal.", "timing": {"end": 40.0, "start": 28.0}}

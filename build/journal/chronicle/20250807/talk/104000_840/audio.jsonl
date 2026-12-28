@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "10:40:00", "text": "Not that one, the *other* one! Would you bring the street down?", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:40:16", "text": "Some twenty plots. Wattle like lace. The wet ash is up again under the sun.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "susanna_shakespeare", "start": "10:40:32", "text": "Smaller than the letter made it. Worse than five lines. I said both, and both are true.", "timing": {"end": 48.0, "start": 32.0}}

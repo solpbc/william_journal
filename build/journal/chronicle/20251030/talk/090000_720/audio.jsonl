@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "09:00:00", "text": "You are here, and the boy is here. The mornings I asked for have not begun. They begin this morning. Nobody prices them, and nobody reports them done.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:00:16", "text": "Nobody will. I said the same on Sunday. I am not dressing one hour up as a cure.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:00:28", "text": "Master Shakespeare. I can speak the line. I could speak it on Friday, until the call.", "timing": {"end": 40.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:00:00", "text": "Fish, it being Friday. Sit. The loaf has not grown since Wednesday.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "13:00:14", "text": "A finger short of the notch, sir. I did not buy another.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "13:00:26", "text": "I am not going out to mend a loaf. Fair Em is at the Keys. I am not in it.", "timing": {"end": 42.0, "start": 26.0}}

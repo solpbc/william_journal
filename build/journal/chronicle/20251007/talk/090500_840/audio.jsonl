@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "nick_sorrell", "start": "09:05:00", "text": "I have the roll, sir. I have read what is written in the margin.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:12", "text": "Weep here, Nick. It sits where the farewell begins. The Queen is at the gate. The tears are the first thing the yard should have.", "timing": {"end": 32.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:05:32", "text": "I can weep, sir. I will not weep before the scene has given me cause.", "timing": {"end": 48.0, "start": 32.0}}

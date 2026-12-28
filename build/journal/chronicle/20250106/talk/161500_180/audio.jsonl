@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "16:15:10", "text": "A holiday yard, and you with a face as long as the tale. Was the rope in earnest this time?", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:15:22", "text": "It is never in earnest. The yard was. Two of the clock, and full.", "timing": {"end": 34.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:15:34", "text": "Thou stood'st like a man counting the boards. The cold, or the length of it?", "timing": {"end": 46.0, "start": 34.0}}

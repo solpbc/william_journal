@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "gilbert_shakespeare", "start": "18:20:00", "text": "Brother. You look like Father.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:20:08", "text": "I have walked since Monday. The likeness is the dust.", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "gilbert_shakespeare", "start": "18:20:16", "text": "The walking was folly. The barn was vanity. The twenty shillings was right. I have had three weeks to make the three sentences, and they have not improved.", "timing": {"end": 32.0, "start": 16.0}}

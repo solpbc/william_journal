@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "15:25:00", "text": "You are out of the Shrew tomorrow. I asked Garnish. He showed me the plot, and your name is not on it.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:25:18", "text": "Good. I am an old Roman today, and I am already done. Tomorrow can be someone else's afternoon.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "15:25:36", "text": "The bill at the Rose is the first part of Hercules, at two. I am not sending you. I am telling you what is up.", "timing": {"end": 54.0, "start": 36.0}}

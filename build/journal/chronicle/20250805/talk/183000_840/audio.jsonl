@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "18:30:00", "text": "Sit, Master Sturley. Sit, Dick. He has been since six in Bartholomew's stubble, and the dust is still in the cuff.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_quiney", "start": "18:30:16", "text": "I came to the house, since you did not come to the shop.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "18:30:28", "text": "I had not promised the shop. I did not shut the door.", "timing": {"end": 40.0, "start": 28.0}}

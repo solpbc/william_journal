@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:05:00", "text": "You are at my table. Titus is at the Cross Keys. I can hear none of it, which is what a wall is for.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:05:18", "text": "I am not in it today. The desk has me.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "13:05:30", "text": "The loaf is the same loaf. A finger short of the notch. I did not buy another.", "timing": {"end": 46.0, "start": 30.0}}

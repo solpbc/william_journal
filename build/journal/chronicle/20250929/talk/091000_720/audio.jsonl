@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:10:00", "text": "The plot is on the peg. The hired men can find their doors from it. I am not teaching them the play. I am teaching them the list.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:18", "text": "Leave them the list. I have one line that will not leave my mouth, and the mouth is the morning's whole complaint.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:10:36", "text": "Thou art chewing it, Will. Say the throne, and let the rest of England follow if it can.", "timing": {"end": 52.0, "start": 36.0}}

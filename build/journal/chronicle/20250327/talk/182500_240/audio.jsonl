@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the one master)", "start": "18:25:00", "text": "A comedy may end without a marriage. I have said so twice. You have answered twice. Neither of us has become wiser.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "(the other master)", "start": "18:25:16", "text": "It may end, and it will be hissed. An oath that does not reach a wedding is a debt left open on the board.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "(the one master)", "start": "18:25:34", "text": "Then call it a debt. The oath was the play. The wedding would have been a receipt for people who cannot bear an ending.", "timing": {"end": 52.0, "start": 34.0}}

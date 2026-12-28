@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "19:20:00", "text": "The town. Two pounds. Write it where I can see the line, before either of us calls it given.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_quiney", "start": "19:20:16", "text": "Set them on the board, then. I do not write a gift I have not seen.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "19:20:32", "text": "Two pounds. Count them as I counted yours. They are for the collection, and for nothing else on this table.", "timing": {"end": 50.0, "start": 32.0}}

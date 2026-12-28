@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:40:00", "text": "Twelfth Day, and you are buttoned for a yard. Eat, before you tell me you are not hungry.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:40:14", "text": "I am not hungry before a play, Mistress. I will take the small beer.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:40:26", "text": "The loaf is cut. She put it to the notch and made a face, and then she cut it anyway.", "timing": {"end": 38.0, "start": 26.0}}

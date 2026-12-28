@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "11:05:00", "text": "Flat. The bed over the hall, and the shutter is shut. You will not improve the light.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:05:14", "text": "The bay is up.", "timing": {"end": 20.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "11:05:20", "text": "I know which bay. Richard and Sadler had you between them for the last of the lane, and you argued with every step and lost.", "timing": {"end": 34.0, "start": 20.0}}

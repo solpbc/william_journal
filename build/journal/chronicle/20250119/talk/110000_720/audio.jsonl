@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:00:00", "text": "Sit up against the board. The pot is hot, and you will drink it before you argue with it.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "11:00:12", "text": "The second bolster, Mistress. He slides if I leave the one.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:00:22", "text": "I am up. I am not going down the stair. You may spare the lecture until the pot is in my hands.", "timing": {"end": 36.0, "start": 22.0}}

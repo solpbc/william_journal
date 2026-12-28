@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:15:08", "text": "Sit, Master Shakespeare, while the broth still has a skin of heat. Threepence is the meal. I will not have it eaten standing.", "timing": {"end": 22.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:15:22", "text": "I have an hour before Shoreditch. The settle is welcome. Errors at two, and I am the old father in it.", "timing": {"end": 36.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:15:36", "text": "Look at the board before you dip. Two fingers short of the notch, and a penny still. The notch is the one my husband cut. The penny has not heard about the notch.", "timing": {"end": 52.0, "start": 36.0}}

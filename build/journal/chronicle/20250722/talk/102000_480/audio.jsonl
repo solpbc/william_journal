@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "10:20:00", "text": "The feast. Nick has the girl. Stop at her entrance, and do not speak her on.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "nick_sorrell", "start": "10:20:12", "text": "I have the side. I will not say her first word.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "10:20:24", "text": "What does she know of the boy when she comes on?", "timing": {"end": 34.0, "start": 24.0}}

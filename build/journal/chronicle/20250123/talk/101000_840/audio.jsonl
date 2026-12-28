@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "10:10:00", "text": "He has a clerk. I have business near the courts. You have lungs that have just come clear of a cold. Stand, and hear how a trouble is made small enough to carry.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:10:18", "text": "I will stand. I am not here to be heard. The play is at two, and it is not mine.", "timing": {"end": 32.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "(the clerk)", "start": "10:10:32", "text": "The short of it is a ditch, a hedge, and three acres. I have put that on a sheet. The sheet is two shillings.", "timing": {"end": 48.0, "start": 32.0}}

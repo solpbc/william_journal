@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margaret_hoby", "start": "17:45:00", "text": "The gentlemen may wait. The candles cannot. Off the floor where the men will stand. I will not have wax under a boot.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "edward_hoby", "start": "17:45:14", "text": "We shall have room enough, provided no man brings his whole importance with him.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "17:45:28", "text": "Six paces by four, sir, if I have paced it honest. The screen will serve. A stool behind it for the book.", "timing": {"end": 42.0, "start": 28.0}}

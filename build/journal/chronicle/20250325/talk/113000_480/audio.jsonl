@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:30:00", "text": "Twenty shillings on the table, and not a ribbon among them. I am counting before I bid you good morning. Noon is the bargain, and I am ahead of noon.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:30:14", "text": "Count them. I put them there to be counted.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "11:30:24", "text": "Once. And again. Twenty. The quarter's chamber, and the clock has not been needed. Mark me, that is how a quarter day ought to feel.", "timing": {"end": 40.0, "start": 24.0}}

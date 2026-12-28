@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:15:00", "text": "Six entrances. I have them on the plot by the door, and I will not read you a seventh.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:12", "text": "Six is the scene. I am not learning a new one at noon.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:15:22", "text": "Thou art thick in the throat, Will. Say so, and I will shape the afternoon round it.", "timing": {"end": 34.0, "start": 22.0}}

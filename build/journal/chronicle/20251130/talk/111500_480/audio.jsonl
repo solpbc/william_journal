@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:15:08", "text": "Master Shakespeare.", "timing": {"end": 28.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "11:15:28", "text": "Master Shakespeare. That is twice. The wind is off Bishopsgate. Are you unwell, or only a poet?", "timing": {"end": 42.0, "start": 28.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:15:42", "text": "Only a poet, Mistress. I am sorry for the name. I still have the last chord, and I was setting a line under it.", "timing": {"end": 56.0, "start": 42.0}}

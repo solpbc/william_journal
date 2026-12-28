@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "07:54:40", "text": "That was the stair. I heard no cat and no tune. You may now go through this door, which is the one that leads to a road.", "timing": {"end": 130.0, "start": 40.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:56:10", "text": "I am going through it. There is a book on the sill, and I want the day off it before the road has me.", "timing": {"end": 220.0, "start": 130.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "07:57:40", "text": "The almanac is a penny's worth of other people's weather. If it has an hour in it, say the hour. If it has not, do not stand there inventing one while I hold a cloth.", "timing": {"end": 320.0, "start": 220.0}}

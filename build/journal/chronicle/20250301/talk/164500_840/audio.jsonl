@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:45:00", "text": "The boxes are here, and I am not going to give this week a name it has not earned in the book. Last Saturday was thirty shillings. It was the best since Christmas. Last Saturday can have its praise without this Saturday borrowing it.", "timing": {"end": 26.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:45:26", "text": "I will not ask you for a figure you have just refused. Thirty was last week. I have spent the week, and I have not spent it in order to round it.", "timing": {"end": 46.0, "start": 26.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "16:45:46", "text": "My stair was honest. Thursday's house and Monday's house were not the same size, and I said so on Monday, two-thirds and louder, and I am not turning two-thirds into a purse to help a parlour feel finished.", "timing": {"end": 70.0, "start": 46.0}}

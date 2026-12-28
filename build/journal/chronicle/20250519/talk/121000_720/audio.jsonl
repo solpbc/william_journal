@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "Do not set your sleeve by the pot-hook, Master Shakespeare. The galls have been on the boil since nine, and copperas never washed out of murrey wool yet.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:18", "text": "I smelled it halfway up the stair. Monday has a stout breath.", "timing": {"end": 32.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:10:32", "text": "A stout breath makes a fast black. Sit. The broth has its fat on it.", "timing": {"end": 46.0, "start": 32.0}}

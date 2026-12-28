@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:30:00", "text": "Sit. The loaf is still a thumb short of the notch, and it is still a penny.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:30:16", "text": "I am sitting.", "timing": {"end": 24.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "11:30:24", "text": "I asked you yesterday if it was the lovers. You said no. I am not asking what is in the shut book.", "timing": {"end": 42.0, "start": 24.0}}

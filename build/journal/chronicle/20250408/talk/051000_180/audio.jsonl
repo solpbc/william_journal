@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "05:10:00", "text": "The children are asleep. Do not go up.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "05:10:08", "text": "I will not go up. The book and the song are heard. I am not making a ceremony of a goodbye.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "05:10:20", "text": "I am in the door. That is the whole of the seeing-off. Thy father is in his bed, and he has the sense to stay there.", "timing": {"end": 32.0, "start": 20.0}}

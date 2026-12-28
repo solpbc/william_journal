@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "09:15:00", "text": "You are in. Shut the door. The gate looked at you once, and it can look again if you leave the door swinging.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:12", "text": "It looked at every face, Master Burbage. From Bishopsgate up, the street is swept, and quieter than a Sunday.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "09:15:24", "text": "Quieter, and empty of a play at two. The almanac says no play. The afternoon bill was struck this morning, before we had well sat down to know it.", "timing": {"end": 36.0, "start": 24.0}}

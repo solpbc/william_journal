@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "10:02:00", "text": "In. Same pew. Sit, before the parish makes a study of you.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:02:12", "text": "I am sitting.", "timing": {"end": 18.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "mary_shakespeare", "start": "10:02:18", "text": "You are folding. There is a difference. Button the cuff. The ink is still in it from the night.", "timing": {"end": 32.0, "start": 18.0}}

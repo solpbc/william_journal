@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:40:00", "text": "You are late, and you smell of fog. There is one candle on the stair-table. I am not lighting a second.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:40:12", "text": "One candle is the work. I am going up, and I am going to sit. I will not walk it.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "18:40:22", "text": "The boards tell on you when you walk. I am not asking what the play is. I am asking you not to wear out the ceiling.", "timing": {"end": 34.0, "start": 22.0}}

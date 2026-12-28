@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hamnet_sadler", "start": "11:35:00", "text": "Step in out of the sun, Will. The second batch of penny maslin is just coming off the peel.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:35:14", "text": "Thou hast the batch, and I have ash on me up to the cuff. Thy cousin has his twenty shillings toward the oak.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "hamnet_sadler", "start": "11:35:30", "text": "Then the beam can be spoken of after the loaves. Stand clear of the peel.", "timing": {"end": 44.0, "start": 30.0}}

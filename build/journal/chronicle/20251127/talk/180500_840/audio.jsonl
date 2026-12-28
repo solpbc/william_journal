@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "18:05:00", "text": "The baskets are roped. The brazier is sinking. These pages have not been tried. I want them heard before I trust them.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "18:05:18", "text": "Read, then. I am not standing up for a speech. I sat for the last ones.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "18:05:34", "text": "A tailor. He is given his bill, and he cannot read it, and the rest laugh because a workman is stupid. That is the joke. I wrote it after the play to see if it would stand.", "timing": {"end": 58.0, "start": 34.0}}

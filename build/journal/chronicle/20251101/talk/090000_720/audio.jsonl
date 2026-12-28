@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:00:00", "text": "All Saints. One glass. The wardens have spoken to me, and I am keeping their length.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:00:12", "text": "One glass, sir. I will not ask you for a second.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "josias_thwaite", "start": "09:00:22", "text": "A cloud of witnesses, to be followed. Not sued to. That is the sermon. I will not say it a second way to make it warmer.", "timing": {"end": 38.0, "start": 22.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:10:00", "text": "The plot is by the door. Richard the Third, for next week, from the rolls. Each man has his own speeches and three cue-words. No one has the book.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:18", "text": "Then we run it so. Humphrey, both rolls. Copy them. Do not trust us to remember a word we have only heard.", "timing": {"end": 32.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "09:10:32", "text": "My lord.", "timing": {"end": 36.0, "start": 32.0}}

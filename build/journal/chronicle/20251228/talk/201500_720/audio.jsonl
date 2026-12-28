@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "20:15:00", "text": "A man at the door brought my lord's leave for the jig. He did not bring a purse with it. I am not dressing the leave up into a payment.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "20:15:16", "text": "Then the jig is left, and the nights are still not a receipt. We play the old one, and we jig when it is done. I am not writing either of those into a book in a doorway.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "20:15:32", "text": "Nick. Under the note. I have said it since morning. Leave is not a pitch. Glad is not a pitch.", "timing": {"end": 46.0, "start": 32.0}}

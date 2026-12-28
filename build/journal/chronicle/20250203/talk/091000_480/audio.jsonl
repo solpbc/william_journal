@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "09:10:12", "text": "She says if you want the water hot you must take it now, sir, for the copper has the ink in it till noon.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:28", "text": "Set the ewer by the basin, Alse. A man can smell Monday through the floor of this house.", "timing": {"end": 42.0, "start": 28.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "09:10:42", "text": "And a wholesome smell it is. Galls, copperas, and gum, boiled to the hour, and never a blot that came of the receipt.", "timing": {"end": 58.0, "start": 42.0}}

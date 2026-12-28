@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "17:10:00", "text": "You are late for a candle that was lit at five. The hall candle is the firing sixpence, and the washing is in the same sixpence.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:10:16", "text": "I am not going to read. Broth, if it is ready. The jaw is still tender. I am not calling it quiet.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "17:10:30", "text": "Look at the hem of your cloak. You have brought the mud of Shoreditch in on the wool.", "timing": {"end": 42.0, "start": 30.0}}

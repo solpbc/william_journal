@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:05:00", "text": "You will sit on the right, and you will not tell me a king until the bread is gone. I can see the morning on your chin without a plot.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:05:18", "text": "The right side. Three bites. There was a king this morning, and there is another at two, and neither of them is a tale for a hall that wants to eat.", "timing": {"end": 38.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "13:05:38", "text": "The morning's clove is done. I am not going out for another on a guess, and I am not pricing a shop into your Friday.", "timing": {"end": 56.0, "start": 38.0}}

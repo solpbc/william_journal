@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 60.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 60.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "11:00:00", "text": "There is a thing about what a Master of the Revels can hear, and what he cannot.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_field", "start": "11:00:10", "text": "Is this a thing written, a thing rumoured, or a thing thou knowest?", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:00:20", "text": "It is a thing I fear.", "timing": {"end": 28.0, "start": 20.0}}

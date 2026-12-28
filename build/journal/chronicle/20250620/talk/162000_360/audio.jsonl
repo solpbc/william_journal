@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hired_men", "start": "16:20:00", "text": "Thin again. The watchmen are at the gate, and they look at faces. I did not count them, and I am not going to.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:14", "text": "Then do not count them for me. Fair Em is done. Was the yard as thin as it felt from the inside?", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "hired_men", "start": "16:20:28", "text": "As thin as that. Caps down. Nobody pressing the stair. I have no sum for you, and I will not borrow Margery's.", "timing": {"end": 42.0, "start": 28.0}}

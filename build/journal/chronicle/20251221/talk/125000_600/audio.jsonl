@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "jacqueline_field", "start": "12:50:00", "text": "Sit. The goose is out. The sermon is not coming in with you.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:50:10", "text": "The sermon stayed at the porch. I brought an appetite and a damp cloak.", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "richard_field", "start": "12:50:22", "text": "Hang the cloak on the stair, not on my copy. Thou art dripping on a sheet I have not folded.", "timing": {"end": 34.0, "start": 22.0}}

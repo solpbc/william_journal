@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hamnet_shakespeare", "start": "10:10:00", "text": "North. Past the Rother Market. We said Thursday, and it is Thursday.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "judith_shakespeare", "start": "10:10:12", "text": "The chimney is still standing. I told you the weeds were in it.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "susanna_shakespeare", "start": "10:10:26", "text": "Twenty houses and barns. Nobody was hurt. You will see it is smaller than a letter, and you will see it is worse near to.", "timing": {"end": 44.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the gatherer)", "start": "14:05:00", "text": "The Queen is come up to Whitehall, sirs. Of a sudden, from Richmond. The watermen have it at every stair.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "14:05:10", "text": "Come up why?", "timing": {"end": 14.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "(the gatherer)", "start": "14:05:14", "text": "Nobody can say why. Only that she is come.", "timing": {"end": 22.0, "start": 14.0}}

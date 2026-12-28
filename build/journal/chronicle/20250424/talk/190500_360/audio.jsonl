@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "19:05:00", "text": "Threepence, and sit. I am not hearing a play I did not attend. What did the yard do.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:05:14", "text": "They clapped the cook. That is Margery's line, and I am not playing it again. I was in the door by the fourth act. The Roman was already dead.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "19:05:30", "text": "A cook, sir? In a tragedy?", "timing": {"end": 38.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:45:00", "text": "The afternoon is in. Two Gentlemen, and the yard gone home. We will do what the cloth will hold, and no more.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "16:45:16", "text": "The gallery, then. By my hose, Saturday is when a man hears a number.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:45:30", "text": "The gallery is not all in. I will not give you a figure the cloth does not hold.", "timing": {"end": 44.0, "start": 30.0}}

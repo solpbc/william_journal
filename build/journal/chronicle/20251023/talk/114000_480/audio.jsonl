@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:40:00", "text": "You are in my house at noon with a play still in front of you. Sit. I will not be told you are going to Carter Lane instead of your afternoon.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:40:14", "text": "I am not going to Carter Lane instead of it. The carrier has been in since before noon. Hobbins can steam in the yard until I have done. Half past five is soon enough.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:40:32", "text": "A man at the pump said the Bell yard was full of horses before the clock had settled. Six, he thought, and all of them wet.", "timing": {"end": 46.0, "start": 32.0}}

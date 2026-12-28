@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "08:32:00", "text": "Before we begin. The glass goes here.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:32:18", "text": "Face up.", "timing": {"end": 22.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "08:32:22", "text": "Face up, till I must sit. Then it comes off. I'll not break it to please a property, and I'll not sit on it to please a picture.", "timing": {"end": 42.0, "start": 22.0}}

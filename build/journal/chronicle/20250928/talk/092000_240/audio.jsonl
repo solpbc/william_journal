@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:20:00", "text": "St Michael and all angels. The feast itself falls tomorrow. This morning the parish keeps the angels.", "timing": {"end": 24.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "josias_thwaite", "start": "09:20:24", "text": "Nine orders stand between this parish and the dark. I will name the one who stands at the door, and leave the other eight to Monday.", "timing": {"end": 42.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:20:42", "text": "I am attending, Master Thwaite.", "timing": {"end": 52.0, "start": 42.0}}

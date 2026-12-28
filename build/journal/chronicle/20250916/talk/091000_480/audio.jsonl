@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:10:00", "text": "The garden. The queen's entrance. Kemp is not on the plot, and I have not sent for him.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:14", "text": "Leave him off it. This pass is hers and Tom's.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:10:24", "text": "Where do I stand, Master Shakespeare? If I stand in the middle, nobody is overhearing me. I am only arriving.", "timing": {"end": 40.0, "start": 24.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the ostler)", "start": "15:05:00", "text": "Sixteen days, master, at twelvepence. And a girth-gall on the near side. That's extra, to my mind.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:05:12", "text": "Sixteen days at twelvepence stands. The gall is the hire's own work. I'll not add a penny beside it.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "(the ostler)", "start": "15:05:26", "text": "She's rubbed. You can see it. A gall is not in a twelvepence.", "timing": {"end": 36.0, "start": 26.0}}

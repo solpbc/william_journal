@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "07:10:00", "text": "Eat before you are holy. The loaf is a finger and a half short of the notch, and the price is a penny. I will not hear a poem about it.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:10:14", "text": "I was looking for the butter.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "07:10:24", "text": "The butter is by the salt. You are looking at Gib.", "timing": {"end": 34.0, "start": 24.0}}

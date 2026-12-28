@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the host)", "start": "18:05:00", "text": "Supper and a bed. Fourteen pence. The bed is shared, and the house is full of other men's boots.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:05:12", "text": "Fourteen pence. I'll see the bed when I've eaten, and I won't praise it before that.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "18:05:24", "text": "Twenty-one miles. He sat ten of them and walked the rest, and he has been not-glad the whole way, which is how I know the back has had the right of it.", "timing": {"end": 38.0, "start": 24.0}}

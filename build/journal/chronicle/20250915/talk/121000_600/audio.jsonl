@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "You came down the stair like a man who means to leave the house. August came down like a man asking the wall for leave.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:16", "text": "The back is eased. I am not going to make a feast of it.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:10:28", "text": "I heard it from the copper, sir. The third tread didn't complain. Gib was on it, and you stepped over him.", "timing": {"end": 44.0, "start": 28.0}}

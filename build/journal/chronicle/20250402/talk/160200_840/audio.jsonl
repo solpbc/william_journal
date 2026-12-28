@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "16:02:00", "text": "The thumb knows the seam. I do not need a measure for a pair this fine.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:02:12", "text": "I came in to stand, not to count the board.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "john_shakespeare", "start": "16:02:24", "text": "Gilbert's been counting. He was always a counting child.", "timing": {"end": 36.0, "start": 24.0}}

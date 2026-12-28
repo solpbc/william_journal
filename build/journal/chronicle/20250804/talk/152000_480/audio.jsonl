@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_shakespeare", "start": "15:20:00", "text": "Bartholomew's boy came by the shop door. They go into the barley at Hewlands at six tomorrow.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:20:14", "text": "At six. Then they are cutting before the dew is off the headland.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "15:20:26", "text": "The ear is short. If he waits on the sun it will shed in the stubble. He sent word when the sickles start. He did not send a cart.", "timing": {"end": 44.0, "start": 26.0}}

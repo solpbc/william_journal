@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:20:00", "text": "You may come down. The fever left you in the night. You will sit, and you will eat, and you will not tell me a play is more urgent than bread.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:20:18", "text": "I am down. I am well. I am not arguing with the bread.", "timing": {"end": 28.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:20:28", "text": "The loaf, Mistress. It is the one from this morning.", "timing": {"end": 38.0, "start": 28.0}}

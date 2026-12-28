@@ -467,6 +467,7 @@ def test_reconvert_leaves_real_audio_and_timings_intact(tmp_path: Path) -> None:
     flac_path.write_bytes(real_flac)
 
     lines = [json.loads(ln) for ln in jsonl_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    assert "raw" not in lines[0]
     lines[0]["duration"] = 42.5
     for idx, rec in enumerate(lines[1:]):
         rec["timing"] = {"start": round(idx * 2.5, 2), "end": round((idx + 1) * 2.5, 2)}
@@ -484,6 +485,7 @@ def test_reconvert_leaves_real_audio_and_timings_intact(tmp_path: Path) -> None:
     assert flac_path.is_file()
     assert flac_path.read_bytes() == real_flac
     after = [json.loads(ln) for ln in jsonl_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+    assert after[0]["raw"] == "audio.flac"
     assert after[0]["duration"] == 42.5
     assert after[1]["timing"] == {"start": 0.0, "end": 2.5}
     assert after[1]["start"] == "12:00:00"
@@ -2391,3 +2393,97 @@ def test_deduplicate_observations_strips_duplicate_seeds_and_weekly_copies(tmp_p
     assert second["rows_removed"] == 0
     assert second["files_updated"] == []
     assert second["files_removed"] == []
+
+
+def test_strip_missing_audio_raw_drops_absent_and_preserves_real_audio(tmp_path: Path) -> None:
+    """`strip_missing_audio_raw` removes `raw` only when its recording is absent and refreshes possible_names."""
+    import hashlib
+
+    journal = tmp_path / "journal"
+    backdrop.write_entities_and_facets(journal)
+
+    # 1. Segment WITH real audio.flac keeps `raw` untouched.
+    present_dir = journal / "chronicle" / "20250315" / "talk" / "091000_600"
+    present_dir.mkdir(parents=True, exist_ok=True)
+    (present_dir / "audio.flac").write_bytes(b"fLaC" + b"\x00" * 1024)
+    present_text = (
+        json.dumps({"backend": "whisper", "duration": 60.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}, sort_keys=True)
+        + "\n"
+        + json.dumps({"sentence_id": 1, "speaker": "william_shakespeare", "start": "09:10:00", "text": "Good morrow."}, sort_keys=True)
+        + "\n"
+    )
+    (present_dir / "audio.jsonl").write_text(present_text, encoding="utf-8")
+
+    # 2. Segment WITHOUT audio.flac drops `raw` while keeping turn lines intact.
+    absent_dir = journal / "chronicle" / "20250329" / "talk" / "121000_600"
+    absent_dir.mkdir(parents=True, exist_ok=True)
+    absent_turn = json.dumps({"sentence_id": 1, "speaker": "joan_shakespeare", "start": "12:10:00", "text": "Pass the bread."}, sort_keys=True) + "\n"
+    (absent_dir / "audio.jsonl").write_text(
+        json.dumps({"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}, sort_keys=True) + "\n" + absent_turn,
+        encoding="utf-8",
+    )
+
+    # 3. `possible_names.json` target segment without audio.flac gets its source sha256 refreshed.
+    pn_dir = journal / "chronicle" / "20251206" / "talk" / "170500_720"
+    (pn_dir / "talents").mkdir(parents=True, exist_ok=True)
+    pn_lines = [
+        {"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"},
+        {"sentence_id": 6, "speaker": "william_shakespeare", "start": "17:06:00", "text": "Ask Humphrey for the reckoning."},
+        {"sentence_id": 10, "speaker": "william_shakespeare", "start": "17:08:00", "text": "A church hat sat on the bench."},
+    ]
+    (pn_dir / "audio.jsonl").write_text(
+        "".join(json.dumps(ln, sort_keys=True) + "\n" for ln in pn_lines),
+        encoding="utf-8",
+    )
+    (pn_dir / "talents" / "possible_names.json").write_text(json.dumps({"stale": True}) + "\n", encoding="utf-8")
+
+    first = converter.strip_missing_audio_raw(journal, SOLSTONE_REPO)
+    assert first["updated"] == 2
+    assert first["by_stream"] == {"talk": 2}
+    assert first["kept_with_raw"] == 1
+    assert first["possible_names_refreshed"] is True
+
+    assert (present_dir / "audio.jsonl").read_text(encoding="utf-8") == present_text
+    absent_after = (absent_dir / "audio.jsonl").read_text(encoding="utf-8").splitlines(keepends=True)
+    assert "raw" not in json.loads(absent_after[0])
+    assert absent_after[1] == absent_turn
+
+    pn_audio_bytes = (pn_dir / "audio.jsonl").read_bytes()
+    assert "raw" not in json.loads(pn_audio_bytes.splitlines()[0])
+    pn_sidecar = json.loads((pn_dir / "talents" / "possible_names.json").read_text(encoding="utf-8"))
+    assert pn_sidecar["source"]["sha256"] == hashlib.sha256(pn_audio_bytes).hexdigest()
+    assert len(pn_sidecar["entries"]) == 2
+
+    second = converter.strip_missing_audio_raw(journal, SOLSTONE_REPO)
+    assert second["updated"] == 0
+    assert second["kept_with_raw"] == 1
+    assert second["already_clean"] == 2
+    assert second["possible_names_refreshed"] is False
+
+
+def test_built_journal_audio_headers_match_present_recordings() -> None:
+    """Every `audio.jsonl` in `build/journal/` names `raw` iff that recording file exists on disk."""
+    import hashlib
+
+    chronicle = BACKDROP_BUILD_DIR / "chronicle"
+    if not chronicle.is_dir():
+        pytest.skip("build/journal/chronicle not built")
+
+    with_raw = 0
+    without_raw = 0
+    for audio_path in sorted(chronicle.glob("*/*/*/audio.jsonl")):
+        header = json.loads(audio_path.read_text(encoding="utf-8").splitlines()[0])
+        has_flac = (audio_path.parent / "audio.flac").is_file()
+        if has_flac:
+            assert header.get("raw") == "audio.flac", f"Missing raw header on recorded segment {audio_path}"
+            with_raw += 1
+        else:
+            assert "raw" not in header, f"Stale raw header on unrecorded segment {audio_path}"
+            without_raw += 1
+
+    assert with_raw == 299
+    assert without_raw == 776
+
+    pn_seg = chronicle / "20251206" / "talk" / "170500_720"
+    pn_sidecar = json.loads((pn_seg / "talents" / "possible_names.json").read_text(encoding="utf-8"))
+    assert pn_sidecar["source"]["sha256"] == hashlib.sha256((pn_seg / "audio.jsonl").read_bytes()).hexdigest()

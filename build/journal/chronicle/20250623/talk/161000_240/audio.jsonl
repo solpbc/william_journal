@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:10:00", "text": "Navarre is off. I am not setting a figure on a thin yard, and I will not borrow one.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "16:10:16", "text": "I added nothing. When the yard gives me nothing, I speak what is set down, and I stop.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "16:10:32", "text": "Then I have no new tick. The margin stands where it stood. Nineteen lines, and a noise like a goose.", "timing": {"end": 48.0, "start": 32.0}}

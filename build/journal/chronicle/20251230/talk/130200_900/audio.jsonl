@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:02:40", "text": "Wipe the board. A clean board is the end of dinner. I am not keeping a dish out in case of a second thought.", "timing": {"end": 430.0, "start": 40.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "13:09:10", "text": "The heel can go to the morning. I am not throwing bread because a man has left the crust. Two meals can share a loaf in this weather.", "timing": {"end": 600.0, "start": 430.0}}
 {"sentence_id": 3, "speaker": "gillis_verbeke", "start": "13:12:00", "text": "I am at the door. If your candle is late, it is your candle. The ceiling has had its feet for today.", "timing": {"end": 800.0, "start": 600.0}}

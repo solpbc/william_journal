@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:15:00", "text": "You are early, Will. Nine was the hour you set yourself. Titus is at two.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:14", "text": "Two of the clock, and I am done in the fourth act. I would rather have the last cue now than hunt it with the jaw.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "09:15:32", "text": "The last cue is the one on your roll. I did not move it. You die, the scene goes on, and the book does not wait for a man who is already off.", "timing": {"end": 52.0, "start": 32.0}}

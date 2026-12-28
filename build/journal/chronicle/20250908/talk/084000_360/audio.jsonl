@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:40:00", "text": "The loaf is a full thumb short of the notch. It was short before the knife touched it.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:40:12", "text": "It is the same notch as last week, and it is still a penny.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:40:22", "text": "She will not cut another to make the difference up. I have heard that already this morning.", "timing": {"end": 34.0, "start": 22.0}}

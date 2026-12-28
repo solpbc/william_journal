@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "22:55:00", "text": "Jig, then. My lord left it. Cittern. Boys on the burden. One verse, and no invention past the verse.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "augustine_phillips", "start": "22:55:14", "text": "Under the note, Nick. Glad is not a pitch.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "22:55:26", "text": "I am glad, though. I have the verse.", "timing": {"end": 72.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:00:00", "text": "Foot of the stair, Master Cowley. That is as far as this house allows a caller.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_cowley", "start": "09:00:12", "text": "I have today's part already learned. I came to ask which of the marked cuts is current.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:00:28", "text": "The second. I was going to tell you the reason for the second, and not the first.", "timing": {"end": 44.0, "start": 28.0}}

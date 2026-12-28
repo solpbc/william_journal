@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "16:05:00", "text": "I stopped at fifteen. I will not stand in that yard and count a sixteenth.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "16:05:10", "text": "Fifteen what, Master Garnish? If you mean laughs, fifteen is a poor afternoon, and I have not done. The slippers came after, and they would not let me go.", "timing": {"end": 26.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:05:26", "text": "Thou fed them, Will, and they ate. A holiday yard. Let it be a holiday yard.", "timing": {"end": 38.0, "start": 26.0}}

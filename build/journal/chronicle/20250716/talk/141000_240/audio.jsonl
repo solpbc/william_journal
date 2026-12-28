@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "14:10:00", "text": "The old play, at two. You are in the house. The doors are open.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:10:12", "text": "I am in it. I am not giving the afternoon a new name on the way in.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "14:10:26", "text": "Then do not. The yard is full enough to see from this step. I am not counting it for you.", "timing": {"end": 40.0, "start": 26.0}}

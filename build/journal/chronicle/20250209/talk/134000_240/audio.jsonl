@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "13:40:00", "text": "Let Fame, that all hunt after in their lyues.", "timing": {"end": 26.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "(the archer)", "start": "13:40:26", "text": "Mind the butt, master. The arrow does not know your line.", "timing": {"end": 42.0, "start": 26.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "13:40:42", "text": "I mind it. I am on the path, not on the mark.", "timing": {"end": 56.0, "start": 42.0}}

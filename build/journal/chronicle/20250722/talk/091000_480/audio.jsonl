@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:10:00", "text": "I brought ink, in case any of this is to be copied.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:10", "text": "Put the ink by, Abel. This is not a reading.", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:10:22", "text": "Not a reading. Then what are we doing with a morning?", "timing": {"end": 34.0, "start": 22.0}}

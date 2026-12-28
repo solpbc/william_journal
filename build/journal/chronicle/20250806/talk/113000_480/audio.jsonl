@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "11:30:00", "text": "Chalk at the head of the board. Pence in the right-hand column, where they cannot run into the shillings.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "susanna_shakespeare", "start": "11:30:16", "text": "I keep the pence on the right already. The dozen is what tangles, when a thing is counted by the dozen and then said in shillings.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:30:34", "text": "Turn every dozen into shillings before thou addest a line. Twelve at fourpence is four shillings. Write the four shillings. Wipe the twelve out of thy head.", "timing": {"end": 54.0, "start": 34.0}}

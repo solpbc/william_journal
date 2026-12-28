@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "12:35:00", "text": "Pork, if you are staying. The ordinary is on the board.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_pope", "start": "12:35:08", "text": "Pork. I am staying.", "timing": {"end": 14.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "hired_men", "start": "12:35:14", "text": "Ralph Raye. I brought the Rose with the dinner, because you will ask before the plates are down.", "timing": {"end": 28.0, "start": 14.0}}

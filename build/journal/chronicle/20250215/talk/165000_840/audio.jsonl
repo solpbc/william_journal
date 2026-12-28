@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "Item. The gentlemen are done. This is a reckoning, not a hope. Your share, William, is twenty-two shillings.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:16", "text": "Twenty-two. Say the pile, so I do not love the wrong coins.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:50:30", "text": "Twenty-two shillings. A pound and two shillings, in silver. I am not rounding it up to please the room, and I am not paying the gown out of it.", "timing": {"end": 50.0, "start": 30.0}}

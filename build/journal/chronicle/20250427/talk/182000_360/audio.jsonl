@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:20:00", "text": "You had a brother on my stair and you did not bring him to the board. I count a mouth that sits.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:20:14", "text": "He would not stay. The shop wanted him. You have lost nothing that was yours.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "18:20:28", "text": "Then sit. The board is threepence, and the loaf is against the notch.", "timing": {"end": 40.0, "start": 28.0}}

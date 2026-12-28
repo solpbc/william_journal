@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "nick_sorrell", "start": "09:00:00", "text": "The orchard, sir. His last word and my first come too close. I have gone in a breath early twice. I would have a clearer lead, if the book can spare it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "09:00:16", "text": "It went, Will. The yard wept. A boy who is forgiven does not need a new cue on Monday.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:00:30", "text": "He needs it because it went. I have seen a fraction of doubt spread through a scene like a crack through a pane, and the orchard is all pane.", "timing": {"end": 48.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:30:08", "text": "Both heels. Every man. New hose for the whole company, out of the stock, and I will see them on you before I see them in a basket.", "timing": {"end": 22.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:30:22", "text": "Both of mine, John. They are whole.", "timing": {"end": 30.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "09:30:30", "text": "Twenty-six shillings. Out of the stock, not out of a triumph. Turn.", "timing": {"end": 42.0, "start": 30.0}}

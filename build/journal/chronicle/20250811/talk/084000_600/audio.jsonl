@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "08:40:00", "text": "Joan has the bread on. If thou art going to be useful, be useful before the children find thee.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:40:12", "text": "I am considering Tuesday. That is a kind of use.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "joan_shakespeare", "start": "08:40:22", "text": "Tuesday is twelve men and a frame, brother, and thou art not one of the twelve until seven of the clock. The children are mine till then. I will not have them delivered back with a play in them.", "timing": {"end": 40.0, "start": 22.0}}

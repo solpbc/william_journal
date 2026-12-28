@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "12:30:00", "text": "It wants a finger, mistress.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "12:30:08", "text": "Then it wants a finger, and the fish is threepence, and I am not arguing with a loaf. Sit.", "timing": {"end": 20.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:30:20", "text": "Threepence. Here.", "timing": {"end": 28.0, "start": 20.0}}

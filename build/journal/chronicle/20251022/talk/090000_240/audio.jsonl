@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "humphrey_larkham", "start": "09:00:00", "text": "I have them out, Master Shakespeare. I would not begin the showing until John is through the door. He is in the yard, and he is not counting anything I can see.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:00:16", "text": "Leave them out. I can see three, and I will not start until John is in the room.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:00:32", "text": "I could have the new mouthful in me before he has his foot on the boards. My ear is awake. It has been awake since I woke.", "timing": {"end": 48.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:10:00", "text": "The boxes are broken, and the snow kept some of the yard at home. Item, we count what came, not what the weather owed us. Margery, your box first, since you will stand over it anyway.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "margery_pell", "start": "17:10:18", "text": "Count it. I am right to the penny. If you find me out, I will say so. You will be tired before I am wrong.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "17:10:36", "text": "Right, to the penny. I say it once. The week, with Thursday in it, comes to thirty shillings a share. Best since Christmas. I am not going to say the sentence twice to make it feel larger.", "timing": {"end": 54.0, "start": 36.0}}

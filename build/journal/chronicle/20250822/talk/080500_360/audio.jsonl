@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:05:00", "text": "The basket. Your hands will be free once the pack is down. In with it, before you tell me a road.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:05:14", "text": "The pack is down. The basket is in. Good morning, Mistress.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "08:05:24", "text": "Good morning is a word. The washing is a fact. Your letters are on the shelf, under Gib. He has kept that shelf, and I will not swear the count of the days.", "timing": {"end": 40.0, "start": 24.0}}

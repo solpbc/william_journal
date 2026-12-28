@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(first_student)", "start": "16:50:12", "text": "We brought a pottle, because the play is done and a story goes better with wine than without.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "16:50:28", "text": "Come as far as the door, masters, and pour it. The last time we saw your hall, a man could not lift his elbow.", "timing": {"end": 44.0, "start": 28.0}}
 {"sentence_id": 3, "speaker": "(second_student)", "start": "16:50:44", "text": "The hall was so thronged the dancing was ruined before any of you were thought of. The Templars' ambassador left in dudgeon.", "timing": {"end": 62.0, "start": 44.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "18:00:00", "text": "Anne. The hay is in, and light. The barley stands short. The house is busy with all of it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_hobbins", "start": "18:00:16", "text": "Light hay is a true sentence to carry. I saw the fields from the road. I am not adding to her.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "18:00:32", "text": "Hamnet has found a jay's feather by the Guild Pits, and he will not say where.", "timing": {"end": 46.0, "start": 32.0}}

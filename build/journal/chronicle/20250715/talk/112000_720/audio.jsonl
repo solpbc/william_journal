@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "11:20:00", "text": "Sixpence, the same as it was. Sit. The mutton is smaller. I am not apologising to a coin.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:20:14", "text": "Sixpence is sixpence. The plate can shrink. I have two sheets since Saturday.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "11:20:28", "text": "Then read. If I am to speak it, I want to have heard it before a yard does.", "timing": {"end": 42.0, "start": 28.0}}

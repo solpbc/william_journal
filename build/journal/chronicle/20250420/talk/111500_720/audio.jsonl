@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:15:00", "text": "Sit. The beef has been in the pot since before the first collect, and I am not carrying it up the stair.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:15:12", "text": "I am sat, Mistress. Threepence for the board.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "11:15:22", "text": "Threepence is threepence, Easter or not. The day does not pay your dinner.", "timing": {"end": 44.0, "start": 22.0}}

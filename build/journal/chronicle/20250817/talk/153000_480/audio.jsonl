@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edmund_shakespeare", "start": "15:30:00", "text": "If I am not to come, you can at least hear me say it as they say it.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:30:12", "text": "You are not to come. You may say two lines, and then you are back at the shop.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "edmund_shakespeare", "start": "15:30:24", "text": "With loues light wings did I orepearch these walls\u2014", "timing": {"end": 32.0, "start": 24.0}}

@@ -45,6 +45,7 @@ if __package__ in (None, ""):
         judge_weekly_reflection,
         validate_stream_record,
     )
+    from lived_in import POSSIBLE_NAMES, install_possible_names  # type: ignore[import-not-found]
     from stamp import stamp_journal_tree  # type: ignore[import-not-found]
     from world_data import (  # type: ignore[import-not-found]
         CANON_CAST,
@@ -74,6 +75,7 @@ else:
         judge_weekly_reflection,
         validate_stream_record,
     )
+    from .lived_in import POSSIBLE_NAMES, install_possible_names
     from .stamp import stamp_journal_tree
     from .world_data import CANON_CAST, CANON_PLACES, FACET_DEFINITIONS, FACET_EXTRA_ENTITIES
 
@@ -1810,7 +1812,6 @@ def _write_segment_files(
                 "duration": float(seg.duration_sec),
                 "model": "large-v3",
                 "observer": seg.stream_name,
-                "raw": "audio.flac",
             }
         ]
         speaker_labels: list[dict[str, Any]] = []
@@ -1855,6 +1856,7 @@ def _write_segment_files(
             flac_path = seg_dir / AUDIO_FLAC
             flac_path.write_bytes(audio_bytes)
             written_paths.append(flac_path)
+            audio_lines[0]["raw"] = AUDIO_FLAC
             seg_rel = f"{seg.day_key}/{seg.stream_name}/{seg.segment_key}"
             timing_overlay = kept_timings
             if timing_overlay is None or len(timing_overlay.get("turns") or {}) != len(effective_lines):
@@ -2907,6 +2909,80 @@ def _write_week_outputs(
             write_facet_link_entity_json(journal_dir, facet_name, ent, last_seen_index)
 
 
+def strip_missing_audio_raw(
+    journal_dir: Path,
+    solstone_repo: Path | None = None,
+) -> dict[str, Any]:
+    """Drop `raw` from `audio.jsonl` headers whose named recording is absent on disk.
+
+    Segments that actually have their `raw` audio file keep the header field
+    unchanged. Refreshes `talents/possible_names.json` digests when an affected
+    segment has one, and re-stamps extract mtimes strictly before health receipts.
+    """
+    chronicle_root = journal_dir / "chronicle"
+    repo = solstone_repo if solstone_repo is not None else DEFAULT_SOLSTONE_REPO
+    registry = ContractRegistry(repo) if (repo / "core" / "payload" / "solstone" / "talent" / "journal" / "contract" / "bundle.json").is_file() else None
+
+    possible_name_targets = {(day, segment) for day, segment, *_ in POSSIBLE_NAMES}
+    updated = 0
+    kept_with_raw = 0
+    already_clean = 0
+    by_stream: dict[str, int] = {}
+    refresh_possible_names = False
+
+    if chronicle_root.is_dir():
+        for audio_path in sorted(chronicle_root.glob("*/*/*/audio.jsonl")):
+            seg_dir = audio_path.parent
+            stream_name = seg_dir.parent.name
+            day_key = seg_dir.parent.parent.name
+            raw_lines = audio_path.read_text(encoding="utf-8").splitlines(keepends=True)
+            if not raw_lines:
+                continue
+            header = json.loads(raw_lines[0])
+            raw_name = header.get("raw")
+            if not isinstance(raw_name, str) or not raw_name:
+                already_clean += 1
+                continue
+            if (seg_dir / raw_name).is_file():
+                kept_with_raw += 1
+                continue
+
+            header.pop("raw", None)
+            if registry is not None:
+                parsed_lines = [header] + [
+                    json.loads(line) for line in raw_lines[1:] if line.strip()
+                ]
+                registry.validate_headered_jsonl(
+                    "audio-jsonl",
+                    parsed_lines,
+                    f"{day_key}/{stream_name}/{seg_dir.name}/audio.jsonl",
+                )
+            new_text = json.dumps(header, sort_keys=True) + "\n" + "".join(raw_lines[1:])
+            audio_path.write_text(new_text, encoding="utf-8")
+            updated += 1
+            by_stream[stream_name] = by_stream.get(stream_name, 0) + 1
+            if (
+                stream_name == "talk"
+                and (day_key, seg_dir.name) in possible_name_targets
+                and (seg_dir / "talents" / "possible_names.json").is_file()
+            ):
+                refresh_possible_names = True
+
+    if refresh_possible_names:
+        install_possible_names(journal_dir)
+
+    stamped = stamp_journal_tree(journal_dir) if updated > 0 else None
+    return {
+        "journal": str(journal_dir),
+        "updated": updated,
+        "by_stream": dict(sorted(by_stream.items())),
+        "kept_with_raw": kept_with_raw,
+        "already_clean": already_clean,
+        "possible_names_refreshed": refresh_possible_names,
+        "stamped": stamped,
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Convert FORMAT.md content files into a William journal tree.")
     parser.add_argument(
@@ -2955,6 +3031,11 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="Path to solstone-journal repository for schema validation.",
     )
+    parser.add_argument(
+        "--strip-missing-audio-raw",
+        action="store_true",
+        help="Drop header `raw` from audio.jsonl files whose named audio file is absent on disk, then re-stamp.",
+    )
     args = parser.parse_args(argv)
     journal_dir = (
         args.journal
@@ -2963,6 +3044,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     dayplan_md = args.dayplan
     solstone_repo = args.solstone_repo if args.solstone_repo is not None else DEFAULT_SOLSTONE_REPO
+
+    if args.strip_missing_audio_raw:
+        print(json.dumps(strip_missing_audio_raw(journal_dir, solstone_repo), indent=2))
+        return 0
 
     backdrop_summary: dict[str, Any] | None = None
     if args.with_backdrop or not (journal_dir / "config" / "journal.json").is_file():

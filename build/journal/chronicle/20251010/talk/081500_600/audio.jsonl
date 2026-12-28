@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "barnaby_yaxley", "start": "08:15:00", "text": "Sit by the window, sir. The light is kinder to a villain than a candle is. Open.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:15:14", "text": "The cloves have stopped answering. The left side of my face has belonged to someone else since the night before last.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:15:22", "text": "The left. Chewing has been the right side's work since the ninth of September.", "timing": {"end": 30.0, "start": 22.0}}

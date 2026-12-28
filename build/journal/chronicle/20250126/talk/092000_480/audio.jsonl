@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:20:00", "text": "We shall be brief, brethren.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "09:20:16", "text": "Sit straight. Sir John is three rows ahead. He has not turned.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:20:28", "text": "I am sat, Mistress.", "timing": {"end": 58.0, "start": 28.0}}

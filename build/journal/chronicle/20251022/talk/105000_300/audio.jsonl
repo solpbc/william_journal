@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "10:50:20", "text": "You are early for a man who was sent to paper. Wipe your feet. She is not in the passage, and I am not a report.", "timing": {"end": 80.0, "start": 20.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:51:20", "text": "No report. The morning agreed with itself. That is all the passage is getting. I want the stair.", "timing": {"end": 150.0, "start": 80.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "10:52:30", "text": "The stair is empty. He moved. I will not tell you where until you have promised not to make a rescue of a cat on a book.", "timing": {"end": 220.0, "start": 150.0}}

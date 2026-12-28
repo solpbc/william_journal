@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "09:45:00", "text": "The book is licensed and the parts are not out. I want the feast before anyone learns a line of it.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:45:12", "text": "Then take the feast, and nothing else. The rolls stay with Garnish.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "09:45:24", "text": "Two measures. A pavan, Italian, and in a minor key, and I stop. Listen for the count, not for a song.", "timing": {"end": 52.0, "start": 24.0}}

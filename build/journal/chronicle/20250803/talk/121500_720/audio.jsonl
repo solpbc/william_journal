@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "12:15:00", "text": "The door is shut, the board is full, and the church air is on your sleeves. How went the pulpit?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "judith_shakespeare", "start": "12:15:14", "text": "Twice in fourteen months the Lord has laid His hand on this town.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "judith_shakespeare", "start": "12:15:26", "text": "You turn God's barley into drink, and you steep it on the Sabbath, and you dry it on the Sabbath.", "timing": {"end": 42.0, "start": 26.0}}

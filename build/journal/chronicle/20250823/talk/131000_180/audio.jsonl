@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:10:00", "text": "Eat. The morning has had enough of your pen, and the house dines when I say it dines.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:10:12", "text": "I am eating. The page can wait upstairs.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "13:10:22", "text": "The fair is cried for tomorrow, sir. Mistress says fairings are not a dinner.", "timing": {"end": 34.0, "start": 22.0}}

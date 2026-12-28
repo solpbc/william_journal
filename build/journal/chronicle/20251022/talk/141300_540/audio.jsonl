@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 540.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 540.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "14:13:30", "text": "I have read it. The title is the title. I am back on this side of the door, which is where I mean to stay until I am wanted.", "timing": {"end": 120.0, "start": 30.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "14:15:00", "text": "Stay, then. The flag is up. The ground is already eating nuts. None of that is your business until a cue says it is.", "timing": {"end": 220.0, "start": 120.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "14:16:40", "text": "The tireman has his pot. He can have you when I am done counting coats. A bare face on my stair is still a bare face. Keep it.", "timing": {"end": 320.0, "start": 220.0}}

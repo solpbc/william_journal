@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "06:30:08", "text": "Fresh water, sir.", "timing": {"end": 14.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "06:30:14", "text": "Stay a moment. A girl at a window at night, and a boy below in the dark, whose house is at war with hers. She says his name is no part of him. A rose would smell the same called anything.", "timing": {"end": 36.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "06:30:36", "text": "But it wouldn't *sell* the same. Not if you cried them in Cheap for stinkweed.", "timing": {"end": 48.0, "start": 36.0}}

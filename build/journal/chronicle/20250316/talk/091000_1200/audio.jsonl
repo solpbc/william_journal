@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:10:00", "text": "Keep to the flags, Master Shakespeare. The kennel is running, and your shoes are not a boat.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:10", "text": "I am behind you. The flags are as wet as the kennel.", "timing": {"end": 18.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "09:10:18", "text": "The cloak is dragging, mistress. I have the hem.", "timing": {"end": 26.0, "start": 18.0}}

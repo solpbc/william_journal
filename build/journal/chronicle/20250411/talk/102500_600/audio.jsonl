@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "10:25:00", "text": "Mine ends satis. I have looked twice. The word is the Latin, and the Latin is what I was given.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_cowley", "start": "10:25:12", "text": "Mine ends on a word I can almost hear, and then it thinks better of it and goes back into the tag. Two copies. One cue. I would like to be told which man I am.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "10:25:28", "text": "You have learned them wrong. Both of you. A cue is a cue. If the copies differ, the difference is in the learning, not in my hand.", "timing": {"end": 42.0, "start": 28.0}}

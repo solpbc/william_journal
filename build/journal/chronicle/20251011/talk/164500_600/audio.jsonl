@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:45:00", "text": "Thirty-eight shillings, Will. Your share, after Titus. I have it on the sheet. I am not rounding it to look like last week.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:45:18", "text": "Thirty-eight. Last week was forty-five. I am not asking you for a tale about the difference, and I am not ruling a total under it.", "timing": {"end": 38.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "16:45:38", "text": "You were in it today. The old Roman, off in the fourth. I saw you come off. This is the reckoning after the play.", "timing": {"end": 56.0, "start": 38.0}}

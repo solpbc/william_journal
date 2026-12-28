@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "10:15:00", "text": "I am going round by the baker's first. Meet me by the new frames, and keep out of the lime.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:15:14", "text": "We will keep to the dry side. Thy grandfather's word has bought thee a morning, Hamnet. The sword may cross the lane, and it comes home.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "hamnet_shakespeare", "start": "10:15:28", "text": "Mensa, mensae, mensam. Look, Judith, I can say the whole table walking backward to the corner.", "timing": {"end": 40.0, "start": 28.0}}

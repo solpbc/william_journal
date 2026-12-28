@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:15:00", "text": "The property hand has gone missing again. It must be a bladder till Saturday.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:14", "text": "Then it is a bladder till Saturday. I am not naming the man who lost it, and I am not naming the Roman I play.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "09:15:30", "text": "A bladder will serve the afternoon. Ten shillings apiece is after the play, not at this rehearsal. Do not open the book now.", "timing": {"end": 46.0, "start": 30.0}}

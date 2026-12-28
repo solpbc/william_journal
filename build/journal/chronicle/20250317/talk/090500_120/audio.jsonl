@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "09:05:00", "text": "Take it before I lean on it. The paint is gone off the hilt.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:08", "text": "Let me see. A lath sword, and worn to the grain.", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:05:16", "text": "It killed four Richmonds. Tell the boy.", "timing": {"end": 24.0, "start": 16.0}}

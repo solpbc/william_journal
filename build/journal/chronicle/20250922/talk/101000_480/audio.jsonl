@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "10:10:00", "text": "Sweet Master Shakespeare. And a scarf on the sweet tooth. I said it would be daily. Sunday was church. Monday is mine.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:10:16", "text": "You have your day, Will. The scarf is the jaw, not a property. I am here by ten, as I meant to be.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "10:10:34", "text": "By ten. Good. Navarre at two. The book is the book. I do not need Raleigh in it, whatever the river is selling.", "timing": {"end": 52.0, "start": 34.0}}

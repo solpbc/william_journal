@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(a prentice)", "start": "10:35:00", "text": "On Monday, at Richmond. The Queen showed my lord of Essex a book. Printed over sea. His own name at the front of it, for patron.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "(a lawyer)", "start": "10:35:12", "text": "He came out wan and pale. He has kept his chamber since. That is three tellings before eleven, and not one of them has seen the book.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "(a third man)", "start": "10:35:24", "text": "It reckons up how kings have been put by. With examples. The middle aisle says so, and the middle aisle has not a leaf of it.", "timing": {"end": 36.0, "start": 24.0}}

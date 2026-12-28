@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the tapster)", "start": "12:30:00", "text": "Master, it was this morning, and the street is full of the telling of it\u2014", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "12:30:10", "text": "Not in my kitchen. You may stand on the mat. You may not bring the manner of it up the stair.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "(the tapster)", "start": "12:30:24", "text": "I only came because a man should hear it from a mouth, and not from a shout in a lane.", "timing": {"end": 36.0, "start": 24.0}}

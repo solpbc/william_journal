@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "joan_shakespeare", "start": "07:40:00", "text": "The house has been at work this hour. Thou hast come down in time to be praised for nothing.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:40:14", "text": "Then praise me for nothing, and I will get out from under it.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "07:40:26", "text": "The bench is as thou left it. I looked, and I did not touch it. Go and do the same, and then come to the bread.", "timing": {"end": 42.0, "start": 26.0}}

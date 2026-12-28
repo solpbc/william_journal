@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:10:00", "text": "The loaf is a penny. It is a full thumb short of the notch. I am not cutting another.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:10:14", "text": "Measure the loaf. I am not the loaf.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "13:10:24", "text": "Mark me. Eat. The reckoning is at five. A penny is the whole of the business on this board.", "timing": {"end": 40.0, "start": 24.0}}

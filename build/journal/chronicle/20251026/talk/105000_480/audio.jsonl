@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "10:50:00", "text": "Morning prayer is done. I am not coming in to make a second glass of a Sunday.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "10:50:12", "text": "The loaf is a penny, and it is a full thumb short of the notch, and I am not opening that argument on the porch.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "10:50:26", "text": "A penny, and a thumb. I will not argue a thumb.", "timing": {"end": 36.0, "start": 26.0}}

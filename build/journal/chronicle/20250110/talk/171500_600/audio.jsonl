@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "17:15:08", "text": "I came down for a roll in Garnish's basket. I did not know the parlour was a fitting.", "timing": {"end": 22.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "edith_kettlewood", "start": "17:15:22", "text": "The basket can wait. The doublet cannot. Autumn's work, Master Shakespeare. The sleeve is mended. The account is not.", "timing": {"end": 40.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:15:40", "text": "The seam is finer than the old one. You have made the rent disappear. I would have said so even if you had come only to show it.", "timing": {"end": 56.0, "start": 40.0}}

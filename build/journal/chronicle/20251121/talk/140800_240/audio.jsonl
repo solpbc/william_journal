@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "14:08:00", "text": "On Saturday night, at the door, I had Friday as the Shrew and Saturday as Two Gentlemen. The leaf has the two days the other way.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:08:18", "text": "Say the leaf, then. I will not play a memory against a paper.", "timing": {"end": 32.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "14:08:32", "text": "Today is Two Gentlemen. You are in it. Tomorrow is the Shrew. You are in it. I am not giving you a part's name the leaf has not required me to say.", "timing": {"end": 52.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(a tailor, shifting his bundle)", "start": "09:10:00", "text": "They are still at the quills. I have been a bundle in this passage since the hour.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "(a trumpeter)", "start": "09:10:10", "text": "We were here before you. We shall be here after you. Hold the case still.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "(the other trumpeter)", "start": "09:10:20", "text": "A clerk hears a trumpet through a door, and then he trims another quill. Leave it shut.", "timing": {"end": 30.0, "start": 20.0}}

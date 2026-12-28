@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:10:00", "text": "The moon is new, if the almanac is to be believed, and the almanac has been right about the fast often enough that I will believe it about the sky. Sit. The loaf first. Then the price.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "09:10:22", "text": "Short by a finger. A penny beside it. The stool did not rock when I set the board down, which is a new trick, and I am taking the credit unless the joiner wants it.", "timing": {"end": 44.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:10:44", "text": "The joiner may have the credit. I will have the breakfast. Threepence. A finger short. The moon can be new without the kitchen becoming a different country.", "timing": {"end": 64.0, "start": 44.0}}

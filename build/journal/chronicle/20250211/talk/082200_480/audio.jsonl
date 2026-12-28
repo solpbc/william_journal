@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "08:22:00", "text": "A penny, Davy. I am for Paul's Wharf when the news is done. I am not buying a longer fare.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "davy_gannet", "start": "08:22:16", "text": "A penny it is. Raleigh's gone for gold, the Spaniard's in Kent, and it'll rain.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:22:34", "text": "Gone. You are sure of gone.", "timing": {"end": 46.0, "start": 34.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "09:10:12", "text": "A year to the day. Tonight is the old play, once. I am not playing it twice to improve it.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 2, "speaker": "george_bryan", "start": "09:10:26", "text": "Morning prayer has kept its place. The night is the command, and it is the one Sunday. I am not adding a gloss for the room.", "timing": {"end": 40.0, "start": 26.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "09:10:40", "text": "At Greenwich last Christmas there was a dog, and if I were allowed the length of him.", "timing": {"end": 52.0, "start": 40.0}}

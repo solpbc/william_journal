@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "16:20:00", "text": "Thou art out of it. Dead by the third, and the gown off by four, and the yard did not thin for the want of thee.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:16", "text": "That is the side. I am not giving it a name on the way home. The scarf goes on, and the book can keep the title.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "16:20:34", "text": "Sweet Master Shakespeare, out of a gown and into a scarf. There is a whole jig in the distance between the two, and I am not offered it.", "timing": {"end": 52.0, "start": 34.0}}

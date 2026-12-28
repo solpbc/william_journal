@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "12:22:00", "text": "The end, as I said. If it defeats you, the broth is in the cup and I will not tell the street.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:22:12", "text": "It does not defeat me. Let me eat it before someone makes a proverb of an end piece.", "timing": {"end": 36.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:22:36", "text": "There. Both sides. I have seen what I came to see. You may now be a man at a table, which is a duller role and a better one.", "timing": {"end": 50.0, "start": 36.0}}

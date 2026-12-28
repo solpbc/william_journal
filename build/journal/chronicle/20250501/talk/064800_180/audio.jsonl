@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "06:48:00", "text": "You are abroad with the parish. I am abroad because a child is dancing as if the ground were a debt.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "06:48:14", "text": "Let her dance. It is May Day.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "(a girl with a green bough)", "start": "06:48:22", "text": "Again.", "timing": {"end": 28.0, "start": 22.0}}

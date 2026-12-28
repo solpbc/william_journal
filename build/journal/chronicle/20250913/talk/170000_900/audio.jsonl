@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:00:00", "text": "The door is shut. The boys are gone home. Cuthbert, once more, and slow enough that a clerk and a mayor can be told apart.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "cuthbert_burbage", "start": "17:00:14", "text": "A letter from my Lord Mayor to the lords of the Council. A friend had it under his eye this morning at the Guildhall, by ear from the clerk who read it over. Take it for hearsay.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "cuthbert_burbage", "start": "17:00:30", "text": "It's against plays. It names the Bankside. It speaks of the late stir and mutinous attempt, and lays that at the playhouse door. And it prays their lordships to write to the justices of Surrey to put the plays down.", "timing": {"end": 48.0, "start": 30.0}}

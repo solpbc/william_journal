@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "17:35:00", "text": "That's a jackdaw on my sign, Master Shakespeare, not a crow. A crow would never give credit. Dinner is sixpence, and the settle is free.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "17:35:18", "text": "Ale, Agnes, and the sixpence. We have been at it all afternoon, and I am thirsty.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "17:35:34", "text": "Six-and-thirty on the share. Say it once, and then let it be. The Rose had a second Hercules new yesterday. I am gloomy about giants.", "timing": {"end": 54.0, "start": 34.0}}

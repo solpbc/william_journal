@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:30:00", "text": "Step out of the kennel, Master Shakespeare, or you will carry half the close onto the flags.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:30:08", "text": "The frost is out of the stones, Mistress, and the mud is very willing.", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "09:30:16", "text": "Willing or no, it stays outside the porch. Gillis, pull your cloak about your throat. That east wind comes straight off the ditch.", "timing": {"end": 26.0, "start": 16.0}}

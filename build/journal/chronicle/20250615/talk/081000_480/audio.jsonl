@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:10:00", "text": "Sit. The loaf is on the board. It is still a thumb short of the notch, and it is still a penny.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "08:10:14", "text": "I set it there as you said, mistress. The notch has not moved.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:10:26", "text": "A full thumb, and a penny. That is yesterday's loaf still telling the truth.", "timing": {"end": 38.0, "start": 26.0}}

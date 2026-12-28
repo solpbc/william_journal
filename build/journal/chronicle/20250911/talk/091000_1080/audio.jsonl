@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1080.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1080.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "09:10:00", "text": "From the shore. He is home from Ireland, and the power is gone, and I will not whisper a king.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "augustine_phillips", "start": "09:10:14", "text": "You are fighting me, Richard. Bolingbroke is not a man you shout down. This scene is not a quarrel you can win.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:10:28", "text": "I will not have the roll in my hand. And I will not have Garnish in my ear.", "timing": {"end": 40.0, "start": 28.0}}

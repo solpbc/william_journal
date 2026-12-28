@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "mary_shakespeare", "start": "09:40:00", "text": "Who mends thy shirts in London?", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:40:10", "text": "A woman at the lodging, when I ask her. Often I do not ask.", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "mary_shakespeare", "start": "09:40:22", "text": "Then they are not mended. Thy right forefinger is dyed. Thy father's were dyed with alum the same.", "timing": {"end": 36.0, "start": 22.0}}

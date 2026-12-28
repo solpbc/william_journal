@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "17:00:00", "text": "Dick, thou wilt hear it from me or from the next bench, and I had rather it were from me. A Cambridge man has put two words by my name.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "17:00:18", "text": "Two words. For the king, or for the poems thou art always being told are the better half of thee?", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:00:34", "text": "Field says for the poems. Not for a king in Shoreditch, and not for a boy under a wall.", "timing": {"end": 48.0, "start": 34.0}}

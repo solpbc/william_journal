@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "12:05:00", "text": "Six horses, Master Shakespeare, and a pair of hose from your mother. Thick knitted worsted. They have had a dryish ride of it.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:05:12", "text": "The hose stay with me. I am not sending them back the day they come. I have four lines for you, and twopence.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "12:05:26", "text": "Twopence the letter. Tell me the sense, in case the paper takes wet between here and the bridge. I can carry a letter. I cannot invent a day that is not written.", "timing": {"end": 42.0, "start": 26.0}}

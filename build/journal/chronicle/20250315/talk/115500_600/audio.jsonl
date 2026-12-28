@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "11:55:00", "text": "Seven yards. Peach-coloured velvet, in grain. I have said it, and I will say it until it is written.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "11:55:12", "text": "I have heard seven yards. I have not heard a week in which the stock can buy them.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "11:55:22", "text": "The stock has just taken a part. Let the part look like a king.", "timing": {"end": 32.0, "start": 22.0}}

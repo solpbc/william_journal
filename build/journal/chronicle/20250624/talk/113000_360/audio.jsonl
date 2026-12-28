@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:30:00", "text": "Twenty shillings on the board. Count them, and then count them again. It is before noon, and I will have it before noon.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:30:18", "text": "Once. And twice. Twenty shillings.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "11:30:30", "text": "I am writing you the receipt in my late husband's law-hand. You may look at the hand if you do not trust the total. You may not correct the hand.", "timing": {"end": 48.0, "start": 30.0}}

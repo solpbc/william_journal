@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "16:20:00", "text": "Both cloaks. He said you said both. The king is done.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:10", "text": "I hear you, Master Burbage. I do not hear a price.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "16:20:20", "text": "Six fingers is not a price. A dry room is not a price. I was told there is nothing to speak of. I am speaking of it by standing in the yard.", "timing": {"end": 36.0, "start": 20.0}}

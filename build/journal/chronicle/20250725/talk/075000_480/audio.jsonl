@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_field", "start": "07:50:00", "text": "Thou art early, even for St James. Come up.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:50:12", "text": "The shoes would not wait on the feast. Both of them new-soled, and a heel-piece. Ninepence, in Bishopsgate Street.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "jacqueline_field", "start": "07:50:28", "text": "Set the parcel on the table before you tell the rest. The cloth is clean.", "timing": {"end": 40.0, "start": 28.0}}

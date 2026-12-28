@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "12:15:00", "text": "Here is the twist of cloves, Master Shakespeare. Two pence, as you gave me on the stair. The boy weighed them with a thumb on the beam till I bade him take it off.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:15:18", "text": "Thank you, Alse. Lay them by the trencher. I will enter the two pence when the week is reckoned, and I will not enter it twice.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:15:36", "text": "Two pence for dry buds, and three candlesticks down from your chamber with the wicks drowned. I have eyes, Master Shakespeare. I can count to three without chalk. I am not spending the count on a man who has not slept. You will hear it when you can hear.", "timing": {"end": 62.0, "start": 36.0}}

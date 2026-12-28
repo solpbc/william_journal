@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1500.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "21:30:08", "text": "That is not St Helen's. That is off toward the Hill, and it is under half a mile.", "timing": {"end": 18.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "(a boy)", "start": "21:30:18", "text": "A thousand of them on Tower Hill. Warders with them. Shut your doors.", "timing": {"end": 28.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "21:30:28", "text": "Alse. Up. You will sleep in my chamber tonight, and you will not argue it from the street.", "timing": {"end": 38.0, "start": 28.0}}

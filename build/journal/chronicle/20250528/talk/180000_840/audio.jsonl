@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:00:00", "text": "The parish clerk was here before you, with a paper from Crosby Place. Master Thwaite is to read it on Sunday next. No blue starch in ruffs. I had it by heart before the spoons were down.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:00:18", "text": "You have the Mayor's mind in the house before the pottage. Has he found the root of the dearth, and is it in our collars?", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "18:00:34", "text": "Starch is good wheat boiled to vanity, and blue is vanity dyed.", "timing": {"end": 46.0, "start": 34.0}}

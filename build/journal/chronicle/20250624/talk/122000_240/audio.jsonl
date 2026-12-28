@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:20:00", "text": "The loaf looks smaller than winter's. It is still a penny, and it is still a thumb short of the notch. Cut it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "gillis_verbeke", "start": "12:20:16", "text": "Memory makes bread bigger.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:20:28", "text": "Memory may. Cutting does not. I am cutting it four ways.", "timing": {"end": 42.0, "start": 28.0}}

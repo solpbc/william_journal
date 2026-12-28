@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the carpenter)", "start": "08:40:00", "text": "Second rope. The long bay. Foot-men to the post. She is heavier than her sister.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_shakespeare", "start": "08:40:12", "text": "I have the foot. You have it with me.", "timing": {"end": 20.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:40:20", "text": "With you.", "timing": {"end": 26.0, "start": 20.0}}

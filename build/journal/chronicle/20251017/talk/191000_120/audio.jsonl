@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "19:10:00", "text": "A great man is dead, from the sound of you on the stair. Did he make a good end?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:10:14", "text": "I was told he died this day at the Savoy. I was not told the manner of the end.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "19:10:28", "text": "Then the manner is not yours to invent at my table.", "timing": {"end": 38.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:00:00", "text": "Sit. The loaf is a finger and a half short, and it is still a penny. I am measuring it because Easter is over.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "12:00:14", "text": "I have not put a thumb on it, mistress.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:00:22", "text": "A finger and a half, and not a thumb. I will not hear it called worse than it is.", "timing": {"end": 34.0, "start": 22.0}}

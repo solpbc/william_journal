@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "mary_shakespeare", "start": "11:10:00", "text": "It is good you came at Lent and not only wrote it.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:10:14", "text": "I said Friday in a letter, and then I came.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "mary_shakespeare", "start": "11:10:26", "text": "I have said the one thing. I will not say it twice.", "timing": {"end": 38.0, "start": 26.0}}

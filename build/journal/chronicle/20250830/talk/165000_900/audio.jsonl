@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "Here is the first share since July on the cloth. Count your own: six-and-twenty shillings to each man.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_pope", "start": "16:50:14", "text": "Six-and-twenty. I have not heard that clink since the house went dark.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "16:50:26", "text": "Six-and-twenty shillings. Count mine twice, John, so I know the dark weeks are over.", "timing": {"end": 40.0, "start": 26.0}}

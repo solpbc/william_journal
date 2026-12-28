@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "I am not ruling a line under this week. The court is not played.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:10", "text": "Three nights are looked for at Richmond. They are not received. I will not write them as if the bag had them.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "16:50:24", "text": "The afternoon was the fourth time. A yard will want that written, even if a court has not paid it.", "timing": {"end": 36.0, "start": 24.0}}

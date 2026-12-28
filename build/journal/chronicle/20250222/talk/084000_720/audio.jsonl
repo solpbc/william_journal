@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:40:00", "text": "Snow on the sill, and the pot is hot. Sit while you are still a man who has not gone out. Two of the clock was yesterday's hour, and I suppose today is the same kind of day.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:40:18", "text": "Today is the other play. Two of the clock. The snow can thin a yard. It does not change the hour.", "timing": {"end": 32.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:40:32", "text": "Shall I put your boots to the fire, sir? The lane is white at the edges. I have not been out in it.", "timing": {"end": 46.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hamnet_shakespeare", "start": "14:32:00", "text": "Make mine first. Judith will sing hers away down the current and then say it won.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:32:12", "text": "Three of them, one each, and the knife is your grandfather's, so lose it and you may explain the loss in the shop. The water here is a hand deep. That is the whole sea you get.", "timing": {"end": 40.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "judith_shakespeare", "start": "14:32:40", "text": "Mine is called after the ballad. She goes where the song goes.", "timing": {"end": 50.0, "start": 40.0}}

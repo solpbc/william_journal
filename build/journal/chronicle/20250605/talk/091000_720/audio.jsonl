@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "09:10:00", "text": "The music came in four bars early. The entrance is on the fifth bar, not the first. We played the first four to an empty door.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_cowley", "start": "09:10:16", "text": "I heard the music and I came. If the music is early, I will be early. Tell me which bar is the true one, and I will wait for it.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "09:10:32", "text": "Four bars of a tune, and a man already in the door talking over it. I cannot fence with a speech I cannot hear. Hold him.", "timing": {"end": 46.0, "start": 32.0}}

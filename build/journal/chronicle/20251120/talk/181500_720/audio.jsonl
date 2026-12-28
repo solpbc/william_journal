@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:15:00", "text": "Mutton broth, and you will look at the loaf before you look at him. Two fingers short of the notch. It is a penny.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:15:16", "text": "Two fingers. A penny. I am looking.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "18:15:28", "text": "Sit. If this is a play, I will have the plot before the broth is cold.", "timing": {"end": 42.0, "start": 28.0}}

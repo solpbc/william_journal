@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_harrison", "start": "10:20:00", "text": "Master Shakespeare. You come on a good morning. I have the leaf, if Richard will let it out of his hand.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_field", "start": "10:20:14", "text": "He may have it standing. That is how he reads.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "10:20:24", "text": "Then I will stand. The jaw is the size it was yesterday, and a stool will not mend it.", "timing": {"end": 38.0, "start": 24.0}}

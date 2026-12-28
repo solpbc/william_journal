@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:15:00", "text": "The book is on my knee, Master Will. The plot is on the nail. The yard is cold, and the book is open.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:14", "text": "The gown first, and the song. We do not begin at the end.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:15:26", "text": "It is on me, sir. The sleeves are long. I can lift a hand and still have the wrist.", "timing": {"end": 40.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "00:05:08", "text": "We are still on the palace side of it. The bed is the other side of the green, and I am taking the walk in this breath. The button stays lost.", "timing": {"end": 24.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "00:05:24", "text": "And the story stays where I put it. Until the inn, when we are down the river. Not on this grass, and not at the Feathers.", "timing": {"end": 40.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "00:05:40", "text": "Until the inn. A green is not an inn. I am not spending it on a yeoman's back, and I am not spending it on a pot-boy.", "timing": {"end": 54.0, "start": 40.0}}

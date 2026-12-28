@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:30:00", "text": "The second step is mine, Master Heminges. The foot of the stair is yours. You will not trade them.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "11:30:14", "text": "The foot of the stair it is. I have a custard from my wife, in a cloth, and I have a question under it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:30:28", "text": "I am come down as far as the cap allows. Ask it.", "timing": {"end": 38.0, "start": 28.0}}

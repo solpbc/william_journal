@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the constable)", "start": "19:50:00", "text": "Stand where the lantern is. I will see the man who comes in at dusk.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:50:12", "text": "I am in the light.", "timing": {"end": 18.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "(the constable)", "start": "19:50:18", "text": "It forbids assemblies.", "timing": {"end": 26.0, "start": 18.0}}

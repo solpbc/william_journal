@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "10:00:00", "text": "Eleven lines. A fair copy. They have asked which reading is current. I am on my way west, and I need the one they should have.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:00:16", "text": "There are two. In the first the phrase is longer, and it explains itself. In the second it is cut, and the cut does the work. If you have a moment I can say why each of them\u2014", "timing": {"end": 36.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "10:00:36", "text": "I have not a moment for why. Which one is current?", "timing": {"end": 46.0, "start": 36.0}}

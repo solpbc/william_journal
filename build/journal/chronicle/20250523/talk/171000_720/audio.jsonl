@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "17:10:00", "text": "You are in before the bar, and you have a face on you. Sit. Dinner is threepence if you eat it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:10:16", "text": "I will eat it. I was an old man of the house this afternoon, and I was off before the end.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "17:10:34", "text": "Off before the end is a mercy. Did they make you the lover?", "timing": {"end": 46.0, "start": 34.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "12:05:00", "text": "They're crying it in the street. Tomorrow, on Tower Hill.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:05:12", "text": "I heard them from the stair. I am not going down to the crier.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:05:24", "text": "And the bill for today?", "timing": {"end": 32.0, "start": 24.0}}

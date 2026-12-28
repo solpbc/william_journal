@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 780.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 780.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "06:32:20", "text": "She is still above. The close is grey. I am not opening the casement to hurry it.", "timing": {"end": 100.0, "start": 20.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "06:33:40", "text": "Leave the casement. The apples can sit in a grey light without a speech. I have the beer. I have not cut.", "timing": {"end": 190.0, "start": 100.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "06:35:10", "text": "Do not cut. If I arrive at a table already served, she will say I was down before I was called, and she will be right, and I would like her to have the pleasure of saying it.", "timing": {"end": 290.0, "start": 190.0}}

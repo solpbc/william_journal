@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:20:00", "text": "Shut the door, George.", "timing": {"end": 6.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "george_bryan", "start": "16:20:06", "text": "What had you before the play, Will? You looked across the act as if someone were at the gate.", "timing": {"end": 18.0, "start": 6.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "16:20:18", "text": "Ambrose Kettleby, from Somerset House. He is sent up for my lord's linen and his letters. My lord is with the court in Surrey.", "timing": {"end": 34.0, "start": 18.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "08:10:00", "text": "You'll not put a shoe on that foot. Sit.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "anne_shakespeare", "start": "08:10:12", "text": "The list for the winter, written fair. Then you may open what you like.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:10:26", "text": "Provisions. I can do provisions in one line and be done by the half hour.", "timing": {"end": 40.0, "start": 26.0}}

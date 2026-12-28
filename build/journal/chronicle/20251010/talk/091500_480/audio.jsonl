@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:15:00", "text": "You are not in the shrew, Will. The plot has you nowhere this afternoon.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:14", "text": "I know. Yaxley is done with me until Tuesday. He will not draw it hot. Tuesday at ten. I came to say so, and I am not staying.", "timing": {"end": 34.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "09:15:34", "text": "Tuesday at ten. You are not cast that day, you said on Wednesday you would keep your own gown until you could not open your teeth. This is not that day. I am not taking a roll you are not giving up.", "timing": {"end": 58.0, "start": 34.0}}

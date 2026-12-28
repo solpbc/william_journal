@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "20:30:00", "text": "Give me the purse. I will count what should come home, and I will not make a sermon of it.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "20:30:10", "text": "Count it. The purse is not the coffer.", "timing": {"end": 16.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "20:30:16", "text": "A shilling. A shilling. A shilling. And a shilling. These four come home. The road may eat the rest, and I am not naming the rest.", "timing": {"end": 32.0, "start": 16.0}}

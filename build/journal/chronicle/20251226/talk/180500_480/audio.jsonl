@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "sam_latchet", "start": "18:05:08", "text": "There. I am bowing to it from here. The door is as far as I go until you say.", "timing": {"end": 18.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "george_bryan", "start": "18:05:18", "text": "That bow will do. Stay in it a moment so you know the feeling, and then stand up like a boy who has work.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "18:05:30", "text": "The fastening is finished. Somebody's hands, not mine. The crown stays on the trestle until it is wanted, and it is not wanted as a toy.", "timing": {"end": 44.0, "start": 30.0}}

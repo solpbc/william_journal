@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:10:00", "text": "No clothes this morning. The apparel is tomorrow, and I will not have a crown tried today for the pleasure of seeing it shine.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:18", "text": "Tomorrow, then. Today I can be heard without it. The voice is thick. I am not pretending otherwise.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "09:10:36", "text": "The book is the book. Egeon this afternoon, and he opens, and then he waits. I do not need a new speech from you before dinner.", "timing": {"end": 54.0, "start": 36.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "17:10:00", "text": "John. The frieze cloak was my lord. He has just said so. He stood at the back like a carter.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "17:10:10", "text": "Hunsdon. From Somerset House.", "timing": {"end": 16.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:10:16", "text": "From Somerset House. Three nights at Richmond. St Stephen's, St John's, Innocents'. Navarre. The lovers. Something old, to laugh at with a cup. Not the king.", "timing": {"end": 30.0, "start": 16.0}}

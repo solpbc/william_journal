@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:45:00", "text": "The reckoning stands thus. Your share, Will, six-and-thirty shillings.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:45:16", "text": "Six-and-thirty. Last Saturday was forty. I have both.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "16:45:32", "text": "Six-and-thirty is a week. Forty was a better week. I will take today's, and I will not average them.", "timing": {"end": 50.0, "start": 32.0}}

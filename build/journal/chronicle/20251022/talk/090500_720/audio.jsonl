@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "humphrey_larkham", "start": "09:05:00", "text": "Three rolls, Master Shakespeare. Gaunt, York, and the Queen. One late change runs through them like damp through plaster. I have laid them so you can see the damp.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:16", "text": "Show me the damp, Humphrey. I will not pay for a likeness. I will pay for the rolls if they disagree.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "humphrey_larkham", "start": "09:05:28", "text": "They disagree. Here is Abel's shortened cue. Here is your own. Nick's entrance hangs on the cut word, and the cut word is not the same mouthful in the two of them.", "timing": {"end": 46.0, "start": 28.0}}

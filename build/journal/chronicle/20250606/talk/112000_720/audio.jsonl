@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "11:20:00", "text": "If we are rehearsing, let us rehearse. I have heard the gate from three mouths already. I do not need it from a fourth before I have said a line.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:20:16", "text": "We are rehearsing. Richard the Third, from the entrance with the drum. The street is not in the book. If the street makes a noise, we hear it and we stay.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "11:20:32", "text": "I can stay. I want it plain that I can hear a shout from the road at this door, and that I am choosing not to go to it.", "timing": {"end": 48.0, "start": 32.0}}

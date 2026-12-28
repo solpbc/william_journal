@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "20:30:00", "text": "You are in the door, Alse. The washing can wait on the chair.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "20:30:12", "text": "Mistress said set it down and go. I heard you walking. I have not seen a play, sir.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "20:30:26", "text": "Then hear the oath, and not the rest of it. Three years' study.", "timing": {"end": 38.0, "start": 26.0}}

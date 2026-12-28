@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "16:50:00", "text": "You. Do not leave this room until you have read what somebody thinks I am worth.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:08", "text": "If this is about the play we have just done, the book is already with Garnish.", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "16:50:16", "text": "It is not Navarre. It is the lovers. A scrap. The Nurse's man. A fan to carry. A part like a dropped glove. Phillips has the bawdy and dies to a roar. Pope has the whole second act. And I carry a fan.", "timing": {"end": 32.0, "start": 16.0}}

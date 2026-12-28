@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "10:30:00", "text": "Half the parish is on the stair, and the mayor who does not live among us is the one in the barge. Keep your footing.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "10:30:12", "text": "I am keeping it, mistress. The weed is green on the lower step.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "davy_gannet", "start": "10:30:22", "text": "Hold where you are, Master Will. I am on the oars, and I am not making a wherry of a show.", "timing": {"end": 34.0, "start": 22.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edmund_shakespeare", "start": "18:40:00", "text": "I brought ale. Mother says you are to drink it lying, which is a skill. And I want to know how a king is put down on a stage.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:40:16", "text": "Sit on the floor if you sit. The bed is a lie. I tried it this morning, and the floor won.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "edmund_shakespeare", "start": "18:40:28", "text": "A king, though. You have written one. Nick Sorrell's scarce older than I, and he wears taffeta before the Queen. Why must the putting-down of a king be a thing I only hear about over ale?", "timing": {"end": 48.0, "start": 28.0}}

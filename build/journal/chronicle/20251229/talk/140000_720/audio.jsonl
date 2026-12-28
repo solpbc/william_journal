@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "14:00:00", "text": "Old Swan by two. I am not giving you the middle of it. The ebb was the ebb, and the sun was thin, and we are at the stair.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "davy_gannet", "start": "14:00:16", "text": "The Queen paid you in the boat, there's ice from here to the bridge, and they'll have you again on Twelfth Day.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "14:00:30", "text": "Three again, Davy. Twelfth Day I had this morning, from my lord's man, and it is true. There is no ice. I have just come down the river. It was water. The Queen did not pay us in a boat. Two corrections, and I am done.", "timing": {"end": 50.0, "start": 30.0}}

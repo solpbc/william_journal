@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_peele", "start": "15:40:00", "text": "Shakespeare! Still alive and still in Shoreditch. I've a poem on the tilt. Every horse in it rhymes.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:40:16", "text": "Then the horses are working harder than I am. I am a hundred yards off the rail.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "george_peele", "start": "15:40:30", "text": "Titus is still playing, they tell me. Do they still laugh in the wrong place?", "timing": {"end": 44.0, "start": 30.0}}

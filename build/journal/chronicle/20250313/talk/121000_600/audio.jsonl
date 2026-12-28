@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "If you are sitting, it is threepence, and it counts. You do not board every day. Two or three times in the week is what I told you, and what I meant.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:14", "text": "I am sitting. Count this one.", "timing": {"end": 20.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:10:20", "text": "Herring, and the loaf. The loaf is the penny one. I have not cut it past the crust.", "timing": {"end": 30.0, "start": 20.0}}

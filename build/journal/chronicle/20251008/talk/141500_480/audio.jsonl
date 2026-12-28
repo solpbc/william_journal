@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_cowley", "start": "14:15:00", "text": "You have a clove in your cheek again, behind the curtain. Is the gum rising, or is the bud doing its work?", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:15:16", "text": "The clove is in its place, and the gown is on my back. You do not need to carry the old Roman today.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "14:15:32", "text": "I carried him in January when the frost was in your throat, and I have not forgotten the staff. I ask because the left cheek is rounder than the right.", "timing": {"end": 52.0, "start": 32.0}}

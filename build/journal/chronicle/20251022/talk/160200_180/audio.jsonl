@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "16:02:00", "text": "You are off. Stay off. The end is a short road from here, and it does not need another man in the door.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:02:14", "text": "I am off. I am not going out to look at them. Tell me when the yard is to be let, and not what they laughed at.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "16:02:30", "text": "They are still in it. I have nothing left of mine. I will not say a line in here to keep my mouth warm.", "timing": {"end": 44.0, "start": 30.0}}

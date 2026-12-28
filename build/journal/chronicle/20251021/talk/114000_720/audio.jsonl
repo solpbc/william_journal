@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:40:00", "text": "You are early for a man who was among players. Sit. The soft side is cut, and the crust is not on your trencher.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:40:14", "text": "I am not in the afternoon, Mistress. The king goes up without me. I would rather not hear his name over bread.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:40:28", "text": "The loaf is a penny, and it is a full thumb short of the notch. I measured it against the board before you were in the lane.", "timing": {"end": 42.0, "start": 28.0}}

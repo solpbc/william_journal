@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "judith_sadler", "start": "13:05:00", "text": "They are in a row already. I can hear the corner from here, and there is no corner left at the board to win.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "anne_shakespeare", "start": "13:05:14", "text": "Let them have the argument. It walks itself home.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "judith_sadler", "start": "13:05:24", "text": "Take this, then. One corner, in a cloth, for the one who does not spend the lane on it. If it arrives, it arrives.", "timing": {"end": 40.0, "start": 24.0}}

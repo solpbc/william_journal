@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:05:00", "text": "The margin is as I left it on Monday. Twenty-four lines. I have brought the pin, and I have not brought a fresh column. If you add nothing this morning, Master Kemp, the pin stays in the cork.", "timing": {"end": 24.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "09:05:24", "text": "I shall add nothing out of a rehearsal. A yard is where a line earns its keep. You may write that I know the difference. You may not write that the difference flatters you.", "timing": {"end": 46.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:05:46", "text": "Twenty-four stands. Nothing added, and no song. We are not rehearsing a comedy of lovers this morning, and we are not rehearsing a king. Egeon opens, and then Egeon waits. Do not shorten the wife to save the wait.", "timing": {"end": 70.0, "start": 46.0}}

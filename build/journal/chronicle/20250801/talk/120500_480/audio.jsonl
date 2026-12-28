@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "12:05:14", "text": "My son the Queen's servant, come home by the Queen's highway like one of the Queen's beggars. Did they take your horse for debt? It runs in the blood.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:05:32", "text": "The horse was dear, sir.", "timing": {"end": 40.0, "start": 32.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "12:05:40", "text": "Nine were set. The tenth is under thy hands.", "timing": {"end": 50.0, "start": 40.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:20:00", "text": "A certain man had two sons, and the younger said, Father, give me the portion. He gathered all, and took his journey into a far country.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "josias_thwaite", "start": "09:20:16", "text": "We shall be brief, brethren.", "timing": {"end": 26.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "09:20:26", "text": "He will not be brief. An hour and a half, and the boy is still on the road. I call that timely.", "timing": {"end": 40.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "Sit. The jug is in my other hand, so you will answer before I set it down. Is the king still dying.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:16", "text": "He died on Friday, Mistress. In the second act. I have shut that act. Yesterday I began the third, half a sheet, and I am not telling it here.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:10:32", "text": "Is it the same king, sir. The one you walked.", "timing": {"end": 42.0, "start": 32.0}}

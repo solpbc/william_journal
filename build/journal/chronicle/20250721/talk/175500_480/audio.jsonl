@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "17:55:00", "text": "I was not on the book for today. This one is yours. I will put it in your hand and in no one else's.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:55:14", "text": "Give it here.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:55:22", "text": "Husband, there was fire here on Tuesday the fifteenth, at the north end beyond the Rother Market. Some twenty houses and barns are gone.", "timing": {"end": 40.0, "start": 22.0}}

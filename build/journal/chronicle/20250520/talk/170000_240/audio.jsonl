@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "philip_henslowe", "start": "17:00:00", "text": "Master Shakespeare. I was counting. The play is a different sum.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:00:16", "text": "I was at your house. The flag was up.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "philip_henslowe", "start": "17:00:30", "text": "You've a pretty wit, Master Shakespeare. Does it pay?", "timing": {"end": 44.0, "start": 30.0}}

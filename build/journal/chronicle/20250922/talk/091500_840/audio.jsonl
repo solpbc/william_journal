@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(a man by the pillar)", "start": "09:15:00", "text": "With little riches. That is the word. Landed, yes. Rich, no. Some stones that may be ore, if a man likes his ore hopeful.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:16", "text": "With little riches. And who says so, that saw a man off the ship?", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "(a man by the pillar)", "start": "09:15:28", "text": "The court had it yesterday. Sunday. I have not had it from a sailor. Nobody here has.", "timing": {"end": 44.0, "start": 28.0}}

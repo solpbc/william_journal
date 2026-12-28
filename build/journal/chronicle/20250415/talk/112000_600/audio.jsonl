@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the stallman)", "start": "11:20:00", "text": "Second book, sir, if you are still standing in it. Two shillings.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:20:12", "text": "I have stood in it four times since March. Today I am reading the second book standing, and I am buying it. Two shillings.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:20:28", "text": "It is the dearest book since Golding.", "timing": {"end": 38.0, "start": 28.0}}

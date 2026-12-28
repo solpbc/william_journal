@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "14:20:00", "text": "I promised Mistress Ansell I would give thee her opinion of the forsworn gentlemen. She asked it with the quire still in her hand.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "anne_shakespeare", "start": "14:20:16", "text": "The widow who notches the loaf. Let us have her opinion, and not a performance of it.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "14:20:30", "text": "Four young men swear off women and keep it till dinner. That she believes. Those were her words.", "timing": {"end": 46.0, "start": 30.0}}

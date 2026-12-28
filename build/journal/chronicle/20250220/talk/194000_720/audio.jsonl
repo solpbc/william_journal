@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the templar)", "start": "19:40:00", "text": "I came in to praise Berowne, and I will say that first. Master Burbage, the yard was in your pocket. I am of the Inner Temple. We came, though the term is done.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "19:40:16", "text": "You are kind, sir. The rhymes were the play's. I trusted them. Sit, if you have walked from the Temple to say so.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "(the templar)", "start": "19:40:30", "text": "I have other news, and it will not keep company with praise for long. The Jesuit Southwell was tried at Westminster today, before the Lord Chief Justice, for treason, and condemned.", "timing": {"end": 60.0, "start": 30.0}}

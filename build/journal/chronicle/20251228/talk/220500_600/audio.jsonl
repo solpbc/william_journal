@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the hired man)", "start": "22:05:10", "text": "It is not this one. I have had three that begin with a twin, and none of them is the twin I am.", "timing": {"end": 24.0, "start": 10.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "22:05:24", "text": "Stay in the chest. The roll is here. Sixty went into the chest, and a roll does not leave a chest by itself.", "timing": {"end": 40.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "22:05:40", "text": "Left side, under the oiled cloth. Not the loose three on the top. The top is Friday and Saturday. Sunday is the old book. Do not crown a man out of Friday.", "timing": {"end": 56.0, "start": 40.0}}

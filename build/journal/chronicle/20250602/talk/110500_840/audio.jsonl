@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "11:05:00", "text": "From the second scene. The hat is on the wrong peg, and the cue is coming in before the door.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_cowley", "start": "11:05:12", "text": "I have the cue. I learned the line after it. I will not come in early if the hat is where it was on Saturday.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "11:05:26", "text": "The hat was on my peg. If it has walked, a hand walked it. The play did not.", "timing": {"end": 38.0, "start": 26.0}}

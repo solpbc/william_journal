@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "12:20:00", "text": "The board is up, sir. Gib is on the settle and will not be moved for a poet.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "12:20:14", "text": "Gib may stay. You may sit. The loaf is a finger short of the notch, and it has been so since the turn of the year. I am not measuring it again to please a Sunday.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:20:32", "text": "Threepence for the board, Mistress. I have it.", "timing": {"end": 42.0, "start": 32.0}}

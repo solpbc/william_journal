@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "The\u2014 the reckoning stands thus. Doors open, house stood, the ordinary costs out before anyone is witty.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "james_burbage", "start": "16:50:16", "text": "The house stood. The doors open again next week. That is the speech I came to make, and it is short.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "16:50:30", "text": "Short is welcome. I can bear a short reckoning better than a long one.", "timing": {"end": 42.0, "start": 30.0}}

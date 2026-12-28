@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "judith_sadler", "start": "12:10:00", "text": "Sit, Will. You stand in my bakehouse like a man waiting to be paid for it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:16", "text": "I will sit. I came to make Anne's purchase, and I have already found I do not know the answer she knows.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "12:10:32", "text": "The household loaf, Judith. The same weight as Thursday last, if the week has not changed it.", "timing": {"end": 46.0, "start": 32.0}}

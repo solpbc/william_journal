@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edmund_tilney", "start": "11:05:00", "text": "A prince who is obeyed. A friar who means well. Two children who do not mind their elders, and die of it. I find nothing here that touches the state or any person living.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:05:18", "text": "Nothing, sir?", "timing": {"end": 24.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "edmund_tilney", "start": "11:05:24", "text": "Would you have me find something, Master Shakespeare? I can, if you are lonely for it.", "timing": {"end": 36.0, "start": 24.0}}

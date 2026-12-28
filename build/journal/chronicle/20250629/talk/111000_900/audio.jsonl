@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "11:10:00", "text": "St Peter, and a hot morning for him. The parish has sat through it, which is more than the streets did on Friday.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "11:10:12", "text": "We sat, Master Thwaite. The pew does not require a commentary on the way out.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "11:10:22", "text": "Good morrow, sir. It was a short gospel, and the heat was the longer sermon.", "timing": {"end": 32.0, "start": 22.0}}

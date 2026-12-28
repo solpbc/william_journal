@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "will_kemp", "start": "10:15:00", "text": "Give it here, then. I can see it is fair. Fair is how a will looks.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "abel_garnish", "start": "10:15:10", "text": "The roll is recopied. Nine of your lines are in the book. Two are out.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "10:15:20", "text": "You've set down what I made up. Now I can't make it up.", "timing": {"end": 30.0, "start": 20.0}}

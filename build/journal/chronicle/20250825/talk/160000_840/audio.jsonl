@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "16:00:00", "text": "'Prentices let off for the fair, their masters after them to see where they went, and not one lawyer. Fifty-two shillings in mine.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:00:16", "text": "Fifty-two, and the yard full by the second trumpet. I smelled the paint before I smelled the people.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "16:00:32", "text": "Thou walkedst on as if the month had been a pause in the middle of a line. Three years, Will. The oath had a new length in thy mouth.", "timing": {"end": 48.0, "start": 32.0}}

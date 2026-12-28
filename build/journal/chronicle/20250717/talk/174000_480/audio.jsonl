@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "17:40:00", "text": "Eight days. Dust to the fetlock, and the dust the same colour the whole of the way.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:40:14", "text": "Eight days. I have not walked as far as Carter Lane since May. You have done the road.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "17:40:30", "text": "Oats dearer at every bait. I am not putting a price on them. Dearer is what they said, and dearer is what I paid.", "timing": {"end": 46.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "11:00:00", "text": "The mistress says you were so still she feared you were dead.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:00:10", "text": "Somebody is. Tell her I'm well.", "timing": {"end": 20.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:00:20", "text": "I'll tell her. Will you come down, sir? She will not hold a dinner forever.", "timing": {"end": 32.0, "start": 20.0}}

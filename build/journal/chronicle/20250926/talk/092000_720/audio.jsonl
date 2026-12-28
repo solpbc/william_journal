@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "09:20:12", "text": "This England.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "09:20:28", "text": "They had it. Thou didst not swallow it. Die, and let me have the chair.", "timing": {"end": 42.0, "start": 28.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:20:42", "text": "I am dead. The chalk comes off before I stand the rest.", "timing": {"end": 64.0, "start": 42.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "arthur_meeks", "start": "09:10:00", "text": "Edith let the hem down two fingers at Easter, sir, and my shins are out in the wind again. Make the next lady tall and angry about it!", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:16", "text": "I hear the shins. I am not writing thee a new lady before dinner. This afternoon is Egeon's, and Egeon is mine.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "09:10:32", "text": "The hem is Edith's work. The plot is on the nail. I am not renaming a door because the yard is wider.", "timing": {"end": 46.0, "start": 32.0}}

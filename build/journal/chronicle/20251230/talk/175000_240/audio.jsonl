@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "17:50:00", "text": "I am banking the hall fire, sir. One fire. It is for the people who are eating. I am not laying a plate where you will not be.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:50:18", "text": "Do not lay one. I said so when the dish was still in her hands. The sheet upstairs is still not for the street.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "17:50:36", "text": "I have the spoons in my hand and I am not putting them down to discuss Blackfriars. Six was said. It does not improve by being said again. If you are hungry, that is a fact about noon, and noon is over.", "timing": {"end": 56.0, "start": 36.0}}

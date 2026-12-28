@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "16:50:00", "text": "A man had it from the court post. I have brought it with the box, before the jig.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "16:50:14", "text": "Say it, then, before the yard does.", "timing": {"end": 22.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "16:50:22", "text": "Wednesday, at six in the morning, four galleys put men ashore in Mount's Bay.", "timing": {"end": 36.0, "start": 22.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:15:00", "text": "Fish. Threepence. You looked at a cold stage and you came home with an appetite, which is the arrangement I asked for.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:15:18", "text": "Threepence. The stage was cold. The flag was up on the other bank. I did not cross.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "18:15:36", "text": "Is cold a kind of news, sir, or only a kind of weather?", "timing": {"end": 52.0, "start": 36.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "16:50:00", "text": "I had it of a serjeant's wife, in the twopenny gallery, before the second act.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "16:50:14", "text": "Had what, Margery?", "timing": {"end": 20.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "16:50:20", "text": "The men taken for Tower Hill were tried at the Guildhall today. Five are condemned.", "timing": {"end": 32.0, "start": 20.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "08:20:00", "text": "The same loaf, Mistress. Two fingers short. I did not pay him more than the penny.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "08:20:16", "text": "A penny is the price. Bring it in. He has a play at two and a supper at six, and I am not feeding both.", "timing": {"end": 36.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:20:36", "text": "Egeon at two. The Bell at six. The two pounds are still in the book. I will take them at five, if I take them, and not before I have a hat on.", "timing": {"end": 56.0, "start": 36.0}}

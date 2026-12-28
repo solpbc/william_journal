@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "mary_shakespeare", "start": "09:40:00", "text": "The list says the children's hose, before Bartholomew Fair. Look at them. Do not buy a story about them.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "susanna_shakespeare", "start": "09:40:16", "text": "Mine are whole at the heel. Judith's are not, and she will not stand still to be told so.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "09:40:32", "text": "Then they are looked at. Whole, and not whole. Nothing is bought this morning.", "timing": {"end": 48.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "09:18:00", "text": "The bells have been at it since before eight. St Helen's first, and then every steeple inside the wall.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "09:18:12", "text": "Her Majesty is two-and-sixty today. Is the whole city ringing for that?", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:18:22", "text": "For that. They took it up from this tower.", "timing": {"end": 30.0, "start": 22.0}}

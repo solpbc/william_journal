@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:10:00", "text": "Threepence, if you are sitting. Salt ling, a penny loaf, and small beer. Put the money where I can see it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:10:16", "text": "There is the threepence.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "18:10:34", "text": "A penny loaf, and short of the notch by the width of a finger. That notch is the one my husband cut.", "timing": {"end": 52.0, "start": 34.0}}

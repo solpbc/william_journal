@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1800.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1800.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "11:15:00", "text": "There. He gives the crown over. No one in the scene helps him, and no one stops him.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "11:15:12", "text": "I don't\u2014 I don't say we can't. Show me where it's written that we can, this week.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "11:15:24", "text": "They set a gallows at the Mayor's door on Friday, and you'd put a king down on my stage?", "timing": {"end": 36.0, "start": 24.0}}

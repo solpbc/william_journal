@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "15:22:00", "text": "Strike the stone, and not each other. This is the wall. The book stays open.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "15:22:20", "text": "That is the third mark, Master Gillis. The stone in the garden wall. You have had the post in Bishopsgate Street, and the corner by Crosby Place, and now this.", "timing": {"end": 38.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "gillis_verbeke", "start": "15:22:38", "text": "The post. The corner. The stone. If a warden asks, I will point at these, and I will not add a fourth.", "timing": {"end": 52.0, "start": 38.0}}

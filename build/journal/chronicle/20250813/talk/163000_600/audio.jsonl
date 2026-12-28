@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_quiney", "start": "16:30:00", "text": "I'll sit on the bed's foot. You need not get up, and I can see you are not going to. Half a visit is better than a visit you have to walk me out of.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:30:18", "text": "The floor is the visit. Say the thing, Richard. I cannot leave it.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "richard_quiney", "start": "16:30:30", "text": "The brief. The town's, not mine. The bailiff will have it fair-copied again before the week is out, and he wants a hand that London will not laugh at. I told him yours was on a floor, and he said floors have held worse petitions.", "timing": {"end": 50.0, "start": 30.0}}

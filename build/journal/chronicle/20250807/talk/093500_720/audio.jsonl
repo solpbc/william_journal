@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(a woman at the sacks)", "start": "09:35:00", "text": "Who is buying the barley, and is it for bread or for the steep?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_shakespeare", "start": "09:35:14", "text": "Let her ask. The new wheat is six-and-thirty the quarter, and that is loud enough without me.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:35:30", "text": "Six-and-thirty. I am not buying it.", "timing": {"end": 42.0, "start": 30.0}}

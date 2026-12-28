@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "17:30:00", "text": "You are late for the horses and early enough for me. Six of them, and they have been steaming since before noon. Carrier in at the Bell, as the day said.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:30:16", "text": "I was in a play, Master Hobbins. The horses knew how to eat without me. What does the road cost this week?", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "17:30:28", "text": "Oats dear at Oxford. Malt dearer at home. The harvest is in, and you could carry it in your hat.", "timing": {"end": 42.0, "start": 28.0}}

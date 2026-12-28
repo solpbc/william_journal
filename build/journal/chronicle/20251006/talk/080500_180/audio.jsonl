@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:05:00", "text": "The copper is hot. Sixpence, Master Shakespeare. This is the first coin of the winter, and it runs to Lady Day.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:05:16", "text": "Sixpence. I have it. Firing and washing. I will not ask you to make it five.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:05:32", "text": "The linen is off the bed.", "timing": {"end": 40.0, "start": 32.0}}

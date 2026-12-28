@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:20:00", "text": "That was no comedy. You walked like a man following a hearse, and then you stood.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:20:14", "text": "He was dying.", "timing": {"end": 20.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:20:20", "text": "Who?", "timing": {"end": 24.0, "start": 20.0}}

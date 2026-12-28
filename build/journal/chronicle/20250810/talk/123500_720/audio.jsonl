@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "12:35:00", "text": "Give me the scale, then. You asked me to weigh it. I will not have it asked and then left in the air.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "hamnet_sadler", "start": "12:35:14", "text": "The scale is under the board. It is honest. I keep it so the bailiff need not teach me the trade.", "timing": {"end": 42.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "judith_sadler", "start": "12:35:42", "text": "He has wanted a witness since Thursday. I told him the wheat was witness enough, and he would not spend the word.", "timing": {"end": 56.0, "start": 42.0}}

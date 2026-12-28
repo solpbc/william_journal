@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:40:00", "text": "Sit, Master Shakespeare. The soft side is toward you, and the jaw may have that and nothing harder.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:40:12", "text": "It is quiet today, Mistress. The first Sunday it has been quiet since August. I will not try it further.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:40:26", "text": "The loaf is a penny, and it is a full thumb short of the notch. I set it by the board so you could see the want of it.", "timing": {"end": 40.0, "start": 26.0}}

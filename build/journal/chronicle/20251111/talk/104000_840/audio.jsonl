@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "10:40:00", "text": "You offered me an opinion on the stair. Now you will see what an opinion costs, and you will carry.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:40:12", "text": "A side of bacon. I said four shillings, and I will say it once at the stall, so you can kill it properly.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "10:40:24", "text": "Say it, then.", "timing": {"end": 28.0, "start": 24.0}}

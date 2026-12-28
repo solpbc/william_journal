@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "13:30:00", "text": "Half past one. The glass has no business in today's play. The Master cut its scene. What they did to him is only reported.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "13:30:18", "text": "I put it on the seat. I will not say why.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "13:30:30", "text": "I am not asking why. I am asking whether it stays in a play that does not use it.", "timing": {"end": 46.0, "start": 30.0}}

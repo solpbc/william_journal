@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "09:30:00", "text": "Water, sir. Mistress said to bring it.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:30:08", "text": "Set it on the sill. Keep off the paper.", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "09:30:16", "text": "There is a blot as big as a groat.", "timing": {"end": 24.0, "start": 16.0}}

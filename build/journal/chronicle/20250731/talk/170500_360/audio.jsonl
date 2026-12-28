@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "judith_shakespeare", "start": "17:05:00", "text": "You walk like Grandfather.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "judith_shakespeare", "start": "17:05:08", "text": "Like this. The shoulder comes first. The foot finds the place the shoulder promised.", "timing": {"end": 22.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:05:22", "text": "Show me again. Thou hast his shoulder.", "timing": {"end": 32.0, "start": 22.0}}

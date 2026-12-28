@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "16:20:00", "text": "Before they let the yard out. A word, Will, and I will not dress it.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:10", "text": "Say it undressed, George.", "timing": {"end": 16.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "16:20:16", "text": "Philip Howard, that was Earl of Arundel, is dead. In the Tower. On Sunday. Ten years a prisoner, by the common count, and they never brought him out to die.", "timing": {"end": 32.0, "start": 16.0}}

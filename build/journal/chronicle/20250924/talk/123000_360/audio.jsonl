@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:30:00", "text": "The loaf is a penny. It is a full thumb short of the notch. I am not measuring it, and I am not pricing your sitting again. I said that on Monday.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:30:18", "text": "Monday will do for the price. Three bites. I am out at two, and I am not bringing a plot down.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:30:36", "text": "The clove is the one you have. I have not been to a shop, and I am not starting today.", "timing": {"end": 50.0, "start": 36.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:15:00", "text": "I have the slip. One end. Plain. If I paste it, I am pasting your confession, and I want you standing here while I do it.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:14", "text": "Paste it. The end is: and that is enough. The tag is dead. Do not bury it with a speech.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "09:15:26", "text": "And that is enough. I can hear that through oak, or through a worse door. Three misses bought me a sentence. I will try not to spend them again.", "timing": {"end": 42.0, "start": 26.0}}

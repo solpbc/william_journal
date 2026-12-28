@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:15:00", "text": "Richard at two. You are in it. We have until eleven, and we have the rolls, and we do not have a new play in this room.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:15:16", "text": "The comedy is at the lodging. It is not finished. Abel does not have it. He will not have it before I have played this king.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_cowley", "start": "09:15:32", "text": "Lord Hastings. My liege. Madam. I have the three from Friday. I am not asking which of them is current. A reason will not help an entrance, and I have already refused one.", "timing": {"end": 52.0, "start": 32.0}}

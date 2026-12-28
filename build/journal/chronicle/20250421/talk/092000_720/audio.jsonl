@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "09:20:00", "text": "I am at the yard door, and I am counting them as timber. I will not give you a number before the swan is up.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:20:14", "text": "Count them as timber, then. The swan is for noon, and the trumpet is for two.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "09:20:26", "text": "The stage is twice the breadth of the Cross Keys. The comedy has grown, or it will look small, and I did not build a small stage.", "timing": {"end": 42.0, "start": 26.0}}

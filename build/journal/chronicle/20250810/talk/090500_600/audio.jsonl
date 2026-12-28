@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "joan_shakespeare", "start": "09:05:00", "text": "There thou art. The loaf is cut, and the children have counted thee twice.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:12", "text": "Then I am the second count. The first was a charitable rumour.", "timing": {"end": 24.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "09:05:24", "text": "Thou wert a rumour till the moon left the wall. Sit. Church is not a rumour.", "timing": {"end": 36.0, "start": 24.0}}

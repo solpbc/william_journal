@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "10:45:00", "text": "God's body. Put the quire under your arm and step out of the snow. I am done pretending this rule is a walking stick.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:45:14", "text": "A cloak is a bad hiding place for a rule. Say it at this door. Not inside.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "10:45:26", "text": "The nearest door is this one. A hot gill. An oath before either of us drinks. By the mass, on the cup, and not on one of his books.", "timing": {"end": 40.0, "start": 26.0}}

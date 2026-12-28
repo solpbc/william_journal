@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "08:30:00", "text": "The copper is on, sir. She has the galls in.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "08:30:08", "text": "Galls, copperas, and gum. The same receipt as every Monday since you took the room. It comes up browner in November.", "timing": {"end": 22.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:30:22", "text": "Browner than March. That is the one I want in the horn.", "timing": {"end": 30.0, "start": 22.0}}

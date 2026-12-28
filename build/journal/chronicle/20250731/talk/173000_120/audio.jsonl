@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "17:30:00", "text": "I wrote don't come.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:30:08", "text": "Thy letter said come for harvest.", "timing": {"end": 18.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "17:30:18", "text": "\u2026So it did. Why did you walk?", "timing": {"end": 28.0, "start": 18.0}}

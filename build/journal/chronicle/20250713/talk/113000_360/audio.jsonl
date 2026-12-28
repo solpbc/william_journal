@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:30:00", "text": "The letter is where you left it. I have not folded it, and I have not asked it the day.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:30:14", "text": "Leave it. There is no day in it. It is not going.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:30:26", "text": "The loaf is under the cloth. I did not put it to the notch.", "timing": {"end": 36.0, "start": 26.0}}

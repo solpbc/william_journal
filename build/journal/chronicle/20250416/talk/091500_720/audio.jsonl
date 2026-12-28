@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "09:15:00", "text": "From the messenger's entrance. Sincler, come in by the middle door and do not hurry the three paces. Let the black cloak do the work before you open your mouth.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_sincler", "start": "09:15:18", "text": "Three paces and stop, Will. My ribs are lean enough to look like Lent without running.", "timing": {"end": 30.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "09:15:30", "text": "When he stops, I step back a pace, so the line of his back sits between the ladies and us.", "timing": {"end": 42.0, "start": 30.0}}

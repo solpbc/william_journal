@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "09:20:00", "text": "The owl is in my hand since Friday. We will say the end of it, and we will not improve it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:20:16", "text": "One stop, moved, so the line need not be spent to reach its end. No word of it changed.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "09:20:32", "text": "Shall I stand to it, Master Phillips?", "timing": {"end": 42.0, "start": 32.0}}

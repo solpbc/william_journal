@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "mary_shakespeare", "start": "15:30:00", "text": "Put the dry things above the wet. It is a rule that asks no learning.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:30:10", "text": "The bacon is wrapped, Mother. The bags will take it.", "timing": {"end": 18.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "mary_shakespeare", "start": "15:30:18", "text": "Here is the lavender for the linen side. Press it down by the hose. Fresh sweats, and it spoils the bacon if you set them together.", "timing": {"end": 32.0, "start": 18.0}}

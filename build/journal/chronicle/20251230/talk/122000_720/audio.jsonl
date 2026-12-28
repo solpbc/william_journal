@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:20:00", "text": "Comedy. I heard the feet. You were at it half the morning, and the floor told me before you did. Sit. I am not putting this dish down to have a plot, but I will have the plot.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:20:18", "text": "Workmen, rehearsing a play in a wood. A weaver who corrects them. He goes off a man and comes back with an ass's head, and he sings to show he is not afraid. A queen wakes and sees him.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:20:36", "text": "And is she punished for it? A queen and an ass is a plot that wants a sentence, if I know a sermon from a play.", "timing": {"end": 50.0, "start": 36.0}}

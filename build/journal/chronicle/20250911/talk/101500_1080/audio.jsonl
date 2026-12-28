@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1080.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1080.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "10:15:00", "text": "For Gods sake let vs sit vpon the ground, and tell sad stories of the death of Kings.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:15:20", "text": "There. Quieter than I expected. The loss is in the room before a word comes to explain it.", "timing": {"end": 34.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "10:15:34", "text": "I felt the sit before I finished the line. I will not pace it now.", "timing": {"end": 46.0, "start": 34.0}}

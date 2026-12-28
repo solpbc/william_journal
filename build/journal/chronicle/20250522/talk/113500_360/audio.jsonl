@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "11:35:00", "text": "You will not sit in that. You are floured like a loaf that argued with the miller.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:35:16", "text": "It is the part, Mistress. A dead king, and the book is old. I play him at two.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "11:35:32", "text": "At home we used a sheet for a ghost. Is flour a London ghost?", "timing": {"end": 46.0, "start": 32.0}}

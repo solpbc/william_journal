@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "14:50:00", "text": "You were a line behind the ladies. Navarre comes in on the rhyme, and the rhyme had gone past you.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "14:50:14", "text": "The day was in my mind. I heard them, and I was late.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "augustine_phillips", "start": "14:50:28", "text": "The yard did not laugh. That is the size of it. Do not carry it heavier than a line.", "timing": {"end": 42.0, "start": 28.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:20:00", "text": "A penny. And two fingers short of the notch my husband cut, when a loaf was a loaf. I am not charging you twopence to console myself. Mark me, the notch does not move because the baker does.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:20:18", "text": "A penny, then. I am not asking you to restore it, and I am not asking the baker to be ashamed of me. Two fingers is the truth. Put it on the board and let it be the breakfast.", "timing": {"end": 36.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "08:20:36", "text": "It is the breakfast. Alse has already cut it. If you are going to sigh over a loaf, sigh after you have eaten, so the sigh is not a speech to a hungry kitchen.", "timing": {"end": 52.0, "start": 36.0}}

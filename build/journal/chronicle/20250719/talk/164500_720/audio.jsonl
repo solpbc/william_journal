@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:45:00", "text": "Seventeen shillings. I will say the figure once. Saturday's share, received.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:45:14", "text": "Seventeen. Write it received. I am not writing a total under it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:45:28", "text": "No total. Last Saturday's fourteen stays last Saturday's. I am not adding a fortnight on the back of a share.", "timing": {"end": 46.0, "start": 28.0}}

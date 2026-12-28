@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:20:00", "text": "Sit. The loaf goes against the notch before anyone cuts it. I will not have a short loaf pretended into a full one by a hungry man.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "12:20:20", "text": "It is short by a finger, Mistress. Same as yesterday. The penny is on the board beside it.", "timing": {"end": 38.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "12:20:38", "text": "A penny, then, and short by a finger. I am not here to argue the baker into a better week.", "timing": {"end": 56.0, "start": 38.0}}

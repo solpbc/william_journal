@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "davy_gannet", "start": "19:30:00", "text": "Old Swan. Out on the stair you left from. The other bank stays the other bank.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "19:30:14", "text": "I did not step onto it. The ring was from the water, and the water is where I left it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "19:30:28", "text": "Seen. Green oak, and too big, and not mine. I can be restless about a thing I have now looked at.", "timing": {"end": 44.0, "start": 28.0}}

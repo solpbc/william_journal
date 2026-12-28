@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "09:05:00", "text": "I have him plain, Will. If I shout this father, he is only a noise at a wedding. Flat, if you will let me.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:14", "text": "Flat, Tom. Down to the spices. A man who will have his way is more dangerous when he does not lift the roof off the house.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "09:05:30", "text": "Servants, go for the cooks. See the baked meats are not scanted. See the plate. See the linen. He says it, and he cannot stop saying it.", "timing": {"end": 46.0, "start": 30.0}}

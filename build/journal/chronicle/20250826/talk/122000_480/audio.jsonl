@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "gillis_verbeke", "start": "12:20:00", "text": "The looms are quiet. A playing day is a good day for a house to be quiet in.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:20:14", "text": "Then we are well matched. I am out of it at two, and back when the yard has finished with me.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:20:28", "text": "Your strap is still long. I am not mending it over a dinner. You have known since Saturday.", "timing": {"end": 42.0, "start": 28.0}}

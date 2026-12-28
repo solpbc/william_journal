@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "18:10:00", "text": "Ten at a table, and a cold pie. Sit, if your back will allow a bench in your own house.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:10:14", "text": "It will allow the pie. The bench and I are in talks.", "timing": {"end": 24.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "judith_shakespeare", "start": "18:10:24", "text": "For the Christmas pack I want a ballad. With a murder in it. A good one, not a sermon.", "timing": {"end": 38.0, "start": 24.0}}

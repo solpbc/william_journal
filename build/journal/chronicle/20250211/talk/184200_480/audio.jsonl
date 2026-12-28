@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the gunner)", "start": "18:42:00", "text": "I have heard enough of short loaves. A man who doubts this chart is no friend to the voyage, and no friend to the Queen who blessed it. That is disloyalty, and I will say so in a public room.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:42:22", "text": "I doubted the count. I did not doubt a queen I have not heard, and I am not your recruit.", "timing": {"end": 40.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "18:42:40", "text": "He asked for a weight. You gave him a sin. Those are different coins.", "timing": {"end": 56.0, "start": 40.0}}

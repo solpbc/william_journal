@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "Now the plot. I have fed you. You may pay me in the story. Four things, and I will tell you if they are a play.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:14", "text": "A fire. A walk. A barn. A back. That is the order, and I am not decorating it.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:10:26", "text": "A fire is a beginning. Whose?", "timing": {"end": 32.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edith_kettlewood", "start": "09:05:00", "text": "A cloak, and two sleeves, for the autumn. I will tell you the terms before you tell me the season. Payment on delivery. No more accounts.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "09:05:16", "text": "Good morning, Edith. Say the work, and then we will say what the stock can bear.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "edith_kettlewood", "start": "09:05:28", "text": "I have said the work. A cloak and two sleeves. The terms are the rest. I am done keeping a name in a book that pays me when the weather improves.", "timing": {"end": 44.0, "start": 28.0}}

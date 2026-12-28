@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "13:10:00", "text": "I could build you a heavens for five pound, if I had five pound and a lease.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "13:10:12", "text": "You have the house. You do not have five pound spare for a chair, and the lease is not a purse.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "13:10:26", "text": "Then I have a knife and a crust, and Henslowe has the chair. That is the difference between the two houses this Wednesday.", "timing": {"end": 42.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:10:00", "text": "Twenty-four stands. I had it at breakfast and I have it now. A parlour is not a yard. If you have a tune, Master Kemp, the tune can wait until someone has paid to hear it.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_kemp", "start": "09:10:20", "text": "I have a scrap, and a scrap is how a song begins. You may hear four notes and keep your pin in your pocket. I am not asking you to love me before dinner.", "timing": {"end": 38.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "09:10:38", "text": "There was a lass, and she had a pan, and the pan was hotter than the\u2014", "timing": {"end": 48.0, "start": 38.0}}

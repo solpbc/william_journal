@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the ostler)", "start": "12:10:00", "text": "A bay, if you will see him. Sound. A little sour in the morning, and sourer if you ask him to stand still and be admired.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:12", "text": "Sour I can ride. Show me the mouth.", "timing": {"end": 20.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "(the ostler)", "start": "12:10:20", "text": "The teeth, sir. I show them. I do not swear they are a scholar's teeth.", "timing": {"end": 30.0, "start": 20.0}}

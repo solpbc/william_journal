@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "10:20:00", "text": "I have to walk. Not to the Rother end. Farther than the stair, shorter than a boast. How do I mend the walking, if the back will come with me whether I agree or not?", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_shakespeare", "start": "10:20:18", "text": "You don't mend the back by walking it off. You mend the walking. A stick. To the hip, not the shoulder. The shoulder makes a man lean into a speech. The hip lets him be a man with a pace.", "timing": {"end": 38.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "10:20:38", "text": "Cut it to the hip, then. I'll use the length you cut, and I will not ask you for a taller one halfway down the street.", "timing": {"end": 52.0, "start": 38.0}}

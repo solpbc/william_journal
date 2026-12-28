@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:05:08", "text": "Stand where they can see your hands, Alse. The meal at the top. The halfpence under.", "timing": {"end": 18.0, "start": 8.0}}
 {"sentence_id": 2, "speaker": "alse_pinder", "start": "08:05:18", "text": "It is open, mistress. I can feel the halfpence. I cannot see them.", "timing": {"end": 28.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "08:05:28", "text": "You do not need to see them. Names, not a heap. If I do not know her, she waits until I do.", "timing": {"end": 42.0, "start": 28.0}}

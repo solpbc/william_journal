@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "09:05:00", "text": "Buckingham is not finished. The speech has not landed.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "09:05:14", "text": "The King does not wait on a duke's last word. I am in.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:05:28", "text": "Wait. Thou art answering a speech that has not landed. Thomas, finish.", "timing": {"end": 42.0, "start": 28.0}}

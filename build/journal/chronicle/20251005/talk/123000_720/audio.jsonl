@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:30:00", "text": "Sit. The king was Thursday, and you have not told it. I will have the plot with the mutton. Take the soft side. Threepence the dinner.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:30:18", "text": "A king comes home from his wars. He takes a cousin's land. The cousin comes home and takes the crown. That is the plot, Mistress, and it is shorter than the play.", "timing": {"end": 40.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:30:40", "text": "And is the cousin punished?", "timing": {"end": 48.0, "start": 40.0}}

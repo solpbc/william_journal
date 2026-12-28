@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:20:00", "text": "The jaw has not become a face again. Sit on the side that will have bread.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:20:14", "text": "The left side will have the soft of it. The clove is in already.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "08:20:26", "text": "I am asking, with the jug in my hand, what you are playing at two, and I will have the name.", "timing": {"end": 40.0, "start": 26.0}}

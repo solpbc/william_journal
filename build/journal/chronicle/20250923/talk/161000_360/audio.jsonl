@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "george_bryan", "start": "16:10:00", "text": "You will hear it from the stair if you do not hear it from me. A groom of my lord of Hunsdon's had it, and I had it from him.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:10:16", "text": "I am out of Egeon until the end of him. Say it once, George, and I will not have it twice.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "16:10:32", "text": "My lord of Southampton courts one of the Queen's maids. Mistress Vernon. With too much familiarity, the groom says, and the court says so.", "timing": {"end": 52.0, "start": 32.0}}

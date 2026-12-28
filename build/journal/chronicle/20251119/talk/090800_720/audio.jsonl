@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "09:08:00", "text": "Twenty-three rolls. Six days. I carried the basket myself, and nobody else has had a hand in it.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "09:08:16", "text": "Six days, twenty-three. They stay on this table.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:08:28", "text": "Then I will read it through. Every voice. Peter I will read flat, when I come to him.", "timing": {"end": 44.0, "start": 28.0}}

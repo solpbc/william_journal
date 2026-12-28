@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 2400.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 2400.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "08:35:00", "text": "God's body, leave the trap. It is sound enough to wait. This chair will not.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:35:10", "text": "Then the chair is the morning. Where does it fail?", "timing": {"end": 18.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "08:35:18", "text": "Where a king sits down too hard. Painted to pass for oak and gilt, and the joint under the seat is a liar. It looks like a throne and it folds like a basket.", "timing": {"end": 32.0, "start": 18.0}}

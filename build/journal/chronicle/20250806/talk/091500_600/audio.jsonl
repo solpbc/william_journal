@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_shakespeare", "start": "09:15:00", "text": "The stall bundles on the hurdle, Will, and out of the sun when they are tied. Tomorrow is Thursday, and Joan will not sell a bundle she has not tied herself.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "joan_shakespeare", "start": "09:15:16", "text": "If I let you tie them, the hedging-gloves come out on top and the fine stitching goes at the bottom of the pannier.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_shakespeare", "start": "09:15:32", "text": "Eighteen pair for the stall. The parings go back in the basket. Hamnet, keep thy thumb off the alum if thou art in the shop.", "timing": {"end": 48.0, "start": 32.0}}

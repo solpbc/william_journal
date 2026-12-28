@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "The afternoon is off the stage. You were Egeon, Will. Both ends. The book is open for the week.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:14", "text": "Both ends. If the share is a share, say the share. I have not come to write a coffer under it.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:50:28", "text": "Thirty-five shillings. Your part, of the company, for the week to today.", "timing": {"end": 40.0, "start": 28.0}}

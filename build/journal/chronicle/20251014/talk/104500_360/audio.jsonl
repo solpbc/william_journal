@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "10:45:00", "text": "Sit. The broth is ready. The stair is forbidden to everyone, and a drawn tooth is not a reason to make it a story.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "10:45:16", "text": "Two hundred yards, with a clout on the jaw. That is the whole of the walk. I have no story for the hall.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "10:45:30", "text": "I was told to go up once, with salt water, and not to make a wonder of my face while I do it.", "timing": {"end": 44.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "08:30:00", "text": "Master Field. A moment, if the press will spare you.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_field", "start": "08:30:14", "text": "You have the moment, Master Shakespeare. The press will not spare me longer than that. A forme is on it.", "timing": {"end": 44.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:30:44", "text": "When Lent comes, might a chronicle be spared me for some weeks?", "timing": {"end": 58.0, "start": 44.0}}

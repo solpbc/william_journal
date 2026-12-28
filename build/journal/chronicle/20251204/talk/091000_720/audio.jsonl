@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "humphrey_larkham", "start": "09:10:00", "text": "The court rolls, Master Shakespeare, in a row, and the pen wiped. After this pass, by your own word of the twenty-sixth, nothing changes unless the playing itself is at fault.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:10:16", "text": "One fault, Humphrey. A cue in the vault that two men heard differently yesterday. The book heard the cressets already up. The player heard the fire when he says light. I am keeping his.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "09:10:34", "text": "Say it so the copy can hear it. I am not here to admire the choice.", "timing": {"end": 44.0, "start": 34.0}}

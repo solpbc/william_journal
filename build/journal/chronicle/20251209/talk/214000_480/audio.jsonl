@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the steward)", "start": "21:40:00", "text": "The purse, Master Heminges. It was to be before the last of it, and not after.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "21:40:12", "text": "I have it. Five pounds. Twelve shillings and sixpence the share. The glass was four shillings. I am not taking four shillings off five pounds.", "timing": {"end": 30.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "margaret_hoby", "start": "21:40:30", "text": "Nicholas. Arthur. The house thanks you by your names. You have done the work you were brought to do.", "timing": {"end": 44.0, "start": 30.0}}

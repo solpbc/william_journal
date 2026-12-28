@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "The boxes, Will. Saturday, as I said on Monday. I am opening them. I am not opening the coffer at your lodging, and I am not asking you to.", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:20", "text": "Open yours. I have had a supper and a play since I asked you to wait, and I still do not want a sum that is not this house.", "timing": {"end": 40.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "margery_pell", "start": "16:50:40", "text": "The gowns went with the term. My stair knew it today, which is sooner than Monday, and I am not grateful to be right. I have not brought my figure. John has the book.", "timing": {"end": 62.0, "start": 40.0}}

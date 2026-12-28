@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "17:05:00", "text": "Mistress, I am come for the length, if the basket can spare it.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "dorcas_ansell", "start": "17:05:10", "text": "It can spare a length. It cannot spare the afternoon I spent winding it. Alse.", "timing": {"end": 18.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "17:05:18", "text": "I have the red. Say the length and I will cut it on my arm, not by a guess in the air.", "timing": {"end": 30.0, "start": 18.0}}

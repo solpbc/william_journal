@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "09:28:30", "text": "He is in the yard. Leave him there. The ink is the work now, and the book is the other work, and neither of them needs a boy leaning on a wet word.", "timing": {"end": 100.0, "start": 30.0}}
 {"sentence_id": 2, "speaker": "humphrey_larkham", "start": "09:29:40", "text": "A quarter of an hour under the weight. I said so. My sleeve has the scars of men who thought a word was dry because they were tired of waiting.", "timing": {"end": 190.0, "start": 100.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:31:10", "text": "I am not tired of the decision. I am tired of standing over it. Put the eightpence where copying goes, and let the rolls alone until a cuff will not lift them.", "timing": {"end": 280.0, "start": 190.0}}

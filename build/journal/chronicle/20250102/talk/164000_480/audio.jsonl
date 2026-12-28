@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:40:00", "text": "It is done. The yard is out.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:40:08", "text": "I spoke, and then I sat two hours in that parlour. It is still cold.", "timing": {"end": 22.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "16:40:22", "text": "You wore it well enough. The old man came back when he was wanted.", "timing": {"end": 34.0, "start": 22.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "(the carter)", "start": "08:20:00", "text": "A king play. Thursday.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "(the boy)", "start": "08:20:08", "text": "Which king?", "timing": {"end": 16.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "08:20:16", "text": "Let them spell it. The post will hold a title, and a title is as much as the town owes a play before it has paid.", "timing": {"end": 32.0, "start": 16.0}}

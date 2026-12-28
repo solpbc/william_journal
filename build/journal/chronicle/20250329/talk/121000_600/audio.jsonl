@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "joan_shakespeare", "start": "12:10:00", "text": "Do the London ladies paint, brother, or is that a story we tell so the country will have something to do?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:14", "text": "Some paint. I have not been set to judge a cheek. Pass the bread, Joan, before the question eats the meal.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_shakespeare", "start": "12:10:30", "text": "Three to the inch too few. But they smell like a duchess.", "timing": {"end": 42.0, "start": 30.0}}

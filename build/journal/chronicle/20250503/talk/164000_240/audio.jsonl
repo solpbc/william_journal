@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "abel_garnish", "start": "16:40:00", "text": "Master Will. The house is done with you for today. The licensed book. Take it. I want it again before the house asks.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:40:16", "text": "Tomorrow it goes under my cloak to Blackfriars. He reads it with the door shut. I am not giving him the foul papers.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "abel_garnish", "start": "16:40:34", "text": "This copy. No supper stain. No Princess improved at a table.", "timing": {"end": 46.0, "start": 34.0}}

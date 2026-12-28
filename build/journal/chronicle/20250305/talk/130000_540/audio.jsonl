@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 540.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 540.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "13:00:00", "text": "The stage is cold, and it can stay cold. We open at Easter. We do not open this afternoon to keep our hands warm. Nobody has a tool out. I would like that to remain true until we are home.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:00:18", "text": "Cold is the obedience. I said so in a porch, and I will say it on a stage that is not a stage today. No play. No bill of ours. If we mend anything, we mend it on a morning that was promised to a carpenter, and this is not that morning.", "timing": {"end": 40.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "hired_men", "start": "13:00:40", "text": "I came up from the water with their paper. Seleo and Olympo. The Lord Admiral his servants. That is what the bill says. It does not say a man's name, and I am not going to invent one to sound informed.", "timing": {"end": 58.0, "start": 40.0}}

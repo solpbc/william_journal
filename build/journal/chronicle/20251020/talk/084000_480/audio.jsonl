@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "08:40:00", "text": "Broth, Master Shakespeare. The jaw is not invited to a crust this morning.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "08:40:10", "text": "It is tender, Mistress. Quiet was yesterday. Today I will not pretend it is healed.", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "08:40:22", "text": "The loaf is a penny, and it is a full thumb short of the notch. The soft side is cut.", "timing": {"end": 34.0, "start": 22.0}}

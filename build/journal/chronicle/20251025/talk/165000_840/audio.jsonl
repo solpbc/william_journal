@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "The afternoon is off the stage. You were in it, Will. The book is open for the week. It is not open for Monday's question.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:14", "text": "Monday stays shut. If the Christmas column is blank, it stays blank. I have not come to write a sum under a hope.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "16:50:28", "text": "It is blank. This week's matter is a share. Thirty-eight shillings. Your part, of the company, for the week to today.", "timing": {"end": 42.0, "start": 28.0}}

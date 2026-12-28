@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "18:10:00", "text": "Take the trencher while the broth has its fat on it. Threepence, and the loaf wants a full thumb of my husband's notch, as it has since June.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:10:14", "text": "Thank you, Mistress.", "timing": {"end": 20.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "18:10:20", "text": "The room above my head has been still all afternoon. I have heard no walking at all.", "timing": {"end": 32.0, "start": 20.0}}

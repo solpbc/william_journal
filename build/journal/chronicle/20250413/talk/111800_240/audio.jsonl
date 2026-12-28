@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alse_pinder", "start": "11:18:00", "text": "Look at the caps, sir. Sprigs of sallow. They have put them in for palms.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:18:12", "text": "Sallow is as near as the parish comes. I am not taking a sprig.", "timing": {"end": 26.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "11:18:26", "text": "Nor is this house. A cap is not a church, and the church has gone without palms these thirty years.", "timing": {"end": 50.0, "start": 26.0}}

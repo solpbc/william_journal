@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "josias_thwaite", "start": "09:12:00", "text": "Morning prayer, brethren. I shall not keep you past the second glass.", "timing": {"end": 28.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "josias_thwaite", "start": "09:12:28", "text": "The psalm is the psalm. I will not hang a new head upon it.", "timing": {"end": 44.0, "start": 28.0}}
 {"sentence_id": 3, "speaker": "john_spencer", "start": "09:12:44", "text": "Lord, have mercy upon us.", "timing": {"end": 56.0, "start": 44.0}}

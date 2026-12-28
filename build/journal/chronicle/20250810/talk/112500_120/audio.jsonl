@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "11:25:00", "text": "Up. They are moving.", "timing": {"end": 8.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:25:08", "text": "I am up.", "timing": {"end": 14.0, "start": 8.0}}
 {"sentence_id": 3, "speaker": "mary_shakespeare", "start": "11:25:14", "text": "You slept the lesson. If you heard anything after it, keep it. I do not want it at the door.", "timing": {"end": 28.0, "start": 14.0}}

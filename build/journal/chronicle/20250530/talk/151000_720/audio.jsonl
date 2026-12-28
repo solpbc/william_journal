@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "15:10:00", "text": "Well. It went. I am not going to call it mended because a Friday happened.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_cowley", "start": "15:10:14", "text": "I came through the dry place once. Once. I did not stop, and I did not ask anyone's pardon.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "thomas_pope", "start": "15:10:28", "text": "Once is a number. Tuesday was four, and four pardons. I will take once, and I will not build a feast on it.", "timing": {"end": 44.0, "start": 28.0}}

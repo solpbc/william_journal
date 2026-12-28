@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "19:15:00", "text": "Four on the settle. A capon between you. Fourteen pence a head, and I am telling you the price before the ale makes it a debate.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "richard_burbage", "start": "19:15:16", "text": "We will have ale. We have been a king all week, and a king does not ask twice.", "timing": {"end": 36.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "19:15:36", "text": "We are amazed, and thus long have we stood to watch the fearful bending of thy knee.", "timing": {"end": 56.0, "start": 36.0}}

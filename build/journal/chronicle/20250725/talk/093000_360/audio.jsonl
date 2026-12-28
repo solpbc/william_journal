@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "jacqueline_field", "start": "09:30:00", "text": "I have bread, and a hard cheese, for the first day. They will keep to the first night if the cloth is clean.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:30:16", "text": "I will take them, and thank you once.", "timing": {"end": 24.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "jacqueline_field", "start": "09:30:24", "text": "Once is the right number. The cheese is the harder of the two I had.", "timing": {"end": 36.0, "start": 24.0}}

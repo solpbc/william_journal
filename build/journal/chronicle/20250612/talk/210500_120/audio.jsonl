@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 120.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "gillis_verbeke", "start": "21:05:00", "text": "In Ghent also they burned the houses of the wrong people. Always it is bread, and then it is us.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "21:05:14", "text": "I hear you.", "timing": {"end": 20.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "gillis_verbeke", "start": "21:05:20", "text": "I will be quiet now. Norwich. I remember.", "timing": {"end": 30.0, "start": 20.0}}

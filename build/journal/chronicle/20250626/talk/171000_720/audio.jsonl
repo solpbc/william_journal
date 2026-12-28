@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "hired_men", "start": "17:10:00", "text": "The bill this morning was the second Caesar. I have the rest of it now, and I did not see a sum.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:10:16", "text": "Then do not bring me a sum. What is the rest?", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "hired_men", "start": "17:10:28", "text": "It is their last. The Admiral's men are packing hampers for the country. No bill goes up tomorrow. Nobody over there will say why.", "timing": {"end": 48.0, "start": 28.0}}

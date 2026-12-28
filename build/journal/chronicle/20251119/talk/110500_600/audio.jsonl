@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 600.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_burbage", "start": "11:05:00", "text": "He's all haste. I'm seven-and-twenty.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "11:05:12", "text": "Then play him at a run.", "timing": {"end": 22.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "11:05:22", "text": "At a run, and not today. Today was a reading.", "timing": {"end": 34.0, "start": 22.0}}

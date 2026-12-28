@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 180.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "anne_shakespeare", "start": "16:20:00", "text": "I'll ask one thing and then leave it. Is London where you work, Will, or where you live?", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:20:16", "text": "Both. A man may have a trade in one town and a house in another.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "anne_shakespeare", "start": "16:20:32", "text": "That was three answers. I asked for one.", "timing": {"end": 44.0, "start": 32.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "augustine_phillips", "start": "09:15:00", "text": "From the door, Nick. Not from the middle of the yard, where you like the sound of your own feet.", "timing": {"end": 10.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "nick_sorrell", "start": "09:15:10", "text": "The gentleman is still speaking when I am meant to be seen. If I wait on the last word I am late, and if I come before it I tread on him.", "timing": {"end": 22.0, "start": 10.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "09:15:22", "text": "Tread on him and the yard laughs at the wrong man. Wait the word. Augustine has the whistle. The whistle is the cue, not a kindness.", "timing": {"end": 34.0, "start": 22.0}}

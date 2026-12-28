@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 420.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 420.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "edith_kettlewood", "start": "09:48:00", "text": "Stand in the light, if you mean to be in a play at two. I am not fitting a coat by guess in a tiring-house corner.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:48:14", "text": "The light is yours. The coat is the afternoon's. It is not the king's, and I am not giving you a name to sew into the neck.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "edith_kettlewood", "start": "09:48:30", "text": "I do not sew names. I sew hems. This hem is sound. The shoulder wants a stitch where yesterday's shrug lives, and yesterday is not a person I can bill.", "timing": {"end": 46.0, "start": 30.0}}

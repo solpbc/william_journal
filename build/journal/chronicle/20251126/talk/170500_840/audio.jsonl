@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "17:05:00", "text": "The baskets are open. Crimson and murrey, over the charcoal. The tiring-house smells of old velvet and wormwood, and the light comes up through the poles. That is as dry as we get them.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:05:22", "text": "Three nights. My lord's order wants the names. Fit them, and leave the rest.", "timing": {"end": 38.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "john_heminges", "start": "17:05:38", "text": "St Stephen's. The Navarre comedy. Her Majesty has not seen it.", "timing": {"end": 52.0, "start": 38.0}}

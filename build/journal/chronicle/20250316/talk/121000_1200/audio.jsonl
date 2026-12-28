@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1200.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:10:00", "text": "Threepence for the bench, Master Shakespeare. I am asking with the loaf in my hand, so the answer and the bread arrive together.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:12", "text": "Threepence. Count it the first of the week.", "timing": {"end": 20.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "dorcas_ansell", "start": "12:10:20", "text": "The first, and I am not offering a second with this dish. The loaf goes against the notch.", "timing": {"end": 30.0, "start": 20.0}}

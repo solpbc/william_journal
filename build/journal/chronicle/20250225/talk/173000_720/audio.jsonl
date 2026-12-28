@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "17:30:00", "text": "Threepence if you are sitting, and you are sitting. You smell of wet grass and a yard. Which of the two tried to kill you, the comedy or the carpenter?", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:30:22", "text": "Neither. An old man loses his wife at the start of a play, and then he waits. Before that, a post at the Theatre took a knife two inches and did not argue. The post is damp. That is the news.", "timing": {"end": 46.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "17:30:46", "text": "Damp wood is how a house gets a cough. Will they pull it down? I ask because Mistress likes a thing pulled down to be named before supper, not after.", "timing": {"end": 66.0, "start": 46.0}}

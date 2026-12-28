@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "james_burbage", "start": "18:10:00", "text": "Carve the shoulder, Cuthbert, and send the dish on. Mutton on a Sunday wants no ceremony.", "timing": {"end": 12.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "cuthbert_burbage", "start": "18:10:12", "text": "There is ceremony enough at Greenwich for the whole river. The Earl of Derby marries my Lord Burghley's granddaughter today, and the Queen is there.", "timing": {"end": 28.0, "start": 12.0}}
 {"sentence_id": 3, "speaker": "george_bryan", "start": "18:10:28", "text": "It was put off a week. Tilney's office has been sewing for it ever since. A wedding night in a great house goes by a rule, if you have lived in one. A masque after supper. A banquet. The hall cleared at midnight.", "timing": {"end": 48.0, "start": 28.0}}

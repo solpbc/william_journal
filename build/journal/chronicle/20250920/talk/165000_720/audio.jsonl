@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "sam_latchet", "start": "16:50:00", "text": "Sweet Master Shakespeare. They said it in the yard like a title. Have I got it right?", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "16:50:14", "text": "Thou hast heard it, Sam. It is not a title I gave thee. Say it if the room is saying it, and do not make a bow.", "timing": {"end": 32.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "will_kemp", "start": "16:50:32", "text": "Sweet Master Shakespeare, will your sweetness walk on at the third trumpet?", "timing": {"end": 46.0, "start": 32.0}}

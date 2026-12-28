@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "16:10:00", "text": "'Prentices, sweethearts, six lawyers out of term and a midwife. Fifty-two shillings in mine.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "james_burbage", "start": "16:10:14", "text": "And the hush held. Two thousand at the messenger. I counted them as timber. That is a house. It is not a receipt.", "timing": {"end": 28.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "16:10:28", "text": "Fifty-two is your stair, Margery. I will not turn it into the Rose's book, and I will not write a sum under the swan.", "timing": {"end": 44.0, "start": 28.0}}

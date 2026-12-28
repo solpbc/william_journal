@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_field", "start": "09:05:00", "text": "A quire of the Rochelle crown, at the trade. Fourpence halfpenny, and I will not hear that it is a courtesy. It is the price. Sit, if thou canst sit, and chew on the side that still agrees with thee.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "09:05:22", "text": "The right side agrees. The left is of another opinion, and the opinion is not invited. Fourpence halfpenny. I have it in the purse, not in a book.", "timing": {"end": 42.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "richard_field", "start": "09:05:42", "text": "Then the purse may suffer, and the book may stay ignorant. Look at the stone. One turned letter, and a line dropped under it. A reader will not thank me for mending either. A reader will never know.", "timing": {"end": 64.0, "start": 42.0}}

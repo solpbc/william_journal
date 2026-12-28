@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "john_heminges", "start": "16:50:00", "text": "Item. We are here to see what is owed, and not to call a hope a coin.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "margery_pell", "start": "16:50:16", "text": "Wednesday, Titus, the stair was full enough to creak. You were not on it, Master Shakespeare. I do not bring a figure. John has the book.", "timing": {"end": 36.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "16:50:36", "text": "I was at the desk. The play went on. It did not need me in it to go on.", "timing": {"end": 52.0, "start": 36.0}}

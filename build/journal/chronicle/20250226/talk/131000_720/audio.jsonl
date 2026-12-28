@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "13:10:00", "text": "You have the look of a man who has been talked to by a tradesman. Sit. Threepence. What did the tradesman want, and what did he charge?", "timing": {"end": 20.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "13:10:20", "text": "Richard Field, from the Blackfriars. He charged nothing today. Harrison will put Venus out again, smaller, a book for a pocket. There is not a penny in it for me. I told him I was glad to be thought portable.", "timing": {"end": 46.0, "start": 20.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "13:10:46", "text": "Portable is a thing you carry. Like a pail. Is a poem a pail if it is small enough?", "timing": {"end": 62.0, "start": 46.0}}

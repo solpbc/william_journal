@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "agnes_tipping", "start": "12:10:00", "text": "Fish day, masters. Ling for the company. Buttered eggs for Master Shakespeare, unless he has learned to chew since yesterday, in which case the ling can suffer him too. The ordinary is sixpence, and sixpence does not blush for either plate.", "timing": {"end": 24.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:10:24", "text": "The eggs, Mistress Tipping. I have not learned anything useful with the left side of my mouth. Sixpence is honest. I will not ask the house to price a jaw.", "timing": {"end": 44.0, "start": 24.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "12:10:44", "text": "He is still on eggs, and I am still a king, which is a hard pairing at one table. The ale is slow. I have been patient for nearly a minute, and a minute is a long reign.", "timing": {"end": 72.0, "start": 44.0}}

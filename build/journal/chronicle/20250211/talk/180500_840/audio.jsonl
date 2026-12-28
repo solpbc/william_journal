@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "alice_brambleby", "start": "18:05:00", "text": "Sixpence the supper, Master Shakespeare, and the bread is the bread the City has. Sit where you can hear, if you mean to hear. I am not charging you a second time for the same pot.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:05:22", "text": "Sixpence. I have eaten a short loaf already today. I can hear from here.", "timing": {"end": 38.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "(the gunner)", "start": "18:05:38", "text": "Every kitchen pot in Guiana is beaten gold. I have the chart. A greased chart does not lie. The Spanish Main is measured on it, and the pots are at the end of the measure.", "timing": {"end": 62.0, "start": 38.0}}

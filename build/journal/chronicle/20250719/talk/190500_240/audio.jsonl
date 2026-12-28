@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "davy_gannet", "start": "19:05:00", "text": "Six Spanish galleys, off the north coast of Cornwall. That is the week's news. I had it on the water.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "cuthbert_burbage", "start": "19:05:16", "text": "I have heard four. I believe four as much as I believe six, which is not enough to spend a share on.", "timing": {"end": 34.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "james_burbage", "start": "19:05:34", "text": "A coast is a large place. The man with the number is not in this boat. Pull.", "timing": {"end": 46.0, "start": 34.0}}

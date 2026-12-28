@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 720.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "gilbert_shakespeare", "start": "17:15:00", "text": "Brother. I came for the horses, not for a reading. Hobbins's grey is sound. The mare in the string wants a shoe, and she will not get it from a haberdasher.", "timing": {"end": 22.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_hobbins", "start": "17:15:22", "text": "She will get it before I load her. Twopence the letter, Master Shakespeare, sixpence the parcel, and nothing for what you shout after me. Have you a letter, or have you a family?", "timing": {"end": 44.0, "start": 22.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "17:15:44", "text": "A letter. Twopence. Here. It is the Sunday sheet, and it is not a parcel. Gilbert, the felt in Fleet Street will not rise if you stay to hear Stratford. I would rather you did not.", "timing": {"end": 66.0, "start": 44.0}}

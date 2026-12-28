@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "12:50:00", "text": "The loaf is a finger and a half short of the notch. The price is a penny. I am not paying more, and I am not pretending it grew.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "12:50:16", "text": "A finger and a half. I can see it. I am not arguing the notch.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "12:50:28", "text": "You were walking again before you went up the road. I heard the floor. It was not a comedy.", "timing": {"end": 42.0, "start": 28.0}}

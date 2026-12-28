@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 900.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_pope", "start": "15:18:40", "text": "He is on again. The rope is still here, which is how you know the tale has left with him. I am not repeating it.", "timing": {"end": 160.0, "start": 40.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:20:40", "text": "Do not repeat it. I have the bench, and I have the rule about the door, and I am already tired of both. I will keep them.", "timing": {"end": 300.0, "start": 160.0}}
 {"sentence_id": 3, "speaker": "nick_sorrell", "start": "15:23:00", "text": "I am off for a longer piece now. I will not stand in the crack of the door. The cloth can do the listening.", "timing": {"end": 440.0, "start": 300.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 840.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "19:00:00", "text": "Sit. A shilling. Roast mutton, and a cup of Rhenish. That is the supper.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "thomas_nashe", "start": "19:00:14", "text": "A shilling is a fortune when a man has eaten nothing since Friday and talked through everything between. Tapster.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "(the tapster)", "start": "19:00:30", "text": "Mutton, and the Rhenish.", "timing": {"end": 36.0, "start": 30.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "17:05:00", "text": "Wycombe. You have walked every mile of it. I offered you the spare at the foot of that hill, and you refused me.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:05:14", "text": "The back is better going than sitting. I said so at the foot. By the top it was true.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "thomas_hobbins", "start": "17:05:26", "text": "In March you rode the other way, like a man who had been paid. Today you walked like a man who means to be.", "timing": {"end": 38.0, "start": 26.0}}

@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "thomas_hobbins", "start": "18:40:00", "text": "Twenty miles. You walked them. The back is no worse than it was at midday. Sit, and pay the nine pence before you start a speech about sitting.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "18:40:16", "text": "Nine pence. The back can have the bench. I am not going to thank it in a room full of gowns.", "timing": {"end": 28.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "(the scholar)", "start": "18:40:28", "text": "She flees, and the verse says she stays to be admired. I have won the wager. The table may pay me.", "timing": {"end": 42.0, "start": 28.0}}

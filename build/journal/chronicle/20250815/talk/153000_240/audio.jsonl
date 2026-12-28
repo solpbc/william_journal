@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 240.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "richard_shakespeare", "start": "15:30:00", "text": "The six pairs are still on the bench. Wednesday has come and gone. You are not walking to the Rother end. You are not walking to the lane.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "15:30:16", "text": "They were mine to walk. I wrote sheep for kid. That was the bargain you set me, and I took it.", "timing": {"end": 30.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "richard_shakespeare", "start": "15:30:30", "text": "And now you have a back, and the man still has the wrong wool in our name. I'll carry them. I'll say at his door that the writing was yours. I will not make your speech, and I will not wait until you are proud enough to limp it.", "timing": {"end": 50.0, "start": 30.0}}

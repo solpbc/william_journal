@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 480.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "margery_pell", "start": "15:20:00", "text": "Lawyers saying farewell to their laundresses. Twenty-six shillings in mine, and I'll not see a black gown till Michaelmas.", "timing": {"end": 16.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "will_sly", "start": "15:20:16", "text": "You are dead, Master Shakespeare. Dead by the fourth act, and standing in the door as if a dead Roman had business.", "timing": {"end": 32.0, "start": 16.0}}
 {"sentence_id": 3, "speaker": "william_shakespeare", "start": "15:20:32", "text": "The business is tomorrow. The book has lain at Clerkenwell since Monday.", "timing": {"end": 46.0, "start": 32.0}}

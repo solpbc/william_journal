@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 360.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "07:50:00", "text": "The loaf is a penny. It is still a thumb short of the notch. I measured it yesterday. I am not measuring it again for your Sunday face.", "timing": {"end": 18.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "07:50:18", "text": "I am not asking you to measure it. The clove is going in. The jaw is the jaw.", "timing": {"end": 34.0, "start": 18.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "07:50:34", "text": "Left side. Hold still, sir. I am not crushing it twice, and I am not going out for another.", "timing": {"end": 50.0, "start": 34.0}}

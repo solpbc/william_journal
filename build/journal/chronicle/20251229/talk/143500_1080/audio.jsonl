@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 1080.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 1080.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "william_shakespeare", "start": "14:35:00", "text": "Seven of us. I did not send for anyone. If this is an agreement, it agreed itself.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "john_heminges", "start": "14:35:14", "text": "I did not propose it. The hill ended at a door I know.", "timing": {"end": 26.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "richard_burbage", "start": "14:35:26", "text": "Nor mine. A roast capon is a reason that arrives after the door, not before it.", "timing": {"end": 40.0, "start": 26.0}}

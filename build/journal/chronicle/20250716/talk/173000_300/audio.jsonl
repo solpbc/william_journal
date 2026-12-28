@@ -1,4 +1,4 @@
-{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk", "raw": "audio.flac"}
+{"backend": "whisper", "duration": 300.0, "model": "large-v3", "observer": "talk"}
 {"sentence_id": 1, "speaker": "dorcas_ansell", "start": "17:30:00", "text": "The loaf is where Monday left the matter. I am not putting it to the notch again.", "timing": {"end": 14.0, "start": 0.0}}
 {"sentence_id": 2, "speaker": "william_shakespeare", "start": "17:30:14", "text": "Once was the measure. A thumb short, and a penny, and a threat about Michaelmas. I have not mixed them.", "timing": {"end": 30.0, "start": 14.0}}
 {"sentence_id": 3, "speaker": "alse_pinder", "start": "17:30:30", "text": "I did not take the thrum out. The knot is still the knot. I am not asking for a second lesson.", "timing": {"end": 44.0, "start": 30.0}}
